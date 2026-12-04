@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ja', {
+  "Make your own BL story": "自分だけのBLストーリーをつくる",
   "Photos from real work": "実際の作品から",
   "Three, B. and Hour in many roles": "さまざまな役を演じる Three、B.、Hour",
   "Lifestyle, fashion, fantasy and sci-fi from the same person. Tap a photo to see it larger.": "ひとりの本人から生まれたライフスタイル、ファッション、ファンタジー、SF。写真をタップすると大きく見られます。",

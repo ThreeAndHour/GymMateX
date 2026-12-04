@@ -62,7 +62,7 @@ window.BL_CONTENT = {
       title: "Hybrid BL Network & Creator Lab",
       description: "Real-life BL ความสัมพันธ์ชายรักชายในชีวิตจริงที่เล่าด้วยสไตล์โรแมนติกแบบ BL ผ่านตัวละครที่คิดและทำตาม MBTI และเป็นพื้นที่ให้แฟน BL ทุกเพศมาเรียนและทำหนังของตัวเองด้วย AI"
     },
-    nav: { what: "Real-life BL", cast: "ตัวละคร", pairs: "จับคู่ MBTI", lab: "Creator Lab", charter: "กติกา", join: "ร่วมเป็นผู้สร้าง" },
+    nav: { what: "Real-life BL", cast: "ตัวละคร", pairs: "จับคู่ MBTI", lab: "Creator Lab", charter: "กติกา", creators: "Creators →", join: "ร่วมเป็นผู้สร้าง" },
     preview: "หน้าตัวอย่าง · เตรียมเปิดตัวเร็ว ๆ นี้",
     hero: {
       eyebrow: "Real-life BL · Hybrid AI by ThB.Ho",
@@ -272,7 +272,7 @@ window.BL_CONTENT = {
       title: "Hybrid BL Network & Creator Lab",
       description: "Real-life BL: real relationships between men, told in BL's romantic style through MBTI-driven characters, and a lab where fans of every gender learn to make their own films with AI."
     },
-    nav: { what: "Real-life BL", cast: "Cast", pairs: "MBTI pairs", lab: "Creator Lab", charter: "Rules", join: "Become a creator" },
+    nav: { what: "Real-life BL", cast: "Cast", pairs: "MBTI pairs", lab: "Creator Lab", charter: "Rules", creators: "Creators →", join: "Become a creator" },
     preview: "Preview page · launching soon",
     hero: {
       eyebrow: "Real-life BL · Hybrid AI by ThB.Ho",

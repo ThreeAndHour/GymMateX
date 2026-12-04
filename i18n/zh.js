@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('zh', {
+  "Make your own BL story": "创作你自己的 BL 故事",
   "Photos from real work": "真实作品照片",
   "Three, B. and Hour in many roles": "Three、B. 和 Hour 的多种角色",
   "Lifestyle, fashion, fantasy and sci-fi from the same person. Tap a photo to see it larger.": "同一个人的生活方式、时尚、奇幻与科幻。点击照片查看大图。",

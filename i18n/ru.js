@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ru', {
+  "Make your own BL story": "Создай свою BL-историю",
   "Photos from real work": "Фото из реальных работ",
   "Three, B. and Hour in many roles": "Three, B. и Hour в разных ролях",
   "Lifestyle, fashion, fantasy and sci-fi from the same person. Tap a photo to see it larger.": "Лайфстайл, мода, фэнтези и научная фантастика — от одного человека. Нажмите на фото, чтобы увеличить.",

@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('es', {
+  "Make your own BL story": "Crea tu propia historia BL",
   "Photos from real work": "Fotos de trabajos reales",
   "Three, B. and Hour in many roles": "Three, B. y Hour en muchos papeles",
   "Lifestyle, fashion, fantasy and sci-fi from the same person. Tap a photo to see it larger.": "Estilo de vida, moda, fantasía y ciencia ficción de la misma persona. Toca una foto para verla más grande.",

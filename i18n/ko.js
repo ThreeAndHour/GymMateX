@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ko', {
+  "Make your own BL story": "나만의 BL 스토리 만들기",
   "Photos from real work": "실제 작업 사진",
   "Three, B. and Hour in many roles": "다양한 역할의 Three, B., Hour",
   "Lifestyle, fashion, fantasy and sci-fi from the same person. Tap a photo to see it larger.": "한 사람에게서 나온 라이프스타일, 패션, 판타지, SF. 사진을 누르면 크게 볼 수 있습니다.",

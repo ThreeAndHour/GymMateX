@@ -421,6 +421,9 @@ section,#contact{scroll-margin-top:66px}
 .mbtn{display:none;width:40px;height:34px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--ink);font-size:18px;line-height:1;cursor:pointer;flex:none}
 .mmenu{position:absolute;left:0;right:0;top:100%;background:rgba(10,13,22,.97);border-bottom:1px solid var(--line);padding:6px 20px 14px;display:grid}
 .mmenu[hidden]{display:none}
+/* BL Network link: one line on wide screens; on mid widths it lives in the footer only so the menu does not wrap */
+@media (min-width:1200px){nav > a{white-space:nowrap}}
+@media (min-width:761px) and (max-width:1199px){nav > a.nbl{display:none}}
 .mmenu a{color:var(--ink);text-decoration:none;padding:11px 2px;border-bottom:1px solid var(--line);font-size:16px}
 .mmenu a:last-child{border-bottom:0}
 .fab{position:fixed;right:16px;bottom:calc(16px + var(--thbho-consent-h,0px));z-index:20;display:none;align-items:center;gap:6px;font:700 15px var(--display);padding:12px 18px;border-radius:99px;background:var(--accent);color:#1A1305;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08);transition:opacity .2s,transform .2s}
@@ -484,6 +487,7 @@ section,#contact{scroll-margin-top:66px}
    <a href="#match"><span lang="th">จับคู่</span><span lang="en">Match</span></a>
    <a href="ThBHoPortfolio.html"><span lang="th">Portfolio</span><span lang="en">Portfolio</span></a>
    <a href="HybridAIPersonaNetwork.html">Persona Network</a>
+   <a class="nbl" href="HybridBLNetwork.html">BL Network</a>
    <a href="https://x.com/widerooms" target="_blank" rel="noopener">X ↗</a>
    <a href="#roadmap"><span lang="th">VR</span><span lang="en">VR</span></a>
    <a href="#levels"><span lang="th">ระดับ</span><span lang="en">Levels</span></a>
@@ -782,7 +786,7 @@ section,#contact{scroll-margin-top:66px}
    <a class="btn" href="https://x.com/widerooms" target="_blank" rel="noopener">X · @widerooms</a>
   </div>
  </div>
- <div class="foot"><div class="wrap"><span class="fl"><img src="creator-img/thho-logo.png" alt="ThB.Ho — creating dreams" loading="lazy" width="900" height="286">© 2026 ThB.Ho · Three · B. · Hour · <a href="HybridAIPersonaNetwork.html">Hybrid AI Persona Network</a></span><span><span lang="th">ภาพ persona ทุกภาพเป็น Hybrid AI · หน้านี้มีเฉพาะเนื้อหาสาธารณะ</span><span lang="en">All persona images are Hybrid AI · public-safe content only on this page</span></span></div></div>
+ <div class="foot"><div class="wrap"><span class="fl"><img src="creator-img/thho-logo.png" alt="ThB.Ho — creating dreams" loading="lazy" width="900" height="286">© 2026 ThB.Ho · Three · B. · Hour · <a href="HybridAIPersonaNetwork.html">Hybrid AI Persona Network</a> · <a href="HybridBLNetwork.html">Hybrid BL Network</a></span><span><span lang="th">ภาพ persona ทุกภาพเป็น Hybrid AI · หน้านี้มีเฉพาะเนื้อหาสาธารณะ</span><span lang="en">All persona images are Hybrid AI · public-safe content only on this page</span></span></div></div>
 </div>
 
 <script>

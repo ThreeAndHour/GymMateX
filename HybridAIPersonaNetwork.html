@@ -119,20 +119,25 @@ html:is([lang="ru"],[lang="es"]) .thesis{white-space:normal;text-wrap:balance}
 .card .acts .btn{padding:9px 14px;font-size:14px}
 
 /* work lines */
-/* gallery */
+/* gallery: clips from the Portfolio */
 .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.gi{position:relative;display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line);aspect-ratio:3/4;background:var(--s1)}
-.gi img,.gi video{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block;transition:transform .6s}
-.gi:hover img,.gi:hover video{transform:scale(1.04)}
-.gi{border-bottom:2px solid var(--c)}
-.gi::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,10,12,0) 55%,rgba(35,25,32,.55));pointer-events:none}
-.gi span{z-index:1}
-.gi i{position:absolute;right:10px;top:8px;z-index:1;font:600 11px var(--mono);font-style:normal;color:var(--accent);background:rgba(14,10,12,.75);border-radius:99px;padding:3px 8px}
-.gi span{position:absolute;left:10px;bottom:8px;font:600 13px var(--display);color:var(--c);background:rgba(14,10,12,.75);border-radius:99px;padding:2px 10px}
-@media (max-width:560px){.gal{gap:6px}.gi span{font-size:11px;left:6px;bottom:6px}}
+.gi{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line);border-bottom:2px solid var(--c);aspect-ratio:3/4;background:var(--s1)}
+.gi:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.gi video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.gi:hover video{transform:scale(1.04)}
+.gi::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,10,12,0) 50%,rgba(14,10,12,.82));pointer-events:none}
+.gi .gc{position:absolute;left:10px;right:10px;bottom:9px;z-index:1;display:flex;flex-direction:column;gap:1px;text-align:left}
+.gi .gc b{font:600 14px/1.25 var(--display);color:var(--ink,#fff)}
+.gi .gc small{font:600 11px var(--mono);color:var(--c);letter-spacing:.02em}
+.gi i{position:absolute;right:8px;top:8px;z-index:1;font:600 11px var(--mono);font-style:normal;color:var(--accent);background:rgba(14,10,12,.75);border-radius:99px;padding:3px 8px}
+.gi:hover i{background:var(--accent);color:#1a1208}
+.gmore{margin:14px 0 0;text-align:right;font-size:14px}.gmore a{color:var(--accent)}
+@media (max-width:560px){.gal{gap:6px}.gi .gc{left:7px;right:7px;bottom:6px}.gi .gc b{font-size:12px}.gi .gc small{font-size:10px}.gi i{font-size:10px;padding:2px 6px;right:5px;top:5px}}
 #lbox{border:0;padding:0;background:transparent;max-width:min(92vw,900px)}
 #lbox::backdrop{background:rgba(8,5,7,.88)}
-#lbox img,#lbox video{display:block;max-width:100%;max-height:86vh;border-radius:10px}
+#lbox img,#lbox video{display:block;max-width:100%;max-height:80vh;border-radius:10px;background:#000;margin:0 auto}
+#lbox .lcap{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;font-size:14px;color:#fff}
+#lbox .lcap b{font-weight:600}#lbox .lcap a{color:var(--accent);white-space:nowrap}
 #lbox button{position:absolute;top:8px;right:8px;font:600 14px var(--mono);background:rgba(14,10,12,.8);color:#fff;border:1px solid var(--line);border-radius:99px;padding:4px 12px;cursor:pointer}
 
 /* work cards */
@@ -253,6 +258,7 @@ html:is([lang="th"],[lang="ko"]) .motto p{word-break:keep-all}.nw{white-space:no
 .foot nav a{display:inline!important;color:var(--ink2)}
 </style>
 <script src="thbho-i18n.js"></script>
+<script src="x-media.js?v=5"></script>
 <script src="thbho-analytics.js?v=5" defer></script>
 <script src="thbho-ref.js?v=3" defer></script>
 </head>
@@ -358,11 +364,12 @@ html:is([lang="th"],[lang="ko"]) .motto p{word-break:keep-all}.nw{white-space:no
 
 <section id="gallery">
  <div class="sh">
-  <span class="kick"><span lang="th">ภาพจากงานจริง</span><span lang="en">Photos from real work</span></span>
+  <span class="kick"><span lang="th">คลิปจากงานจริง</span><span lang="en">Clips from real work</span></span>
   <h2><span lang="th">Three, B. และ Hour ในหลายบทบาท</span><span lang="en">Three, B. and Hour in many roles</span></h2>
-  <p><span lang="th">ไลฟ์สไตล์ แฟชั่น แฟนตาซี และไซไฟ จากคนเดียวกัน กดที่ภาพเพื่อดูภาพใหญ่</span><span lang="en">Lifestyle, fashion, fantasy and sci-fi from the same person. Tap a photo to see it larger.</span></p>
+  <p><span lang="th">MV หนังสั้น แฟชั่น แอ็กชัน และงานพูด จาก persona ชุดเดียวกัน กดที่คลิปเพื่อดูเต็มพร้อมเสียง</span><span lang="en">MVs, short films, fashion, action and talks from the same personas. Tap a clip to watch it in full with sound.</span></p>
  </div>
- <div class="gal"><a class="gi" href="creator-img/g-three-1.jpg" data-cap="Three" style="--c:#8FCBF2"><img src="creator-img/g-three-1.jpg" alt="Three — Hybrid AI persona" loading="lazy" style="object-position:29% 25%"><span>Three</span></a><a class="gi" href="creator-img/g-b-1.jpg" data-cap="B." style="--c:#B49AF5"><img src="creator-img/g-b-1.jpg" alt="B. — Hybrid AI persona" loading="lazy"><span>B.</span></a><a class="gi" href="creator-img/g-hour-1.jpg" data-cap="Hour" style="--c:#F2A055"><img src="creator-img/g-hour-1.jpg" alt="Hour — Hybrid AI persona" loading="lazy"><span>Hour</span></a><a class="gi" href="creator-img/g-three-2.jpg?v=2" data-cap="Three" style="--c:#8FCBF2"><img src="creator-img/g-three-2.jpg?v=2" alt="Three — Hybrid AI persona" loading="lazy"><span>Three</span></a><a class="gi" href="creator-img/g-b-2.jpg" data-cap="B." style="--c:#B49AF5"><img src="creator-img/g-b-2.jpg" alt="B. — Hybrid AI persona" loading="lazy"><span>B.</span></a><a class="gi" href="creator-img/g-hour-2.jpg" data-cap="Hour" style="--c:#F2A055"><img src="creator-img/g-hour-2.jpg" alt="Hour — Hybrid AI persona" loading="lazy"><span>Hour</span></a><a class="gi" href="creator-img/g-three-3.jpg" data-cap="Three" style="--c:#8FCBF2"><img src="creator-img/g-three-3.jpg" alt="Three — Hybrid AI persona" loading="lazy"><span>Three</span></a><a class="gi" href="creator-img/g-b-3.jpg" data-cap="B." style="--c:#B49AF5"><img src="creator-img/g-b-3.jpg" alt="B. — Hybrid AI persona" loading="lazy"><span>B.</span></a><a class="gi" href="creator-img/g-hour-3.jpg" data-cap="Hour" style="--c:#F2A055"><img src="creator-img/g-hour-3.jpg" alt="Hour — Hybrid AI persona" loading="lazy"><span>Hour</span></a></div>
+ <div class="gal"><button type="button" class="gi gv" data-x="2094021510986154482" data-cap="Ritmo del Alma (MV)" style="--c:var(--accent)"><video src="creator-vid/pg-ritmo.mp4" poster="creator-vid/pg-ritmo.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="gc"><b><span lang="th">นำ MV โรแมนติก</span><span lang="en">Romantic MV lead</span></b><small>Three · Hour</small></span><i aria-hidden="true">▶ 3:40</i></button><button type="button" class="gi gv" data-x="2079606281426620478" data-cap="Lost in Time feat. 3I/ATLAS" style="--c:#B49AF5"><video src="creator-vid/pg-lost-in-time.mp4" poster="creator-vid/pg-lost-in-time.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="gc"><b><span lang="th">หนังสั้นไซไฟ</span><span lang="en">Sci-fi short film</span></b><small>B.</small></span><i aria-hidden="true">▶ 1:10</i></button><button type="button" class="gi gv" data-x="2063643620889276787" data-cap="Hour · &quot;I’m not a writer. I just talk, and the story happens.&quot;" style="--c:#F2A055"><video src="creator-vid/pg-hour-talk.mp4" poster="creator-vid/pg-hour-talk.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="gc"><b><span lang="th">พูดเล่าเรื่อง</span><span lang="en">Talks and storytelling</span></b><small>Hour</small></span><i aria-hidden="true">▶ 1:23</i></button><button type="button" class="gi gv" data-x="2057333372205289701" data-cap="Without a persona, every AI is just a copy" style="--c:var(--accent)"><video src="creator-vid/pg-persona-layers.mp4" poster="creator-vid/pg-persona-layers.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="gc"><b><span lang="th">วิดีโออธิบาย</span><span lang="en">Explainer video</span></b><small>Three · B. · Hour</small></span><i aria-hidden="true">▶ 1:21</i></button><button type="button" class="gi gv" data-x="2072352936219615678" data-cap="Two different worlds, one shared rhythm" style="--c:#8FCBF2"><video src="creator-vid/pg-two-worlds.mp4" poster="creator-vid/pg-two-worlds.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="gc"><b><span lang="th">หนังฟิตเนส</span><span lang="en">Fitness film</span></b><small>Three</small></span><i aria-hidden="true">▶ 1:24</i></button><button type="button" class="gi gv" data-x="2061309949037400429" data-cap="Explore Together (Full MV)" style="--c:var(--accent)"><video src="creator-vid/pg-explore.mp4" poster="creator-vid/pg-explore.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="gc"><b><span lang="th">MV แฟนตาซี</span><span lang="en">Fantasy MV</span></b><small>Three · B. · Hour</small></span><i aria-hidden="true">▶ 3:02</i></button><button type="button" class="gi gv" data-x="2064692207236649126" data-cap="The Secret Agents · teaser" style="--c:var(--accent)"><video src="creator-vid/pg-agents.mp4" poster="creator-vid/pg-agents.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="gc"><b><span lang="th">ทีเซอร์แอ็กชัน</span><span lang="en">Action teaser</span></b><small>Three · B. · Hour</small></span><i aria-hidden="true">▶ 1:00</i></button><button type="button" class="gi gv" data-x="1916508384632651810" data-cap="Beautiful Steps · fashion film" style="--c:var(--accent)"><video src="creator-vid/pg-beautiful-steps.mp4" poster="creator-vid/pg-beautiful-steps.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="gc"><b><span lang="th">หนังแฟชั่น</span><span lang="en">Fashion film</span></b><small>Three · B. · Hour</small></span><i aria-hidden="true">▶ 3:19</i></button><button type="button" class="gi gv" data-x="2063812217573978606" data-cap="100 Days of Uncertainty" style="--c:var(--accent)"><video src="creator-vid/pg-hundred-days.mp4" poster="creator-vid/pg-hundred-days.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="gc"><b><span lang="th">หนังดราม่า</span><span lang="en">Drama short film</span></b><small>Three · B. · Hour</small></span><i aria-hidden="true">▶ 1:08</i></button></div>
+ <p class="gmore"><a href="ThBHoPortfolio.html"><span lang="th">ดูผลงานทั้งหมดในหน้า Portfolio →</span><span lang="en">See every clip on the Portfolio page →</span></a></p>
 </section>
 
 <section id="work">
@@ -548,7 +555,7 @@ html:is([lang="th"],[lang="ko"]) .motto p{word-break:keep-all}.nw{white-space:no
  </div>
 </section>
 </main>
-<dialog id="lbox"><img alt=""><video muted loop playsinline controls hidden></video><button type="button" aria-label="Close">✕</button></dialog>
+<dialog id="lbox"><img alt="" hidden><video playsinline controls preload="none" referrerpolicy="no-referrer"></video><div class="lcap"><b></b><a target="_blank" rel="noopener"><span lang="th">ดูบน X</span><span lang="en">Watch on X</span> ↗</a></div><button type="button" aria-label="Close">✕</button></dialog>
 
 <div class="contact" id="contact">
  <div class="wrap">
@@ -589,12 +596,14 @@ html:is([lang="th"],[lang="ko"]) .motto p{word-break:keep-all}.nw{white-space:no
   document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var el=document.getElementById(a.getAttribute('href').slice(1));var sec=el&&el.closest('section.fold');if(sec)set(sec,true)});
   fromHash();window.addEventListener('hashchange',fromHash);
  })();
- // gallery lightbox
- (function(){var d=document.getElementById('lbox');if(!d||!d.showModal)return;var im=d.querySelector('img'),vd=d.querySelector('video');
-  document.querySelectorAll('.gi').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var v=/\.mp4$/.test(a.getAttribute('href'));im.hidden=v;vd.hidden=!v;
-   if(v){vd.src=a.href;vd.play().catch(function(){})}else{im.src=a.href;im.alt=a.dataset.cap}d.showModal()})});
-  d.addEventListener('close',function(){vd.pause()});
-  d.addEventListener('click',function(e){if(e.target!==vd)d.close()});})();
+ // gallery: tap a clip to play the full Portfolio video (from x-media.js) with sound
+ (function(){var d=document.getElementById('lbox');if(!d||!d.showModal)return;var vd=d.querySelector('video'),cap=d.querySelector('.lcap b'),lk=d.querySelector('.lcap a');
+  var bg=function(on){document.querySelectorAll('.gi video,.work .ubg').forEach(function(v){if(on){var r=v.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)v.play().catch(function(){})}else v.pause()})};
+  document.querySelectorAll('.gi[data-x]').forEach(function(t){t.addEventListener('click',function(){var id=t.dataset.x,m=window.THBHO_X&&THBHO_X[id],u='https://x.com/widerooms/status/'+id;
+   if(!m||!m.mp4){window.open(u,'_blank','noopener');return}
+   bg(false);vd.poster=m.poster||'';vd.src=m.mp4;vd.setAttribute('aria-label',t.dataset.cap);cap.textContent=t.dataset.cap;lk.href=u;d.showModal();vd.play().catch(function(){})})});
+  d.addEventListener('close',function(){vd.pause();vd.removeAttribute('src');vd.load();bg(true)});
+  d.addEventListener('click',function(e){if(e.target===d||e.target.closest('button'))d.close()});})();
  // "Hire X" buttons: show which persona was picked above the form
  var pk=document.getElementById('picked');
  document.querySelectorAll('[data-persona]').forEach(function(a){a.addEventListener('click',function(){

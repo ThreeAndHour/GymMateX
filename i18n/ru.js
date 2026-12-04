@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ru', {
+  "Luxury MV": "Клип в стиле люкс",
   "Clips from real work": "Клипы из реальных работ",
   "MVs, short films, fashion, action and talks from the same personas. Tap a clip to watch it in full with sound.": "Клипы, короткометражки, мода, экшн и разговорные видео с одними и теми же персонами. Нажмите на клип, чтобы посмотреть его целиком со звуком.",
   "Romantic MV lead": "Главная роль в романтическом клипе",

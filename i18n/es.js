@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('es', {
+  "Luxury MV": "MV de lujo",
   "Clips from real work": "Clips de trabajos reales",
   "MVs, short films, fashion, action and talks from the same personas. Tap a clip to watch it in full with sound.": "MV, cortos, moda, acción y charlas con los mismos personajes. Toca un clip para verlo completo con sonido.",
   "Romantic MV lead": "Protagonista de MV romántico",

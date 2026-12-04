@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ko', {
+  "Luxury MV": "럭셔리 MV",
   "Clips from real work": "실제 작업 클립",
   "MVs, short films, fashion, action and talks from the same personas. Tap a clip to watch it in full with sound.": "같은 persona들이 출연한 MV, 단편영화, 패션, 액션, 토크 영상. 클립을 누르면 소리와 함께 전체 영상을 볼 수 있습니다.",
   "Romantic MV lead": "로맨틱 MV 주연",

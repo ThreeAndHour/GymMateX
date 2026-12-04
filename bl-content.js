@@ -43,9 +43,9 @@ window.BL_CONTENT = {
 
   /* ---------- เรื่อง flagship (เพิ่ม/ลดรายการได้ การ์ดจะเรียงเอง) ---------- */
   flagship: [
-    { id: "quiet-hours", title: "Quiet Hours", pair: "three-hour", trailer: "bl-media/quiet-hours.mp4", poster: "bl-media/quiet-hours.jpg", sample: true  /* Higgsfield 3b8dbb76 */ },
-    { id: "30-days",     title: "30 Days, Same Roof", pair: "three-b", trailer: "bl-media/30-days.mp4", poster: "bl-media/30-days.jpg", sample: true  /* Higgsfield f1f489ed */ },
-    { id: "orange-guard", title: "The Orange Guard", pair: "", trailer: "", poster: "" }
+    { id: "quiet-hours", title: "Quiet Hours", pair: "three-hour", trailer: "bl-media/fl-quiet-hours.mp4", poster: "bl-media/fl-quiet-hours.jpg", sample: true, from: "When We're Far Apart", x: "1968694767367127115" },
+    { id: "30-days",     title: "30 Days, Same Roof", pair: "three-b", trailer: "bl-media/fl-30-days.mp4", poster: "bl-media/fl-30-days.jpg", sample: true, from: "Exploring Together", x: "1959629176081907886" },
+    { id: "orange-guard", title: "The Orange Guard", pair: "", trailer: "bl-media/fl-orange-guard.mp4", poster: "bl-media/fl-orange-guard.jpg", sample: true, from: "The Secret Agents · teaser", x: "2064692207236649126" }
   ],
 
   /* ---------- เครื่องมือ (แสดงเป็นชื่อข้อความ ไม่ใช้โลโก้) ---------- */
@@ -162,7 +162,8 @@ window.BL_CONTENT = {
       bts: "เบื้องหลังโปรดักชัน",
       trailer: "[รอ trailer จากธอร์]",
       soon: "ตัวอย่างหนังเร็ว ๆ นี้",
-      sample: "ฟุตเทจทดลอง ยังไม่ใช่ตัวอย่างหนังจริง",
+      sample: "ตัดจากผลงานจริง",
+      watch: "ดูเต็มบน X",
       pairTbd: "[คู่ตัวละคร — รอธอร์]",
       items: {
         "quiet-hours": { sub: "ชั่วโมงเงียบ", d: "ทริปรีทรีตเวลเนส 3 วัน 2 คืน" },
@@ -372,7 +373,8 @@ window.BL_CONTENT = {
       bts: "Behind the production",
       trailer: "[Trailer pending from Thor]",
       soon: "Trailer coming soon",
-      sample: "Sample footage, not the final trailer",
+      sample: "Cut from released work",
+      watch: "Watch in full on X",
       pairTbd: "[Pair — pending]",
       items: {
         "quiet-hours": { sub: "ชั่วโมงเงียบ", d: "A 3-day, 2-night wellness retreat" },

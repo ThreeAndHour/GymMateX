@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ja', {
+  "#ColdWarMission · chuunibyou style": "#ColdWarMission · 中二病スタイル",
   "Drama MV": "ドラマMV",
   "Luxury MV": "ラグジュアリーMV",
   "Clips from real work": "実際の作品クリップ",

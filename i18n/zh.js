@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('zh', {
+  "#ColdWarMission · chuunibyou style": "#ColdWarMission · 中二病风",
   "Drama MV": "剧情 MV",
   "Luxury MV": "奢华风 MV",
   "Clips from real work": "真实作品片段",

@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ru', {
+  "#ColdWarMission · chuunibyou style": "#ColdWarMission · в стиле тюнибё",
   "Drama MV": "Драматический клип",
   "Luxury MV": "Клип в стиле люкс",
   "Clips from real work": "Клипы из реальных работ",

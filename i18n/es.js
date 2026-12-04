@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('es', {
+  "#ColdWarMission · chuunibyou style": "#ColdWarMission · estilo chuunibyou",
   "Drama MV": "MV dramático",
   "Luxury MV": "MV de lujo",
   "Clips from real work": "Clips de trabajos reales",

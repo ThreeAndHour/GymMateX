@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ko', {
+  "#ColdWarMission · chuunibyou style": "#ColdWarMission · 중2병 스타일",
   "Drama MV": "드라마 MV",
   "Luxury MV": "럭셔리 MV",
   "Clips from real work": "실제 작업 클립",

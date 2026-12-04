@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('zh', {
+  "Drama MV": "剧情 MV",
   "Luxury MV": "奢华风 MV",
   "Clips from real work": "真实作品片段",
   "MVs, short films, fashion, action and talks from the same personas. Tap a clip to watch it in full with sound.": "同一组 persona 的 MV、短片、时尚、动作与访谈。点击片段即可完整带声观看。",

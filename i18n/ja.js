@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ja', {
+  "Drama MV": "ドラマMV",
   "Luxury MV": "ラグジュアリーMV",
   "Clips from real work": "実際の作品クリップ",
   "MVs, short films, fashion, action and talks from the same personas. Tap a clip to watch it in full with sound.": "同じ persona による MV、短編、ファッション、アクション、トーク。クリップをタップすると音声付きで全編を観られます。",

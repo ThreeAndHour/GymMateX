@@ -351,6 +351,9 @@ nav.links a{white-space:nowrap;padding:6px 10px;border-radius:999px;font-size:13
 .pc .featbadge{top:auto;bottom:74px;left:12px}
 .pc.isfeat{border-color:var(--copper)}
 .tzimg[data-bg]{background-size:cover;background-position:center}
+/* Become a model teaser: BTS · 1, 2, THREE clip from X (5 Dec 2026) */
+.tzv{overflow:hidden}.tzv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 8%;display:block}
+.tzv .tg{position:absolute;left:6px;bottom:6px;z-index:2;white-space:nowrap}@media(max-width:859px){.tzv .tg{font-size:8.5px;padding:2px 6px}}
 @media(min-width:860px){.tzgrid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1100px){.tzgrid{grid-template-columns:repeat(4,1fr)}}
 .page-academy #academy > .shead{display:none}
@@ -604,7 +607,7 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:34px 0 44px;back
       <a class="tz js-nav" data-to="vote" href="#"><div class="tzimg" id="tzVoteImg"></div><div class="tzb"><span class="kicker" id="tzVoteWk"></span><b data-t="vote_h"></b><span id="tzVoteLead" class="muted"></span><span class="go" data-t="vote_now"></span></div></a>
       <a class="tz js-nav" data-to="portfolio" href="#"><div class="tzmosaic" id="tzPort"></div><div class="tzb"><span class="kicker" id="tzPortN"></span><b data-t="port_h"></b><span class="muted" data-t="port_sub"></span><span class="go" data-t="open_port"></span></div></a>
       <a class="tz js-nav feat" id="featCard" data-to="portfolio" href="#"><div class="tzimg featimg" id="featImg"><span class="featbadge" data-t="feat_badge"></span><span class="tg" id="featTag"></span></div><div class="tzb"><span class="kicker" id="featMonth"></span><b id="featName"></b><span class="muted" id="featBio"></span><span class="go" data-t="feat_go"></span></div></a>
-      <a class="tz js-nav" data-to="academy" href="#"><div class="tzimg" data-bg="wix:gym"></div><div class="tzb"><span class="kicker">ThB.Ho Talent · 20+</span><b data-t="acad_tz"></b><span class="muted" data-t="acad_tz_d"></span><span class="go" data-t="acad_go"></span></div></a>
+      <a class="tz js-nav" data-to="academy" href="#"><div class="tzimg tzv"><video id="tzModelVid" muted loop playsinline preload="metadata" poster="https://pbs.twimg.com/media/HLBgWrBaUAA-1BK.jpg" aria-label="BTS · 1, 2, THREE" data-src="https://video.twimg.com/amplify_video/2067248087228444672/vid/avc1/720x1280/DJ5zvzqJ3UDmpOJB.mp4?tag=28"></video><span class="tg ai">Hybrid AI clip</span></div><div class="tzb"><span class="kicker">ThB.Ho Talent · 20+</span><b data-t="acad_tz"></b><span class="muted" data-t="acad_tz_d"></span><span class="go" data-t="acad_go"></span></div></a>
     </div>
   </section>
 
@@ -1643,6 +1646,12 @@ function toast(msg){ const el=document.getElementById("toast"); el.textContent=m
 function renderStatic(){
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-t]").forEach(el=>{ el.textContent = t(el.dataset.t); });
+  (function(){ const v=document.getElementById("tzModelVid"); if(!v||v.dataset.on) return; v.dataset.on="1";
+    const save=(navigator.connection&&navigator.connection.saveData)||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
+    const start=()=>{ if(!v.src) v.src=v.dataset.src; const p=v.play(); if(p&&p.catch) p.catch(()=>{}); };
+    if(save) return;
+    if("IntersectionObserver" in window){ new IntersectionObserver((es)=>es.forEach(e=>{ if(e.isIntersecting) start(); else { try{v.pause();}catch(_){} } }),{threshold:.25}).observe(v); } else start();
+  })();
   document.querySelectorAll(".js-club").forEach(a=>{ a.href = "https://creators.thbho.com/krubb/club" + (lang==="th" ? "?lang=th" : "?lang=en"); });
   document.querySelectorAll(".js-line").forEach(a=>{ a.href = lineFor("hi"); });
   document.querySelectorAll("img[data-img]").forEach(im=>{ if(!im.src){ im.addEventListener("error",()=>im.classList.add("broken")); im.src = imgSrc(im.dataset.img, 900, 675); } });

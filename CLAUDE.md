@@ -7,6 +7,7 @@ The real-estate site is a different repo (ThBHo/thbho.github.io, https://thbho.c
 
 ## Core selling point (Thor, 5 Dec 2026)
 The main target creator is the introvert: someone with something to say who does not want to show their face or tell their whole life every day (most creator tools assume an extrovert). Thor's own story is the proof: he once used his real face and real life, stopped within 3 months, and for 5+ years has worked only through Three, B. and Hour. Three lines are live on Persona Network (hero `.forwho`, founder story `.story` in #idea, `.boldnote` under #personas) and Creators (hero `.forwho` under the persona line, `.story` + `.boldnote` in #creators): "For people who have something to say…", "The founder's story…", "Your persona can be bold in ways you never have to force yourself to be." Keep this angle on new creator-side pages.
+Update 6 Dec 2026 (Thor, via 00 Sync Index): the main target group for all Creator · BL · Persona work is "introvert สายอาร์ต ที่อยากสร้างผลงาน แต่ไม่กล้าเปิดหน้า" (art-minded introverts who want to create but don't dare show their face). Copy, images, offers, application forms and posts think of them first and lead with "create without showing your face (use a persona / Hybrid AI)". Where a page or form still names the old audience (fitness creators, subscription creators, influencers, models, art lovers), propose the change "(เสนอ)" and wait for Thor's OK before editing.
 
 ## Pages in this chat's scope
 | Page | What it is |

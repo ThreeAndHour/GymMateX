@@ -83,7 +83,7 @@ THBHO_I18N_ADD('zh', {
   "Preview page · launching soon": "预览页面 · 即将上线",
   "Three × Hour · \"Ve con la corriente, crece con el agua.\" · real work by Hybrid AI personas": "Three × Hour · \"Ve con la corriente, crece con el agua.\" · Hybrid AI 角色的真实作品",
   "One real person <em>can have many faces</em>, and every face can work for you": "一个真实的人<em>可以拥有多张面孔</em>，每张面孔都能替你工作",
-  "A directory of Hybrid AI personas and opt-in real-face creators, ready for any legal job. Each owner decides whether to show their real face, and their real identity always stays private.": "这是 Hybrid AI 角色和自愿露脸创作者的名录，可承接任何合法工作。每位本人自行决定是否露出真实面孔，真实身份始终保密。",
+  "A network of Hybrid AI personas and real creators, ready for every kind of job (legal only). The real owner holds the reins from behind the scenes and is free to choose whether to show their face or not.": "由 Hybrid AI Persona 与真人创作者组成的网络，随时承接各类工作（仅限合法）。真正的主人在幕后掌控方向，可以自由选择是否露脸。",
   "Hire a persona / collab": "聘用角色 / 合作",
   "Build your own persona": "打造你自己的角色",
   "The idea": "理念",

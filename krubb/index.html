@@ -544,6 +544,7 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:34px 0 44px;back
       <a class="js-nav" data-to="vote" href="#" data-t="nav_vote"></a>
       <a class="js-nav" data-to="portfolio" href="#" data-t="nav_portfolio"></a>
       <a class="js-nav" data-to="academy" href="#" data-t="nav_academy"></a>
+      <a class="js-club" href="https://creators.thbho.com/krubb/club" data-t="nav_club"></a>
       <a class="js-nav" data-to="home" data-hash="week" href="#" data-t="nav_week"></a>
       <a class="js-nav" data-to="home" data-hash="pass" href="#" data-t="nav_pass"></a>
     </nav>
@@ -560,6 +561,7 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:34px 0 44px;back
     <a class="js-nav" data-to="vote" href="#" data-t="nav_vote"></a>
     <a class="js-nav" data-to="portfolio" href="#" data-t="nav_portfolio"></a>
     <a class="js-nav" data-to="academy" href="#" data-t="nav_academy"></a>
+      <a class="js-club" href="https://creators.thbho.com/krubb/club" data-t="nav_club"></a>
   </nav>
 </header>
 
@@ -1096,6 +1098,7 @@ leading:["นำอยู่", "Leading", "领先", "トップ", "1위", "Лид
 items:["ผลงาน", "items", "件作品", "点", "개", "работ", "piezas"],
 stories_lead:["เรื่องไลฟ์สไตล์ hunk ฟิตเนส และฟีล BL ถ่ายในพื้นที่จริงของ Krubb อัปเดตทุกสัปดาห์", "Lifestyle, hunk, fitness and BL-vibe stories shot in Krubb's own spaces, new every week.", "在 Krubb 真实空间拍摄的生活方式、型男、健身与 BL 氛围故事，每周更新。", "Krubbの実際の空間で撮影したライフスタイル、ハンク、フィットネス、BLムードのストーリー。毎週更新。", "Krubb의 실제 공간에서 촬영한 라이프스타일, 헝크, 피트니스, BL 무드 스토리. 매주 업데이트.", "Лайфстайл, ханки, фитнес и BL-настроение — снято в пространствах Krubb, каждую неделю новое.", "Lifestyle, hunk, fitness y vibra BL, grabado en los espacios de Krubb, nuevo cada semana."],
 back_home:["← หน้าหลัก Krubb", "← Krubb home", "← Krubb 首页", "← Krubbホーム", "← Krubb 홈", "← Главная Krubb", "← Inicio Krubb"],
+nav_club:["Krubb Club", "Krubb Club", "Krubb Club", "Krubb Club", "Krubb Club", "Krubb Club", "Krubb Club"],
 nav_academy:["Academy", "Academy", "Academy", "Academy", "Academy", "Academy", "Academy"],
 acad_h:["ThB.Ho Talent · Hunk/Fit Academy", "ThB.Ho Talent · Hunk/Fit Academy", "ThB.Ho Talent · Hunk/Fit Academy", "ThB.Ho Talent · Hunk/Fit Academy", "ThB.Ho Talent · Hunk/Fit Academy", "ThB.Ho Talent · Hunk/Fit Academy", "ThB.Ho Talent · Hunk/Fit Academy"],
 acad_lead:["ปั้นนายแบบสายฟิตเนส PT เวลเนส BL และกรูมมิ่ง ระดับ 2 ที่ Krubb รุ่นแรกรับ 6–10 คน อายุ 20+ ไม่มีค่าสมัคร", "We develop Level-2 fitness, PT, wellness, BL and grooming models at Krubb. First cohort: 6–10 people, 20+, no application fee.", "在 Krubb 培养健身、私教、身心健康、BL 与理容方向的 Level 2 模特。首期 6–10 人，20 岁以上，免报名费。", "Krubbでフィットネス、PT、ウェルネス、BL、グルーミング系のLevel 2モデルを育成。第1期6〜10名、20歳以上、応募無料。", "Krubb에서 피트니스·PT·웰니스·BL·그루밍 Level 2 모델을 육성합니다. 1기 6–10명, 20세 이상, 지원비 없음.", "Готовим моделей Level 2 в фитнесе, PT, велнесе, BL и груминге в Krubb. Первый набор — 6–10 человек, 20+, без взноса.", "Formamos modelos Level 2 de fitness, PT, bienestar, BL y grooming en Krubb. Primera promoción: 6–10 personas, 20+, sin cuota."],
@@ -1640,6 +1643,7 @@ function toast(msg){ const el=document.getElementById("toast"); el.textContent=m
 function renderStatic(){
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-t]").forEach(el=>{ el.textContent = t(el.dataset.t); });
+  document.querySelectorAll(".js-club").forEach(a=>{ a.href = "https://creators.thbho.com/krubb/club" + (lang==="th" ? "?lang=th" : "?lang=en"); });
   document.querySelectorAll(".js-line").forEach(a=>{ a.href = lineFor("hi"); });
   document.querySelectorAll("img[data-img]").forEach(im=>{ if(!im.src){ im.addEventListener("error",()=>im.classList.add("broken")); im.src = imgSrc(im.dataset.img, 900, 675); } });
   heroShow();

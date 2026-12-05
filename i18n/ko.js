@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ko', {
+  "<b>Note:</b> some parts of this idea may not be possible in today's world yet, but everything is changing fast over the next 3–5 years.": "<b>참고:</b> 이 구상의 일부는 오늘날의 세상에서는 아직 불가능할 수 있지만, 앞으로 3–5년 사이에 모든 것이 빠르게 바뀌고 있습니다.",
   "For people who have something to say, but don't want to show their face or their whole life every day.": "하고 싶은 말은 있지만 매일 얼굴과 삶 전체를 드러내고 싶지는 않은 사람들을 위해.",
   "Our founder once did what creators are told to do: real face, real life, every day. He stopped within three months; it wasn't who he is. For five years he has worked through Three, B. and Hour instead, saying what he wants to say without giving away all of himself.": "창립자도 한때 크리에이터라면 해야 한다는 대로 했습니다. 실제 얼굴, 실제 삶, 매일. 석 달도 안 돼 그만뒀습니다. 그건 그가 아니었으니까요. 지난 5년 동안 그는 Three, B., Hour를 통해 일하며, 자신을 전부 내주지 않고도 하고 싶은 말을 해 왔습니다.",
   "Your persona can be bold in ways you never have to force yourself to be.": "당신의 persona는 당신이 억지로 될 필요 없는 방식으로 대담해질 수 있습니다.",

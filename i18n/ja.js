@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ja', {
+  "<b>Note:</b> some parts of this idea may not be possible in today's world yet, but everything is changing fast over the next 3–5 years.": "<b>注記：</b>この考え方の一部は、今日の世界ではまだ実現できないかもしれません。しかし、これからの3〜5年ですべてが急速に変わりつつあります。",
   "For people who have something to say, but don't want to show their face or their whole life every day.": "伝えたいことはあるけれど、毎日顔や生活のすべてを見せたくはない人のために。",
   "Our founder once did what creators are told to do: real face, real life, every day. He stopped within three months; it wasn't who he is. For five years he has worked through Three, B. and Hour instead, saying what he wants to say without giving away all of himself.": "創業者もかつては、クリエイターなら当然とされることをしていました。素顔、ありのままの生活、毎日。3か月もたたずにやめました。それは彼ではなかったからです。この5年、彼は Three、B.、Hour を通して働き、自分のすべてを差し出すことなく、伝えたいことを伝えてきました。",
   "Your persona can be bold in ways you never have to force yourself to be.": "あなたの persona は、あなたが無理をしてまでなる必要のない大胆さを持てます。",

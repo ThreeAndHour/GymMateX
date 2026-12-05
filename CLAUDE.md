@@ -5,6 +5,9 @@ Live site: https://creators.thbho.com (GitHub Pages, custom domain since 10 Nov 
 Old links `threeandhour.github.io/GymMateX/...` redirect here. Never delete the `CNAME` file.
 The real-estate site is a different repo (ThBHo/thbho.github.io, https://thbho.com) with its own chats; do not edit it from here.
 
+## Core selling point (Thor, 5 Dec 2026)
+The main target creator is the introvert: someone with something to say who does not want to show their face or tell their whole life every day (most creator tools assume an extrovert). Thor's own story is the proof: he once used his real face and real life, stopped within 3 months, and for 5+ years has worked only through Three, B. and Hour. Three lines are live on Persona Network (hero `.forwho`, founder story `.story` in #idea, `.boldnote` under #personas) and Creators (hero `.forwho` under the persona line, `.story` + `.boldnote` in #creators): "For people who have something to say…", "The founder's story…", "Your persona can be bold in ways you never have to force yourself to be." Keep this angle on new creator-side pages.
+
 ## Pages in this chat's scope
 | Page | What it is |
 |---|---|
@@ -67,7 +70,7 @@ FitFantasy and O2OEventsVR keep their own orange theme.
 ## Shared files (edit with care: every page uses them)
 - `thbho-i18n.js` + `i18n/{zh,ru,ko,ja,es}.js`: 7 languages. In HTML, Thai and English are written inline as
   `<span lang="th">…</span><span lang="en">…</span>`. The other 5 come from the i18n files, keyed by the exact English text:
-  add a new key right after the opening `{` of each file. After changing i18n files bump `?v=N` in `thbho-i18n.js` (currently 76).
+  add a new key right after the opening `{` of each file. After changing i18n files bump `?v=N` in `thbho-i18n.js` (currently 77).
 - `x-media.js`: `window.THBHO_X = {id: {mp4 (~720p), poster, w, h, hd (1080p)}}` for X videos.
 - `thbho-player.js`: poster + play button → `<video referrerpolicy="no-referrer">`, swaps to `hd` in full screen.
 - `thbho-ytlist.js`: YouTube playlist player that skips videos YouTube refuses to embed.

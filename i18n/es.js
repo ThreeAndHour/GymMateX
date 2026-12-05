@@ -1,4 +1,8 @@
 THBHO_I18N_ADD('es', {
+  "For people who have something to say, but don't want to show their face or their whole life every day.": "Para quienes tienen algo que decir, pero no quieren mostrar su cara ni toda su vida cada día.",
+  "Our founder once did what creators are told to do: real face, real life, every day. He stopped within three months; it wasn't who he is. For five years he has worked through Three, B. and Hour instead, saying what he wants to say without giving away all of himself.": "Nuestro fundador hizo una vez lo que se les dice a los creadores: cara real, vida real, todos los días. Lo dejó en menos de tres meses; no era él. Desde hace cinco años trabaja a través de Three, B. y Hour, diciendo lo que quiere decir sin entregar todo de sí mismo.",
+  "Your persona can be bold in ways you never have to force yourself to be.": "Tu persona puede ser audaz de maneras que tú nunca tendrás que forzarte a ser.",
+  "The founder's story": "La historia del fundador",
   "#ColdWarMission · chuunibyou style": "#ColdWarMission · estilo chuunibyou",
   "Drama MV": "MV dramático",
   "Luxury MV": "MV de lujo",

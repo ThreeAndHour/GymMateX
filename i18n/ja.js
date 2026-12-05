@@ -1,4 +1,8 @@
 THBHO_I18N_ADD('ja', {
+  "For people who have something to say, but don't want to show their face or their whole life every day.": "伝えたいことはあるけれど、毎日顔や生活のすべてを見せたくはない人のために。",
+  "Our founder once did what creators are told to do: real face, real life, every day. He stopped within three months; it wasn't who he is. For five years he has worked through Three, B. and Hour instead, saying what he wants to say without giving away all of himself.": "創業者もかつては、クリエイターなら当然とされることをしていました。素顔、ありのままの生活、毎日。3か月もたたずにやめました。それは彼ではなかったからです。この5年、彼は Three、B.、Hour を通して働き、自分のすべてを差し出すことなく、伝えたいことを伝えてきました。",
+  "Your persona can be bold in ways you never have to force yourself to be.": "あなたの persona は、あなたが無理をしてまでなる必要のない大胆さを持てます。",
+  "The founder's story": "創業者のストーリー",
   "#ColdWarMission · chuunibyou style": "#ColdWarMission · 中二病スタイル",
   "Drama MV": "ドラマMV",
   "Luxury MV": "ラグジュアリーMV",

@@ -82,7 +82,7 @@ THBHO_I18N_ADD('es', {
   "Hire / collab": "Contratar / colaborar",
   "Preview page · launching soon": "Página de vista previa · próximamente",
   "Three × Hour · \"Ve con la corriente, crece con el agua.\" · real work by Hybrid AI personas": "Three × Hour · \"Ve con la corriente, crece con el agua.\" · trabajo real de personas Hybrid AI",
-  "One real person <em>can have many faces</em>, and every face can take work": "Una persona real <em>puede tener muchas caras</em>, y cada cara puede aceptar trabajo",
+  "One real person <em>can have many faces</em>, and every face can work for you": "Una persona real <em>puede tener muchas caras</em>, y cada cara puede trabajar por ti",
   "A directory of Hybrid AI personas and opt-in real-face creators, ready for any legal job. Each owner decides whether to show their real face, and their real identity always stays private.": "Un directorio de personas Hybrid AI y creadores que muestran su cara por decisión propia, listos para cualquier trabajo legal. Cada dueño decide si muestra su cara real, y su identidad real siempre se mantiene privada.",
   "Hire a persona / collab": "Contratar una persona / colaborar",
   "Build your own persona": "Crea tu propia persona",

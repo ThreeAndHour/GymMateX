@@ -82,7 +82,7 @@ THBHO_I18N_ADD('ko', {
   "Hire / collab": "섭외 / 콜라보",
   "Preview page · launching soon": "미리보기 페이지 · 곧 오픈",
   "Three × Hour · \"Ve con la corriente, crece con el agua.\" · real work by Hybrid AI personas": "Three × Hour · \"Ve con la corriente, crece con el agua.\" · Hybrid AI 페르소나의 실제 작업",
-  "One real person <em>can have many faces</em>, and every face can take work": "한 명의 실제 사람이 <em>여러 얼굴을 가질 수 있고</em>, 모든 얼굴이 일을 받을 수 있습니다",
+  "One real person <em>can have many faces</em>, and every face can work for you": "한 명의 실제 사람이 <em>여러 얼굴을 가질 수 있고</em>, 모든 얼굴이 당신을 대신해 일할 수 있습니다",
   "A directory of Hybrid AI personas and opt-in real-face creators, ready for any legal job. Each owner decides whether to show their real face, and their real identity always stays private.": "Hybrid AI 페르소나와 동의한 실제 얼굴 크리에이터의 디렉터리로, 합법적인 모든 일을 받습니다. 본인은 실제 얼굴 공개 여부를 직접 정하고, 실제 신원은 항상 비공개로 유지됩니다.",
   "Hire a persona / collab": "페르소나 섭외 / 콜라보",
   "Build your own persona": "나만의 페르소나 만들기",

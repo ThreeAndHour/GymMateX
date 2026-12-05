@@ -1,6 +1,7 @@
 THBHO_I18N_ADD('ja', {
+  "You can apply without showing your face: start with a persona.": "顔を出さなくても応募できます。persona から始めましょう。",
   "<b>Note:</b> some parts of this idea may not be possible in today's world yet, but everything is changing fast over the next 3–5 years.": "<b>注記：</b>この考え方の一部は、今日の世界ではまだ実現できないかもしれません。しかし、これからの3〜5年ですべてが急速に変わりつつあります。",
-  "For people who have something to say, but don't want to show their face or their whole life every day.": "伝えたいことはあるけれど、毎日顔や生活のすべてを見せたくはない人のために。",
+  "For art-minded introverts who want to create, without showing their face.": "作品をつくりたいけれど、顔は出したくない。アート好きな内向型の人のために。",
   "Our founder once did what creators are told to do: real face, real life, every day. He stopped within three months; it wasn't who he is. For five years he has worked through Three, B. and Hour instead, saying what he wants to say without giving away all of himself.": "創業者もかつては、クリエイターなら当然とされることをしていました。素顔、ありのままの生活、毎日。3か月もたたずにやめました。それは彼ではなかったからです。この5年、彼は Three、B.、Hour を通して働き、自分のすべてを差し出すことなく、伝えたいことを伝えてきました。",
   "Your persona can be bold in ways you never have to force yourself to be.": "あなたの persona は、あなたが無理をしてまでなる必要のない大胆さを持てます。",
   "The founder's story": "創業者のストーリー",
@@ -325,7 +326,7 @@ THBHO_I18N_ADD('ja', {
   "The full plan is an insider document, shared only with people interested in working with ThB.Ho.": "完全版のプランは内部資料で、ThB.Ho との協業に関心のある方にのみ共有します。",
   "Send a link to your work, or simply tell us your idea, and we'll talk about the right collab with Three, B. or Hour.": "作品のリンクを送るか、アイデアを聞かせてください。Three、B.、Hour とのぴったりなコラボを一緒に考えましょう。",
   "Cohorts of 6–10, beginners welcome — portrait &amp; body, subscription-platform work, event &amp; documentary, fashion &amp; concept art.": "各回 6〜10 名、初心者歓迎 — ポートレートとボディ、会員制プラットフォーム向け作品、イベントとドキュメンタリー、ファッションとコンセプトアート。",
-  "For fitness and physique creators, subscription-platform creators, lifestyle influencers, models, and art lovers who want to start creating. Answer 6 questions to see which persona fits you best and which collab formats make sense. This page stores nothing about you.": "フィットネス・フィジーク系クリエイター、会員制プラットフォームのクリエイター、ライフスタイル系インフルエンサー、モデル、そして創作を始めたいアート好きの方へ。6 つの質問に答えて、最も相性のいいペルソナと合うコラボ形式を確認しましょう。このページはあなたの情報を保存しません。",
+  "For art-minded introverts who want to create without showing their face, and for creators, models and influencers who want to collab. Answer 6 questions to see which persona fits you best and which collab formats make sense. This page stores nothing about you.": "顔を出さずに作品をつくりたいアート好きな内向型の人と、コラボしたいクリエイター・モデル・インフルエンサーのために。6つの質問に答えて、どの persona がいちばん合うか、どんなコラボ形式が向いているかを確かめましょう。このページはあなたの情報を保存しません。",
   "Creators, influencers, models and art lovers: answer 6 questions to see whether Three, B. or Hour is your match, and which collab fits.": "クリエイター、インフルエンサー、モデル、アート好きの皆さんへ：6 つの質問に答えて、Three・B.・Hour の誰と相性がいいか、どのコラボが合うかを確認しましょう。",
   "Which describes you best?": "あなたに一番近いのは？",
   "Just starting / art lover": "始めたばかり / アート好き",

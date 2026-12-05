@@ -5,7 +5,9 @@
  * It:
  *  - writes the title, description, every question, help text and choice in Thai + English
  *  - stops collecting emails through Google sign-in and adds a plain Email question instead
- *  - keeps only name, email, contact, social links, persona, content level and the
+ *  - 6 Dec 2026: leads with art-minded introverts who don't want to show their face; social links optional,
+ *    'no channel yet' / 'off camera' choices added; footer link is WIDEROOMS X ThB.Ho (x.com/widerooms)
+ *  - keeps only name, email, contact, persona, content level and the
  *    confirmation required (the confirmation needs all 3 boxes); everything else optional
  *  - points links to https://thbho.com/ and https://creators.thbho.com/
  *
@@ -39,14 +41,14 @@ function updateCollabForm() {
   form.setDescription(
     'Collab กับ Hybrid AI Persona: Three · B. · Hour — content มากขึ้น ถ่ายจริงน้อยลง\n' +
     'Collab with Hybrid AI Personas Three · B. · Hour — more content, less real shooting.\n\n' +
-    'สำหรับครีเอเตอร์สายฟิตเนส ครีเอเตอร์บน platform สมาชิก influencer นายแบบ และคนรักศิลปะ · คุณกำหนดระดับเนื้อหาเอง และผลงานเป็นของคุณ\n' +
-    'For fitness and physique creators, subscription creators, influencers, models and art lovers. You choose your content level and you own your work.\n\n' +
+    'สำหรับ introvert สายอาร์ตที่อยากสร้างผลงานแต่ไม่อยากเปิดหน้า (ใช้ persona หรือ Hybrid AI แทนได้) รวมถึงครีเอเตอร์ นายแบบ และ influencer ที่อยากต่อยอด · ไม่ต้องเปิดหน้าก็สมัครได้ · คุณกำหนดระดับเนื้อหาเอง และผลงานเป็นของคุณ\n' +
+    'For art-minded introverts who want to create without showing their face (a persona or Hybrid AI can front for you), and for creators, models and influencers who want to grow. You can apply without showing your face. You choose your content level and you own your work.\n\n' +
     'ใช้เวลาราว 3 นาที · ตอบกลับภายใน 3 วันทำการ · ข้อมูลใช้เพื่อพิจารณางาน collab เท่านั้น · ไม่ต้องล็อกอิน Google\n' +
     'About 3 minutes · We reply within 3 working days · Your info is only used to review collabs · No Google sign-in needed.\n\n' +
     'ThB.Ho Creators: https://creators.thbho.com/ThBHoCreators.html\n' +
     'Portfolio: https://creators.thbho.com/ThBHoPortfolio.html\n' +
     'Hybrid AI by ThB.Ho: https://thbho.com/AIGymmateXFactory.html\n' +
-    'WIDEROOMS: https://thbho.com/EngWiderooms.html'
+    'WIDEROOMS X ThB.Ho: https://x.com/widerooms'
   );
   try { form.setEmailCollectionType(FormApp.EmailCollectionType.DO_NOT_COLLECT); } catch (e) { form.setCollectEmail(false); }
   try { form.setRequireLogin(false); } catch (e) {}
@@ -84,9 +86,9 @@ function updateCollabForm() {
   // ---- questions: [key, type, title, help, required, choices, other] ----
   var Q = [
     ['name', 'text', 'ชื่อ creator หรือชื่อ persona · Creator or persona name', null, true],
-    ['social', 'para', 'ลิงก์โซเชียลหลัก · Main social links', 'IG, TikTok, YouTube, X หรือ platform สมาชิก บรรทัดละลิงก์ · IG, TikTok, YouTube, X or subscription platform — one per line', true],
+    ['social', 'para', 'ลิงก์โซเชียลหลัก · Main social links', 'IG, TikTok, YouTube, X หรือ platform สมาชิก บรรทัดละลิงก์ · ยังไม่มีช่อง เว้นว่างได้ · IG, TikTok, YouTube, X or subscription platform — one per line · No channel yet? Leave it blank', false],
     ['followers', 'mc', 'ผู้ติดตามรวมทุก platform · Total followers (all platforms)', null, false,
-      ['เพิ่งเริ่ม · ต่ำกว่า 1K · Just starting · under 1K', '1K–10K', '10K–100K', '100K+']],
+      ['ยังไม่มีช่อง · อยากเริ่มจาก persona · No channel yet · want to start with a persona', 'เพิ่งเริ่ม · ต่ำกว่า 1K · Just starting · under 1K', '1K–10K', '10K–100K', '100K+']],
     ['where', 'cb', 'ถ่ายงานได้ที่ไหน? · Where can you shoot?', null, false,
       ['กรุงเทพฯ — ถ่ายในเมือง · Bangkok — city shoots', 'พัทยา–EEC — ทะเล เรือยอชต์ วิลล่า · Pattaya–EEC — sea, yacht, villa',
        'ทางไกล — ส่ง footage มา · Remote — I send footage', 'ไปทริป 3 วัน 2 คืนได้ · Can join a 3D2N trip']],
@@ -94,7 +96,7 @@ function updateCollabForm() {
       ['อีเมล · Email', 'DM ทาง X · X DM', 'DM ทาง Instagram · Instagram DM', 'LINE'], true],
     ['mbti', 'text', 'MBTI ของคุณ (ไม่บังคับ) · Your MBTI (optional)', 'ทำแบบทดสอบฟรี · Free test: https://www.16personalities.com', false],
     ['kind', 'cb', 'คุณเป็นครีเอเตอร์สายไหน? · What kind of creator are you?', null, false,
-      ['ฟิตเนสและสายกล้าม · Fitness & physique', 'Platform สมาชิก · Subscription platform', 'Influencer ไลฟ์สไตล์และท่องเที่ยว · Lifestyle & travel influencer',
+      ['Introvert สายอาร์ต · อยากสร้างผลงานโดยไม่เปิดหน้า · Art-minded introvert · want to create without showing my face', 'ฟิตเนสและสายกล้าม · Fitness & physique', 'Platform สมาชิก · Subscription platform', 'Influencer ไลฟ์สไตล์และท่องเที่ยว · Lifestyle & travel influencer',
        'ครีเอเตอร์คู่หรือ duo · Couple or duo creator', 'นายแบบ · Model', 'ช่างภาพ ผู้กำกับ หรือศิลปิน · Photographer, director or artist',
        'เพิ่งเริ่ม หรือคนรักศิลปะ · Just starting or art lover'], true],
     ['level', 'mc', 'ระดับเนื้อหาที่คุณทำเป็นปกติ · Content level you usually make',
@@ -105,7 +107,8 @@ function updateCollabForm() {
        'ยังไม่แน่ใจ · Not sure yet']],
     ['vibe', 'mc', 'สไตล์ของคุณหน้ากล้อง · Your on-camera vibe', null, false,
       ['นิ่ง ลึก เล่าเรื่อง · Calm, deep storyteller', 'มั่นใจ พรีเมียม มีแผน · Confident, premium, has a plan',
-       'พลังเยอะ กล้า สนุก · High-energy, bold, playful', 'ปรับได้ตามงาน · Adapts to the job']],
+       'พลังเยอะ กล้า สนุก · High-energy, bold, playful', 'ปรับได้ตามงาน · Adapts to the job',
+       'ไม่อยากอยู่หน้ากล้อง · ให้ persona ออกแทน · Prefer to stay off camera · let a persona front for me']],
     ['ai', 'mc', 'เคยใช้เครื่องมือ AI ไหม? · Experience with AI tools', null, false,
       ['ยังไม่เคย · Never tried', 'ลองมาบ้าง · Tried a few', 'ใช้เป็นประจำ · Use them regularly']],
     ['want', 'cb', 'อยากได้อะไรจาก collab มากที่สุด? · What do you want most from a collab?', null, false,

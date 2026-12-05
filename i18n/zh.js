@@ -1,6 +1,7 @@
 THBHO_I18N_ADD('zh', {
+  "You can apply without showing your face: start with a persona.": "不露脸也可以申请：从一个 persona 开始就好。",
   "<b>Note:</b> some parts of this idea may not be possible in today's world yet, but everything is changing fast over the next 3–5 years.": "<b>注：</b>这个理念中的某些部分在今天的世界里也许还无法实现，但在未来 3–5 年里，一切都在飞速改变。",
-  "For people who have something to say, but don't want to show their face or their whole life every day.": "写给有话想说、却不想每天露脸、也不想把整个生活摊开的人。",
+  "For art-minded introverts who want to create, without showing their face.": "写给想创作作品、却不想露脸的内向艺术型的人。",
   "Our founder once did what creators are told to do: real face, real life, every day. He stopped within three months; it wasn't who he is. For five years he has worked through Three, B. and Hour instead, saying what he wants to say without giving away all of himself.": "我们的创始人也曾照着创作者“应该做的”去做：真实的脸、真实的生活、每天更新。不到三个月他就停了，因为那不是他。五年来，他改为通过 Three、B. 和 Hour 工作，说出想说的话，而不必交出全部的自己。",
   "Your persona can be bold in ways you never have to force yourself to be.": "你的 persona 可以替你大胆，而你永远不必勉强自己。",
   "The founder's story": "创始人的故事",
@@ -325,7 +326,7 @@ THBHO_I18N_ADD('zh', {
   "The full plan is an insider document, shared only with people interested in working with ThB.Ho.": "完整计划为内部文件，仅向有意与 ThB.Ho 合作的人开放。",
   "Send a link to your work, or simply tell us your idea, and we'll talk about the right collab with Three, B. or Hour.": "发来你的作品链接，或直接说说你的想法，我们一起聊聊与 Three、B. 或 Hour 合作的合适方式。",
   "Cohorts of 6–10, beginners welcome — portrait &amp; body, subscription-platform work, event &amp; documentary, fashion &amp; concept art.": "每期 6–10 人，欢迎新手 — 人像与形体、会员平台作品、活动与纪实、时尚与概念艺术。",
-  "For fitness and physique creators, subscription-platform creators, lifestyle influencers, models, and art lovers who want to start creating. Answer 6 questions to see which persona fits you best and which collab formats make sense. This page stores nothing about you.": "适合健身与形体创作者、会员平台创作者、生活方式网红、模特，以及想开始创作的艺术爱好者。回答 6 个问题，看看哪个角色最适合你，以及适合哪些合作形式。本页面不保存你的任何信息。",
+  "For art-minded introverts who want to create without showing their face, and for creators, models and influencers who want to collab. Answer 6 questions to see which persona fits you best and which collab formats make sense. This page stores nothing about you.": "写给想创作却不想露脸的内向艺术型的人，也写给想合作的创作者、模特和网红。回答 6 个问题，看看哪个 persona 最适合你，以及适合哪些合作形式。本页面不会保存你的任何信息。",
   "Creators, influencers, models and art lovers: answer 6 questions to see whether Three, B. or Hour is your match, and which collab fits.": "创作者、网红、模特和艺术爱好者：回答 6 个问题，看看你与 Three、B. 还是 Hour 最合拍，以及哪种合作适合你。",
   "Which describes you best?": "哪一项最符合你？",
   "Just starting / art lover": "刚起步 / 艺术爱好者",

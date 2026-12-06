@@ -109,6 +109,8 @@ nav a.nl:hover{color:var(--ink)}
 html[lang="th"] .tagline{font-size:clamp(14px,4.3vw,23px);white-space:nowrap;max-width:none}
 @media (min-width:880px){html[lang="th"] .tagline{font-size:clamp(17px,1.75vw,23px)}}
 .hero .hl{color:var(--hero-ink2);max-width:54ch;margin:0 0 22px}
+.hero .forwho{color:var(--hero-gold,#E0B96B);font-size:.95em;max-width:54ch;margin:-10px 0 22px;font-weight:500}
+.hero .forwho .nw{white-space:nowrap}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
 .hero .btn{color:var(--hero-ink);border-color:var(--hero-line)}
 .hero .btn.solid{background:var(--hero-gold);border-color:var(--hero-gold);color:#1A1305}
@@ -406,7 +408,7 @@ footer .wrap{display:grid;gap:14px}
 
 <noscript><p style="padding:20px">กรุณาเปิด JavaScript เพื่อดูเนื้อหาในหน้านี้ · This page needs JavaScript to show its content.</p></noscript>
 
-<script src="bl-content.js?v=4"></script>
+<script src="bl-content.js?v=5"></script>
 <script src="thbho-analytics.js?v=5" defer></script>
 <script>
 (function(){
@@ -462,6 +464,7 @@ footer .wrap{display:grid;gap:14px}
       '<h1 id="h-hero">Hybrid BL Network <em>&amp;</em> Creator Lab</h1>'+
       '<p class="tagline">'+e(t.taglines[S.tagline]||t.taglines[0])+'</p>'+
       '<p class="hl">'+e(t.lead)+'</p>'+
+      (t.forwho?'<p class="forwho">'+(S.lang==="th"?t.forwho.split(" ").map(function(w){return '<span class="nw">'+e(w)+'</span>';}).join(" "):e(t.forwho))+'</p>':'')+
       '<div class="cta"><a class="btn solid" href="#join">'+e(t.cta1)+'</a><a class="btn" href="#flagship">'+e(t.cta2)+'</a></div></div>'+
       '<div><div class="hmedia">'+media+'</div><p class="credit">'+e(t.credit)+'</p></div>';
   }

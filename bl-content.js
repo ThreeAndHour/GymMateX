@@ -73,6 +73,7 @@ window.BL_CONTENT = {
         "ทุกคนมีเรื่องรักของตัวเอง มาทำให้เป็นหนังกัน"
       ],
       lead: "ที่นี่คือพื้นที่ของแฟน BL ทุกเพศ มาเรียน แลกเปลี่ยนความรู้ และทำหนังหรือซีรีส์ของตัวเองด้วยเครื่องมือ AI โดยมีงานของธอร์เป็นตัวอย่างให้ดูก่อนลงมือ",
+      forwho: "สำหรับครีเอเตอร์ทุกแบบ รวมถึง introvert สายอาร์ตที่อยากสร้างผลงาน แต่ไม่อยากเปิดหน้า",
       cta1: "ร่วมเป็นผู้สร้าง",
       cta2: "ดูผลงานตัวอย่าง",
       media: "[รอภาพ/วิดีโอ hero จากธอร์ · 16:9]",
@@ -284,6 +285,7 @@ window.BL_CONTENT = {
         "Everyone has a love story. Come make yours a film"
       ],
       lead: "A place for BL fans of every gender to learn, share what they know, and make their own films or series with AI tools. Thor's work is here as a quality example to watch before you start.",
+      forwho: "For every kind of creator, including art-minded introverts who want to create without showing their face.",
       cta1: "Become a creator",
       cta2: "See sample work",
       media: "[Hero image/video pending from Thor · 16:9]",
@@ -507,6 +509,7 @@ Object.assign(window.BL_CONTENT, {
      "每个人都有自己的爱情故事，来把它拍成电影吧"
     ],
     "lead": "这里是各性别 BL 粉丝的空间：一起学习、交流知识，用 AI 工具拍出自己的电影或剧集。Thor 的作品就在这里，开始之前先看看范例。",
+    "forwho": "写给每一种创作者，也包括想创作却不想露脸的内向艺术型的人。",
     "cta1": "成为创作者",
     "cta2": "观看作品范例",
     "media": "[Hero 图片/视频待 Thor 提供 · 16:9]",
@@ -901,6 +904,7 @@ Object.assign(window.BL_CONTENT, {
      "У каждого есть своя история любви. Сними о ней фильм"
     ],
     "lead": "Место для фанатов BL любого пола: учиться, делиться знаниями и снимать свои фильмы и сериалы с помощью AI. Работы Thor здесь как пример качества, который стоит посмотреть перед стартом.",
+    "forwho": "Для любых криэйторов, включая творческих интровертов, которые хотят создавать работы, не показывая лицо.",
     "cta1": "Стать автором",
     "cta2": "Смотреть примеры",
     "media": "[Изображение/видео для Hero от Thor · 16:9]",
@@ -1295,6 +1299,7 @@ Object.assign(window.BL_CONTENT, {
      "누구에게나 사랑 이야기가 있어요. 영화로 만들어 봐요"
     ],
     "lead": "모든 성별의 BL 팬이 모여 배우고, 지식을 나누고, AI 도구로 자기만의 영화나 시리즈를 만드는 곳입니다. 시작하기 전에 Thor의 작품을 예시로 먼저 보세요.",
+    "forwho": "모든 크리에이터를 위해, 얼굴을 드러내지 않고 작품을 만들고 싶은 예술 감성의 내향인까지.",
     "cta1": "크리에이터 되기",
     "cta2": "작품 예시 보기",
     "media": "[Hero 이미지/영상 Thor 제공 예정 · 16:9]",
@@ -1689,6 +1694,7 @@ Object.assign(window.BL_CONTENT, {
      "誰にでも恋の物語がある。それを映画にしよう"
     ],
     "lead": "あらゆる性別の BL ファンが集まって学び、知識を分け合い、AI ツールで自分の映画やシリーズをつくる場所です。始める前に、お手本として Thor の作品を見てみてください。",
+    "forwho": "あらゆるクリエイターのために。顔を出さずに作品をつくりたい、アート好きな内向型の人も。",
     "cta1": "クリエイターになる",
     "cta2": "作品サンプルを見る",
     "media": "[Hero 画像/動画は Thor から提供予定 · 16:9]",
@@ -2083,6 +2089,7 @@ Object.assign(window.BL_CONTENT, {
      "Todos tenemos una historia de amor. Ven y conviértela en película"
     ],
     "lead": "Un lugar para fans del BL de cualquier género: aprender, compartir lo que saben y hacer sus propias películas o series con herramientas de IA. Aquí está el trabajo de Thor como ejemplo para ver antes de empezar.",
+    "forwho": "Para todo tipo de creadores, incluidos los introvertidos con alma artística que quieren crear sin mostrar su cara.",
     "cta1": "Hazte creador",
     "cta2": "Ver trabajos de ejemplo",
     "media": "[Imagen/video del Hero pendiente de Thor · 16:9]",

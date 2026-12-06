@@ -5,7 +5,7 @@
  * It:
  *  - writes the title, description, every question, help text and choice in Thai + English
  *  - stops collecting emails through Google sign-in and adds a plain Email question instead
- *  - 6 Dec 2026: leads with art-minded introverts who don't want to show their face; social links optional,
+ *  - 6 Dec 2026: keeps every audience and adds art-minded introverts who don't want to show their face; social links optional,
  *    'no channel yet' / 'off camera' choices added; footer link is WIDEROOMS X ThB.Ho (x.com/widerooms)
  *  - keeps only name, email, contact, persona, content level and the
  *    confirmation required (the confirmation needs all 3 boxes); everything else optional
@@ -41,8 +41,8 @@ function updateCollabForm() {
   form.setDescription(
     'Collab กับ Hybrid AI Persona: Three · B. · Hour — content มากขึ้น ถ่ายจริงน้อยลง\n' +
     'Collab with Hybrid AI Personas Three · B. · Hour — more content, less real shooting.\n\n' +
-    'สำหรับ introvert สายอาร์ตที่อยากสร้างผลงานแต่ไม่อยากเปิดหน้า (ใช้ persona หรือ Hybrid AI แทนได้) รวมถึงครีเอเตอร์ นายแบบ และ influencer ที่อยากต่อยอด · ไม่ต้องเปิดหน้าก็สมัครได้ · คุณกำหนดระดับเนื้อหาเอง และผลงานเป็นของคุณ\n' +
-    'For art-minded introverts who want to create without showing their face (a persona or Hybrid AI can front for you), and for creators, models and influencers who want to grow. You can apply without showing your face. You choose your content level and you own your work.\n\n' +
+    'สำหรับครีเอเตอร์สายฟิตเนส ครีเอเตอร์บน platform สมาชิก influencer นายแบบ และคนรักศิลปะ รวมถึง introvert สายอาร์ตที่อยากสร้างผลงานแต่ไม่อยากเปิดหน้า (ใช้ persona หรือ Hybrid AI แทนได้) · คุณกำหนดระดับเนื้อหาเอง และผลงานเป็นของคุณ\n' +
+    'For fitness and physique creators, subscription creators, influencers, models and art lovers, including art-minded introverts who want to create without showing their face (a persona or Hybrid AI can front for you). You choose your content level and you own your work.\n\n' +
     'ใช้เวลาราว 3 นาที · ตอบกลับภายใน 3 วันทำการ · ข้อมูลใช้เพื่อพิจารณางาน collab เท่านั้น · ไม่ต้องล็อกอิน Google\n' +
     'About 3 minutes · We reply within 3 working days · Your info is only used to review collabs · No Google sign-in needed.\n\n' +
     'ThB.Ho Creators: https://creators.thbho.com/ThBHoCreators.html\n' +
@@ -96,9 +96,10 @@ function updateCollabForm() {
       ['อีเมล · Email', 'DM ทาง X · X DM', 'DM ทาง Instagram · Instagram DM', 'LINE'], true],
     ['mbti', 'text', 'MBTI ของคุณ (ไม่บังคับ) · Your MBTI (optional)', 'ทำแบบทดสอบฟรี · Free test: https://www.16personalities.com', false],
     ['kind', 'cb', 'คุณเป็นครีเอเตอร์สายไหน? · What kind of creator are you?', null, false,
-      ['Introvert สายอาร์ต · อยากสร้างผลงานโดยไม่เปิดหน้า · Art-minded introvert · want to create without showing my face', 'ฟิตเนสและสายกล้าม · Fitness & physique', 'Platform สมาชิก · Subscription platform', 'Influencer ไลฟ์สไตล์และท่องเที่ยว · Lifestyle & travel influencer',
+      ['ฟิตเนสและสายกล้าม · Fitness & physique', 'Platform สมาชิก · Subscription platform', 'Influencer ไลฟ์สไตล์และท่องเที่ยว · Lifestyle & travel influencer',
        'ครีเอเตอร์คู่หรือ duo · Couple or duo creator', 'นายแบบ · Model', 'ช่างภาพ ผู้กำกับ หรือศิลปิน · Photographer, director or artist',
-       'เพิ่งเริ่ม หรือคนรักศิลปะ · Just starting or art lover'], true],
+       'เพิ่งเริ่ม หรือคนรักศิลปะ · Just starting or art lover',
+       'Introvert สายอาร์ต · อยากสร้างผลงานโดยไม่เปิดหน้า · Art-minded introvert · want to create without showing my face'], true],
     ['level', 'mc', 'ระดับเนื้อหาที่คุณทำเป็นปกติ · Content level you usually make',
       'คุณเลือกระดับเองทุกชิ้น เปลี่ยนได้ตลอด และไม่มีผลต่อการจับคู่ · You choose the level of every piece, can change it anytime, and it does not affect matching.', true,
       ['Level 1 · ปกติ — ฟิตเนส ไลฟ์สไตล์ influencer · ทุก platform · Standard — fitness, lifestyle, influencer · all platforms',

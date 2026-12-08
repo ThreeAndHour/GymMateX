@@ -7,7 +7,7 @@
 
     <!-- Open Graph / Facebook / LINE -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://thbho.com/">
+    <meta property="og:url" content="https://creators.thbho.com/O2OEventsVR.html">
     <meta property="og:title" content="GymMateX VR: The Ultimate Virtual Reality">
     <meta property="og:description" content="อาณาจักรความบันเทิงระดับพรีเมียมที่เชื่อมโลกจริงเข้ากับโลกดิจิทัล เปลี่ยนคนจริงให้เป็น Hybrid AI Persona พร้อมประสบการณ์ VR ที่สมจริงจนคุณสัมผัสได้">
     <meta property="og:image" content="https://i.postimg.cc/bwD7CSMY/Poster-GYMMATEX-PRESENTS-THE-FUTURE-OF-FITNESS.png">
@@ -114,11 +114,15 @@
         ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #f97316; }
         
-        /* Language Toggle Logic for 4 Languages */
-        body.lang-th .en, body.lang-th .cn, body.lang-th .es { display: none !important; }
-        body.lang-en .th, body.lang-en .cn, body.lang-en .es { display: none !important; }
-        body.lang-cn .th, body.lang-cn .en, body.lang-cn .es { display: none !important; }
-        body.lang-es .th, body.lang-es .en, body.lang-es .cn { display: none !important; }
+        /* Language Toggle Logic for 7 Languages */
+        body.lang-th .en, body.lang-th .cn, body.lang-th .ru, body.lang-th .ko, body.lang-th .ja, body.lang-th .es { display: none !important; }
+        body.lang-en .th, body.lang-en .cn, body.lang-en .ru, body.lang-en .ko, body.lang-en .ja, body.lang-en .es { display: none !important; }
+        body.lang-cn .th, body.lang-cn .en, body.lang-cn .ru, body.lang-cn .ko, body.lang-cn .ja, body.lang-cn .es { display: none !important; }
+        body.lang-ru .th, body.lang-ru .en, body.lang-ru .cn, body.lang-ru .ko, body.lang-ru .ja, body.lang-ru .es { display: none !important; }
+        body.lang-ko .th, body.lang-ko .en, body.lang-ko .cn, body.lang-ko .ru, body.lang-ko .ja, body.lang-ko .es { display: none !important; }
+        body.lang-ja .th, body.lang-ja .en, body.lang-ja .cn, body.lang-ja .ru, body.lang-ja .ko, body.lang-ja .es { display: none !important; }
+        body.lang-es .th, body.lang-es .en, body.lang-es .cn, body.lang-es .ru, body.lang-es .ko, body.lang-es .ja { display: none !important; }
+        #lang option { background: #0f172a; color: #fff; }
     </style>
 <script src="thbho-analytics.js?v=5" defer></script>
 </head>
@@ -140,12 +144,18 @@
         </a>
     </div>
 
-    <!-- Floating Language Toggle -->
-    <div class="fixed top-4 right-4 md:top-6 md:right-8 z-50 bg-slate-950/90 backdrop-blur-md border border-slate-800 rounded-full p-1 flex gap-1 shadow-[0_0_20px_rgba(249,115,22,0.2)]">
-        <button onclick="setLang('th')" id="btn-th" class="px-3 md:px-4 py-1.5 text-xs md:text-sm font-semibold rounded-full bg-vr-primary text-white transition-all shadow-md">TH</button>
-        <button onclick="setLang('en')" id="btn-en" class="px-3 md:px-4 py-1.5 text-xs md:text-sm font-semibold rounded-full text-slate-400 hover:text-white transition-all">EN</button>
-        <button onclick="setLang('cn')" id="btn-cn" class="px-3 md:px-4 py-1.5 text-xs md:text-sm font-semibold rounded-full text-slate-400 hover:text-white transition-all">CN</button>
-        <button onclick="setLang('es')" id="btn-es" class="px-3 md:px-4 py-1.5 text-xs md:text-sm font-semibold rounded-full text-slate-400 hover:text-white transition-all">ES</button>
+    <!-- Floating Language Toggle (7 languages, shares thbho-lang with the other creator pages) -->
+    <div class="fixed top-4 right-4 md:top-6 md:right-8 z-50 bg-slate-950/90 backdrop-blur-md border border-slate-800 rounded-full pl-3 pr-1 py-1 flex items-center gap-1 shadow-[0_0_20px_rgba(249,115,22,0.2)]">
+        <i data-lucide="globe" class="w-4 h-4 text-vr-primary"></i>
+        <select id="lang" onchange="setLang(this.value)" aria-label="Language" class="bg-transparent text-white text-xs md:text-sm font-semibold pl-1 pr-2 py-1.5 rounded-full focus:outline-none cursor-pointer">
+            <option value="th">ไทย</option>
+            <option value="en">English</option>
+            <option value="cn">中文</option>
+            <option value="ru">Русский</option>
+            <option value="ko">한국어</option>
+            <option value="ja">日本語</option>
+            <option value="es">Español</option>
+        </select>
     </div>
 
     <!-- Confidential Floating Badge -->
@@ -166,9 +176,12 @@
                     <span class="en">adreammaker Entertainment</span>
                     <span class="cn">高级成人娱乐</span>
                     <span class="es">Entretenimiento para Adultos Premium</span>
+                    <span class="ru">Премиальные развлечения</span>
+                    <span class="ko">프리미엄 엔터테인먼트</span>
+                    <span class="ja">プレミアム・エンターテインメント</span>
                 </div>
                 <h1 class="text-white">
-                    <span class="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-extrabold tracking-[0.15em] sm:tracking-[0.25em] uppercase block mb-3 break-words">GYMMATEX</span>
+                    <span class="text-[40px] sm:text-6xl lg:text-7xl xl:text-8xl font-extrabold tracking-[0.15em] sm:tracking-[0.25em] uppercase block mb-3 break-words">GYMMATEX</span>
                     <span class="text-[10px] sm:text-xs md:text-sm font-bold tracking-[0.2em] sm:tracking-[0.35em] text-slate-500 uppercase block">The Future Hybrid AI Entertainment Ecosystem</span>
                 </h1>
             </div>
@@ -182,12 +195,18 @@
                         <span class="en">The Ultimate Virtual Reality</span>
                         <span class="cn">终极虚拟现实体验</span>
                         <span class="es">La Realidad Virtual Definitiva</span>
+                        <span class="ru">Абсолютная виртуальная реальность</span>
+                        <span class="ko">궁극의 가상 현실</span>
+                        <span class="ja">究極のバーチャルリアリティ</span>
                     </h2>
                     <p class="text-base sm:text-lg text-slate-400 max-w-xl mb-8 leading-relaxed mx-auto lg:mx-0">
                         <span class="th">แพลตฟอร์มที่เชื่อมโลกจริง (อีเวนต์ระดับเอ็กซ์คลูซีฟและฟิตเนส) เข้ากับโลกดิจิทัล เปลี่ยนคนจริงให้เป็น <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent underline underline-offset-4 transition-colors font-semibold">Hybrid AI Persona</a> หรือ Digital Twin พร้อมประสบการณ์ VR ที่สมจริงจนคุณสัมผัสได้</span>
                         <span class="en">A platform that connects the real world (exclusive events & fitness) with the digital world. We turn real people into <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent underline underline-offset-4 transition-colors font-semibold">Hybrid AI Personas</a> or Digital Twins with VR experiences you can actually feel.</span>
                         <span class="cn">一个连接现实世界（独家活动和健身）与数字世界的平台。我们将真人转化为 <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent underline underline-offset-4 transition-colors font-semibold">混合AI角色 (Hybrid AI Persona)</a> 或数字孪生，提供触手可及的真实VR体验。</span>
                         <span class="es">Una plataforma que conecta el mundo real (eventos exclusivos y fitness) con el mundo digital. Convertimos a personas reales en <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent underline underline-offset-4 transition-colors font-semibold">Hybrid AI Personas</a> o Gemelos Digitales con experiencias de realidad virtual que realmente puedes sentir.</span>
+                        <span class="ru">Платформа, которая соединяет реальный мир (эксклюзивные мероприятия и фитнес) с цифровым. Мы превращаем реальных людей в <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent underline underline-offset-4 transition-colors font-semibold">Hybrid AI Personas</a> или цифровых двойников с VR-опытом, который можно по-настоящему почувствовать.</span>
+                        <span class="ko">실제 세계(프라이빗 이벤트와 피트니스)와 디지털 세계를 잇는 플랫폼입니다. 실제 사람을 <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent underline underline-offset-4 transition-colors font-semibold">Hybrid AI Persona</a> 또는 디지털 트윈으로 바꾸고, 정말로 느낄 수 있는 VR 경험을 만듭니다.</span>
+                        <span class="ja">リアルな世界（限定イベントとフィットネス）とデジタルの世界をつなぐプラットフォーム。実在の人物を<a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent underline underline-offset-4 transition-colors font-semibold">Hybrid AI Persona</a>やデジタルツインに変え、本当に感じられるVR体験を届けます。</span>
                     </p>
                     
                     <!-- Confidential Warning Box -->
@@ -202,6 +221,9 @@
                                     <span class="en">This document contains confidential trade secrets. Do not distribute, copy, or share without explicit permission.</span>
                                     <span class="cn">本文件包含机密商业机密。未经明确许可，严禁分发、复制或共享。</span>
                                     <span class="es">Este documento contiene secretos comerciales confidenciales. No distribuir, copiar ni compartir sin permiso.</span>
+                                    <span class="ru">Этот документ содержит конфиденциальную коммерческую тайну. Не распространяйте, не копируйте и не передавайте без явного разрешения.</span>
+                                    <span class="ko">이 문서에는 기밀 영업 비밀이 포함되어 있습니다. 명시적인 허가 없이 배포, 복사, 공유하지 마세요.</span>
+                                    <span class="ja">この資料には機密の企業秘密が含まれています。明示的な許可なく配布・複製・共有しないでください。</span>
                                 </p>
                             </div>
                         </div>
@@ -213,28 +235,28 @@
                             <i data-lucide="cpu" class="w-5 h-5 text-vr-primary mb-2"></i>
                             <p class="text-slate-500 text-[10px] uppercase tracking-wider mb-1">Concept</p>
                             <p class="font-semibold text-white text-xs md:text-sm">
-                                <span class="th">Real to Virtual</span><span class="en">Real to Virtual</span><span class="cn">Real to Virtual</span><span class="es">Real a Virtual</span>
+                                <span class="th">Real to Virtual</span><span class="en">Real to Virtual</span><span class="cn">从真实到虚拟</span><span class="es">Real a Virtual</span><span class="ru">От реального к виртуальному</span><span class="ko">현실에서 가상으로</span><span class="ja">リアルからバーチャルへ</span>
                             </p>
                         </div>
                         <div class="glass-card p-4 rounded-xl border-t-2 border-t-vr-secondary/60 text-left hover:bg-vr-secondary/10 transition-colors">
                             <i data-lucide="user-check" class="w-5 h-5 text-vr-secondary mb-2"></i>
                             <p class="text-slate-500 text-[10px] uppercase tracking-wider mb-1">Target Market</p>
                             <p class="font-semibold text-white text-xs md:text-sm">
-                                <span class="th">Premium Individual</span><span class="en">Premium Individual</span><span class="cn">高端个人 (Premium Individual)</span><span class="es">Individuo Premium</span>
+                                <span class="th">Premium Individual</span><span class="en">Premium Individual</span><span class="cn">高端个人 (Premium Individual)</span><span class="es">Individuo Premium</span><span class="ru">Премиальные частные клиенты</span><span class="ko">프리미엄 개인 고객</span><span class="ja">プレミアム個人顧客</span>
                             </p>
                         </div>
                         <div class="glass-card p-4 rounded-xl border-t-2 border-t-vr-accent/60 text-left hover:bg-vr-accent/10 transition-colors">
                             <i data-lucide="shield-check" class="w-5 h-5 text-vr-accent mb-2"></i>
                             <p class="text-slate-500 text-[10px] uppercase tracking-wider mb-1">Core Value</p>
                             <p class="font-semibold text-white text-xs md:text-sm">
-                                <span class="th">Privacy & Luxury</span><span class="en">Privacy & Luxury</span><span class="cn">Privacy & Luxury</span><span class="es">Privacidad y Lujo</span>
+                                <span class="th">Privacy & Luxury</span><span class="en">Privacy & Luxury</span><span class="cn">隐私与奢华</span><span class="es">Privacidad y Lujo</span><span class="ru">Приватность и роскошь</span><span class="ko">프라이버시와 럭셔리</span><span class="ja">プライバシーとラグジュアリー</span>
                             </p>
                         </div>
                         <div class="glass-card p-4 rounded-xl border-t-2 border-t-vr-gold/60 text-left hover:bg-vr-gold/10 transition-colors">
                             <i data-lucide="bar-chart-3" class="w-5 h-5 text-vr-gold mb-2"></i>
                             <p class="text-slate-500 text-[10px] uppercase tracking-wider mb-1">Revenue (Yr 3)</p>
                             <p class="font-semibold text-white text-xs md:text-sm">
-                                <span class="th">$3 Million USD</span><span class="en">$3 Million USD</span><span class="cn">$3 Million USD</span><span class="es">$3 Millones USD</span>
+                                <span class="th">$3 Million USD</span><span class="en">$3 Million USD</span><span class="cn">300万美元</span><span class="es">$3 Millones USD</span><span class="ru">3 млн долларов США</span><span class="ko">300만 달러</span><span class="ja">300万米ドル</span>
                             </p>
                         </div>
                     </div>
@@ -271,12 +293,18 @@
                     <span class="en">The Journey from Reality to <span class="gradient-text">Digital Universe</span></span>
                     <span class="cn">从现实到 <span class="gradient-text">数字宇宙</span> 的旅程</span>
                     <span class="es">El Viaje de la Realidad al <span class="gradient-text">Universo Digital</span></span>
+                    <span class="ru">Путь от реальности к <span class="gradient-text">цифровой вселенной</span></span>
+                    <span class="ko">현실에서 <span class="gradient-text">디지털 유니버스</span>로 가는 여정</span>
+                    <span class="ja">リアルから<span class="gradient-text">デジタルユニバース</span>への旅</span>
                 </h2>
                 <p class="text-slate-400 mt-4 max-w-3xl mx-auto leading-relaxed">
                     <span class="th"><b>GymMateX</b> คือ <b>ระบบนิเวศ (Ecosystem)</b> ที่เริ่มต้นจากงานคัดเลือกและปาร์ตี้สุดเอ็กซ์คลูซีฟในโลกออฟไลน์ เพื่อค้นหานายแบบตัวท็อป สู่การนำข้อมูลมาสร้างเป็น <b>"ฝาแฝดดิจิทัล" (Digital Twin)</b> ให้คุณโต้ตอบได้ตลอด 24 ชั่วโมง</span>
                     <span class="en"><b>GymMateX</b> is an <b>Ecosystem</b>. Starting from exclusive offline casting events and parties to find top models, we use their data to create interactive <b>"Digital Twins"</b> available to you 24/7.</span>
                     <span class="cn"><b>GymMateX</b> 是一个 <b>生态系统 (Ecosystem)</b>。从独家线下试镜和派对开始寻找顶级模特，我们利用他们的数据创建24/7全天候可互动的 <b>“数字孪生” (Digital Twin)</b>。</span>
                     <span class="es"><b>GymMateX</b> es un <b>Ecosistema</b>. Comenzando con exclusivos eventos de casting y fiestas fuera de línea para encontrar a los mejores modelos, utilizamos sus datos para crear <b>"Gemelos Digitales"</b> interactivos disponibles 24/7.</span>
+                    <span class="ru"><b>GymMateX</b> — это <b>экосистема</b>. Всё начинается с эксклюзивных офлайн-кастингов и вечеринок, где мы находим лучших моделей, а затем на основе их данных создаём интерактивных <b>«цифровых двойников»</b>, доступных вам 24/7.</span>
+                    <span class="ko"><b>GymMateX</b>는 하나의 <b>에코시스템</b>입니다. 최고의 모델을 찾는 프라이빗 오프라인 캐스팅 이벤트와 파티에서 시작해, 그들의 데이터로 언제든(24/7) 만날 수 있는 인터랙티브 <b>'디지털 트윈'</b>을 만듭니다.</span>
+                    <span class="ja"><b>GymMateX</b>は<b>エコシステム</b>です。トップモデルを見つける限定のオフラインキャスティングイベントやパーティーから始まり、そのデータをもとに24時間いつでも会えるインタラクティブな<b>「デジタルツイン」</b>をつくります。</span>
                 </p>
             </div>
 
@@ -293,13 +321,13 @@
             <!-- Interactive Steps Navbar -->
             <div class="flex flex-col md:flex-row justify-center gap-4 mb-10">
                 <button onclick="showStep(1)" id="btn-step-1" class="px-6 py-3 rounded-full font-bold transition-all border-2 border-vr-primary bg-vr-primary/20 text-white shadow-[0_0_15px_rgba(249,115,22,0.4)]">
-                    <span class="th">1. อีเวนต์คัดเลือก</span><span class="en">1. Offline Casting</span><span class="cn">1. 现场选角</span><span class="es">1. Casting Offline</span>
+                    <span class="th">1. อีเวนต์คัดเลือก</span><span class="en">1. Offline Casting</span><span class="cn">1. 现场选角</span><span class="es">1. Casting Offline</span><span class="ru">1. Офлайн-кастинг</span><span class="ko">1. 오프라인 캐스팅</span><span class="ja">1. オフラインキャスティング</span>
                 </button>
                 <button onclick="showStep(2)" id="btn-step-2" class="px-6 py-3 rounded-full font-bold transition-all border-2 border-slate-700 text-slate-400 hover:border-vr-gold hover:text-white">
-                    <span class="th">2. ทริปส่วนตัว</span><span class="en">2. Data Trips</span><span class="cn">2. 数据之旅</span><span class="es">2. Viajes de Datos</span>
+                    <span class="th">2. ทริปส่วนตัว</span><span class="en">2. Data Trips</span><span class="cn">2. 数据之旅</span><span class="es">2. Viajes de Datos</span><span class="ru">2. Поездки для сбора данных</span><span class="ko">2. 데이터 트립</span><span class="ja">2. データトリップ</span>
                 </button>
                 <button onclick="showStep(3)" id="btn-step-3" class="px-6 py-3 rounded-full font-bold transition-all border-2 border-slate-700 text-slate-400 hover:border-blue-500 hover:text-white">
-                    <span class="th">3. โลกเสมือน (VR)</span><span class="en">3. Online VR</span><span class="cn">3. 在线 VR</span><span class="es">3. VR en Línea</span>
+                    <span class="th">3. โลกเสมือน (VR)</span><span class="en">3. Online VR</span><span class="cn">3. 在线 VR</span><span class="es">3. VR en Línea</span><span class="ru">3. Онлайн VR</span><span class="ko">3. 온라인 VR</span><span class="ja">3. オンラインVR</span>
                 </button>
             </div>
 
@@ -319,11 +347,14 @@
                                 <span class="en">The Casting Event</span>
                                 <span class="cn">现场选角活动 (The Casting Event)</span>
                                 <span class="es">El Evento de Casting</span>
+                                <span class="ru">Кастинг</span>
+                                <span class="ko">캐스팅 이벤트</span>
+                                <span class="ja">キャスティングイベント</span>
                             </h3>
                             <h4 class="text-sm text-vr-primary mb-4 font-semibold uppercase tracking-wide">Real-World Action</h4>
                             <ul class="space-y-3 text-slate-300">
-                                <li class="flex items-start"><i data-lucide="dumbbell" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i> <span class="th">เฟ้นหาสุดยอดนายแบบผ่านกิจกรรมฟิตเนสและการออดิชั่นสุดเดือด</span><span class="en">Discovering top models through intense fitness activities and auditions.</span><span class="cn">通过高强度的健身活动和试镜发掘顶级模特。</span><span class="es">Descubriendo a los mejores modelos a través de intensas actividades de fitness y audiciones.</span></li>
-                                <li class="flex items-start"><i data-lucide="ticket" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i> <span class="th">ลูกค้าระดับ VIP สามารถซื้อตั๋วเข้าชมงานจริงได้แบบเอ็กซ์คลูซีฟ</span><span class="en">VIP clients can buy tickets for exclusive access to live casting events.</span><span class="cn">VIP客户可购买门票独家观看现场试镜。</span><span class="es">Los clientes VIP pueden comprar boletos para acceso exclusivo a eventos de casting en vivo.</span></li>
+                                <li class="flex items-start"><i data-lucide="dumbbell" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i> <span class="th">เฟ้นหาสุดยอดนายแบบผ่านกิจกรรมฟิตเนสและการออดิชั่นสุดเดือด</span><span class="en">Discovering top models through intense fitness activities and auditions.</span><span class="cn">通过高强度的健身活动和试镜发掘顶级模特。</span><span class="es">Descubriendo a los mejores modelos a través de intensas actividades de fitness y audiciones.</span><span class="ru">Поиск лучших моделей через интенсивные фитнес-активности и прослушивания.</span><span class="ko">강도 높은 피트니스 활동과 오디션으로 최고의 모델을 발굴합니다.</span><span class="ja">ハードなフィットネス企画とオーディションでトップモデルを発掘します。</span></li>
+                                <li class="flex items-start"><i data-lucide="ticket" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i> <span class="th">ลูกค้าระดับ VIP สามารถซื้อตั๋วเข้าชมงานจริงได้แบบเอ็กซ์คลูซีฟ</span><span class="en">VIP clients can buy tickets for exclusive access to live casting events.</span><span class="cn">VIP客户可购买门票独家观看现场试镜。</span><span class="es">Los clientes VIP pueden comprar boletos para acceso exclusivo a eventos de casting en vivo.</span><span class="ru">VIP-клиенты могут купить билеты с эксклюзивным доступом к живым кастингам.</span><span class="ko">VIP 고객은 라이브 캐스팅 이벤트에 단독으로 입장할 수 있는 티켓을 구매할 수 있습니다.</span><span class="ja">VIP顧客は、ライブキャスティングイベントへの限定入場チケットを購入できます。</span></li>
                             </ul>
                         </div>
                     </div>
@@ -343,11 +374,14 @@
                                 <span class="en">Private Wellness Trips</span>
                                 <span class="cn">私人健康之旅 (Wellness Trips)</span>
                                 <span class="es">Viajes de Bienestar Privados</span>
+                                <span class="ru">Частные велнес-поездки</span>
+                                <span class="ko">프라이빗 웰니스 트립</span>
+                                <span class="ja">プライベート・ウェルネストリップ</span>
                             </h3>
                             <h4 class="text-sm text-vr-gold mb-4 font-semibold uppercase tracking-wide">Data Collection</h4>
                             <ul class="space-y-3 text-slate-300">
-                                <li class="flex items-start"><i data-lucide="camera" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i> <span class="th">ทริปสุดเอ็กซ์คลูซีฟ เพื่อถ่ายทำและบันทึกข้อมูลท่าทาง เสียง และนิสัย</span><span class="en">Exclusive trips to film and record their movements, voice, and personality.</span><span class="cn">独家旅行，拍摄并记录他们的动作、声音和性格。</span><span class="es">Viajes exclusivos para filmar y grabar sus movimientos, voz y personalidad.</span></li>
-                                <li class="flex items-start"><i data-lucide="glass-water" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i> <span class="th">ปาร์ตี้ส่วนตัวและกิจกรรมสุดพิเศษสำหรับผู้ชนะ</span><span class="en">Private parties and special activities for the casting winners.</span><span class="cn">为获胜者举办的私人派对和特别活动。</span><span class="es">Fiestas privadas y actividades especiales para los ganadores del casting.</span></li>
+                                <li class="flex items-start"><i data-lucide="camera" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i> <span class="th">ทริปสุดเอ็กซ์คลูซีฟ เพื่อถ่ายทำและบันทึกข้อมูลท่าทาง เสียง และนิสัย</span><span class="en">Exclusive trips to film and record their movements, voice, and personality.</span><span class="cn">独家旅行，拍摄并记录他们的动作、声音和性格。</span><span class="es">Viajes exclusivos para filmar y grabar sus movimientos, voz y personalidad.</span><span class="ru">Эксклюзивные поездки, где мы снимаем и записываем их движения, голос и характер.</span><span class="ko">모델의 움직임, 목소리, 성격을 촬영하고 기록하는 프라이빗 여행입니다.</span><span class="ja">モデルの動き・声・個性を撮影し記録するための限定トリップ。</span></li>
+                                <li class="flex items-start"><i data-lucide="glass-water" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i> <span class="th">ปาร์ตี้ส่วนตัวและกิจกรรมสุดพิเศษสำหรับผู้ชนะ</span><span class="en">Private parties and special activities for the casting winners.</span><span class="cn">为获胜者举办的私人派对和特别活动。</span><span class="es">Fiestas privadas y actividades especiales para los ganadores del casting.</span><span class="ru">Закрытые вечеринки и особые мероприятия для победителей кастинга.</span><span class="ko">캐스팅 우승자를 위한 프라이빗 파티와 특별 활동.</span><span class="ja">キャスティング優勝者のためのプライベートパーティーと特別なアクティビティ。</span></li>
                             </ul>
                         </div>
                     </div>
@@ -367,11 +401,14 @@
                                 <span class="en">Virtual AI Persona & VR</span>
                                 <span class="cn">虚拟AI角色与VR</span>
                                 <span class="es">AI Persona Virtual y VR</span>
+                                <span class="ru">Виртуальная AI Persona и VR</span>
+                                <span class="ko">버추얼 AI Persona & VR</span>
+                                <span class="ja">バーチャルAI Persona & VR</span>
                             </h3>
                             <h4 class="text-sm text-blue-400 mb-4 font-semibold uppercase tracking-wide">Global Platform</h4>
                             <ul class="space-y-3 text-slate-300">
-                                <li class="flex items-start"><i data-lucide="bot" class="w-5 h-5 mr-3 text-blue-400 mt-0.5 flex-shrink-0"></i> <span class="th">เนรมิตข้อมูลสู่ AI Persona ให้แฟนๆ เข้าถึงและโต้ตอบได้เสมือนจริงใน VR</span><span class="en">Transforming data into AI Personas for fans to interact with realistically in VR.</span><span class="cn">将数据转化为AI角色，供粉丝在VR中进行逼真的互动。</span><span class="es">Transformando datos en AI Personas para que los fans interactúen de forma realista en VR.</span></li>
-                                <li class="flex items-start"><i data-lucide="smartphone" class="w-5 h-5 mr-3 text-blue-400 mt-0.5 flex-shrink-0"></i> <span class="th">โมเดล Subscription ที่สร้างรายได้จากผู้ใช้งานทั่วโลกแบบไร้พรมแดน</span><span class="en">A subscription model generating borderless revenue from users globally.</span><span class="cn">订阅模型从全球用户那里产生无边界的收入。</span><span class="es">Un modelo de suscripción que genera ingresos sin fronteras de usuarios a nivel mundial.</span></li>
+                                <li class="flex items-start"><i data-lucide="bot" class="w-5 h-5 mr-3 text-blue-400 mt-0.5 flex-shrink-0"></i> <span class="th">เนรมิตข้อมูลสู่ AI Persona ให้แฟนๆ เข้าถึงและโต้ตอบได้เสมือนจริงใน VR</span><span class="en">Transforming data into AI Personas for fans to interact with realistically in VR.</span><span class="cn">将数据转化为AI角色，供粉丝在VR中进行逼真的互动。</span><span class="es">Transformando datos en AI Personas para que los fans interactúen de forma realista en VR.</span><span class="ru">Превращаем данные в AI Persona, с которыми фанаты реалистично общаются в VR.</span><span class="ko">데이터를 AI Persona로 바꿔 팬들이 VR에서 실감 나게 교류할 수 있게 합니다.</span><span class="ja">データをAI Personaに変え、ファンがVRでリアルに交流できるようにします。</span></li>
+                                <li class="flex items-start"><i data-lucide="smartphone" class="w-5 h-5 mr-3 text-blue-400 mt-0.5 flex-shrink-0"></i> <span class="th">โมเดล Subscription ที่สร้างรายได้จากผู้ใช้งานทั่วโลกแบบไร้พรมแดน</span><span class="en">A subscription model generating borderless revenue from users globally.</span><span class="cn">订阅模型从全球用户那里产生无边界的收入。</span><span class="es">Un modelo de suscripción que genera ingresos sin fronteras de usuarios a nivel mundial.</span><span class="ru">Модель подписки, которая приносит доход от пользователей по всему миру, без границ.</span><span class="ko">전 세계 사용자로부터 국경 없는 수익을 만드는 구독 모델입니다.</span><span class="ja">世界中のユーザーから国境のない収益を生むサブスクリプションモデル。</span></li>
                             </ul>
                         </div>
                     </div>
@@ -388,12 +425,18 @@
                     <span class="en">The first base: <span class="gradient-text">Krubb × Persona Network</span></span>
                     <span class="cn">GymMateX 的第一个基地：<span class="gradient-text">Krubb × Persona Network</span></span>
                     <span class="es">La primera base: <span class="gradient-text">Krubb × Persona Network</span></span>
+                    <span class="ru">Первая база: <span class="gradient-text">Krubb × Persona Network</span></span>
+                    <span class="ko">첫 번째 거점: <span class="gradient-text">Krubb × Persona Network</span></span>
+                    <span class="ja">最初の拠点：<span class="gradient-text">Krubb × Persona Network</span></span>
                 </h2>
                 <p class="text-slate-400 mt-4 max-w-3xl mx-auto leading-relaxed">
                     <span class="th">ทั้ง 3 ขั้นของ O2O เริ่มได้ตั้งแต่วันนี้ <b>Krubb</b> ในกรุงเทพฯ คือพื้นที่จริงสำหรับคัดเลือก ฝึก และถ่ายทำ (ขั้นที่ 1–2) ส่วน <b>Hybrid AI Persona Network</b> คือบ้านของ persona และครีเอเตอร์ (ขั้นที่ 3 ในแบบที่ทำได้วันนี้) ทุกคนและทุกผลงานที่สร้างวันนี้ คือฐานของ <b>GymMateX VR</b> ในอีก 2–3 ปี</span>
                     <span class="en">All three O2O steps can start today. <b>Krubb</b> in Bangkok is the real-world space to cast, train and shoot (steps 1–2). The <b>Hybrid AI Persona Network</b> is the home of personas and creators (step 3, in today's form). Every person and every piece of work built today becomes the base of <b>GymMateX VR</b> in 2–3 years.</span>
                     <span class="cn">O2O 的三个步骤从今天就能开始。曼谷的 <b>Krubb</b> 是选角、培训和拍摄的真实空间（第 1–2 步）；<b>Hybrid AI Persona Network</b> 是 persona 和创作者的家（今天形式的第 3 步）。今天打造的每个人、每件作品，都是 2–3 年后 <b>GymMateX VR</b> 的基础。</span>
                     <span class="es">Los tres pasos del O2O pueden empezar hoy. <b>Krubb</b>, en Bangkok, es el espacio real para hacer casting, formar y grabar (pasos 1–2). La <b>Hybrid AI Persona Network</b> es el hogar de las personas y los creadores (el paso 3 en su forma actual). Cada persona y cada obra creada hoy se convierte en la base de <b>GymMateX VR</b> en 2–3 años.</span>
+                    <span class="ru">Все три шага O2O можно начать уже сегодня. <b>Krubb</b> в Бангкоке — реальное пространство для кастинга, обучения и съёмок (шаги 1–2). <b>Hybrid AI Persona Network</b> — дом для persona и криэйторов (шаг 3 в сегодняшнем виде). Каждый человек и каждая работа, созданные сегодня, станут основой <b>GymMateX VR</b> через 2–3 года.</span>
+                    <span class="ko">O2O의 3단계는 오늘부터 시작할 수 있습니다. 방콕의 <b>Krubb</b>는 캐스팅, 트레이닝, 촬영을 위한 실제 공간이며(1–2단계), <b>Hybrid AI Persona Network</b>는 persona와 크리에이터의 집입니다(오늘의 형태로 본 3단계). 오늘 만들어지는 모든 사람과 모든 작품이 2–3년 뒤 <b>GymMateX VR</b>의 기반이 됩니다.</span>
+                    <span class="ja">O2Oの3つのステップは今日から始められます。バンコクの<b>Krubb</b>はキャスティング・トレーニング・撮影のためのリアルな場（ステップ1–2）。<b>Hybrid AI Persona Network</b>はpersonaとクリエイターの拠点（今日の形でのステップ3）。今日生まれる一人ひとりと一つひとつの作品が、2–3年後の<b>GymMateX VR</b>の土台になります。</span>
                 </p>
             </div>
 
@@ -405,20 +448,20 @@
                     </a>
                     <div class="p-6 md:p-7 flex flex-col flex-1">
                         <span class="text-vr-primary font-bold text-xs tracking-widest uppercase">
-                            <span class="th">ขั้นที่ 1–2 · ฐานในโลกจริง</span><span class="en">Steps 1–2 · Offline base</span><span class="cn">第 1–2 步 · 线下基地</span><span class="es">Pasos 1–2 · Base offline</span>
+                            <span class="th">ขั้นที่ 1–2 · ฐานในโลกจริง</span><span class="en">Steps 1–2 · Offline base</span><span class="cn">第 1–2 步 · 线下基地</span><span class="es">Pasos 1–2 · Base offline</span><span class="ru">Шаги 1–2 · Офлайн-база</span><span class="ko">1–2단계 · 오프라인 거점</span><span class="ja">ステップ1–2 · オフライン拠点</span>
                         </span>
                         <h3 class="text-2xl font-bold text-white mt-2">KRUBB Bangkok</h3>
                         <span class="inline-flex self-start items-center mt-3 px-3 py-1 rounded-full text-[11px] font-bold tracking-wide text-vr-gold bg-vr-gold/10 border border-vr-gold/30">
-                            <span class="th">ได้รับเชิญเป็น Founding Partner</span><span class="en">Invited founding partner</span><span class="cn">受邀创始合作伙伴</span><span class="es">Socio fundador invitado</span>
+                            <span class="th">ได้รับเชิญเป็น Founding Partner</span><span class="en">Invited founding partner</span><span class="cn">受邀创始合作伙伴</span><span class="es">Socio fundador invitado</span><span class="ru">Приглашён как партнёр-основатель</span><span class="ko">창립 파트너로 초대됨</span><span class="ja">創設パートナーとして招待中</span>
                         </span>
                         <ul class="space-y-3 text-slate-300 text-sm md:text-base mt-5 flex-1">
-                            <li class="flex items-start"><i data-lucide="house" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i><span><span class="th">บ้านของ Hybrid AI Persona Network</span><span class="en">Home of the Hybrid AI Persona Network</span><span class="cn">Hybrid AI Persona Network 的家</span><span class="es">Casa de la Hybrid AI Persona Network</span></span></li>
-                            <li class="flex items-start"><i data-lucide="graduation-cap" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i><span><span class="th">Academy ปั้นนายแบบ ครีเอเตอร์ และทีมโปรดักชัน</span><span class="en">An academy that develops models, creators and production crews</span><span class="cn">培养模特、创作者和制作团队的学院</span><span class="es">Una academia que forma modelos, creadores y equipos de producción</span></span></li>
-                            <li class="flex items-start"><i data-lucide="calendar-days" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i><span><span class="th">Krubb Club: คลับวันธรรมดาสำหรับคนที่อยากทำคอนเทนต์</span><span class="en">Krubb Club: a weekday club for people who want to make content</span><span class="cn">Krubb Club：为想做内容的人开设的工作日俱乐部</span><span class="es">Krubb Club: un club entre semana para quienes quieren crear contenido</span></span></li>
-                            <li class="flex items-start"><i data-lucide="clapperboard" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i><span><span class="th">คอนเทนต์ใหม่ทุกสัปดาห์ ทั้งคนจริงและ Hybrid AI</span><span class="en">New content every week, from real people and Hybrid AI</span><span class="cn">每周都有新内容，真人与 Hybrid AI 都有</span><span class="es">Contenido nuevo cada semana, de personas reales y de Hybrid AI</span></span></li>
+                            <li class="flex items-start"><i data-lucide="house" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i><span><span class="th">บ้านของ Hybrid AI Persona Network</span><span class="en">Home of the Hybrid AI Persona Network</span><span class="cn">Hybrid AI Persona Network 的家</span><span class="es">Casa de la Hybrid AI Persona Network</span><span class="ru">Дом Hybrid AI Persona Network</span><span class="ko">Hybrid AI Persona Network의 본거지</span><span class="ja">Hybrid AI Persona Networkの拠点</span></span></li>
+                            <li class="flex items-start"><i data-lucide="graduation-cap" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i><span><span class="th">Academy ปั้นนายแบบ ครีเอเตอร์ และทีมโปรดักชัน</span><span class="en">An academy that develops models, creators and production crews</span><span class="cn">培养模特、创作者和制作团队的学院</span><span class="es">Una academia que forma modelos, creadores y equipos de producción</span><span class="ru">Академия, которая развивает моделей, криэйторов и продакшн-команды</span><span class="ko">모델, 크리에이터, 프로덕션 팀을 키우는 아카데미</span><span class="ja">モデル、クリエイター、制作チームを育てるアカデミー</span></span></li>
+                            <li class="flex items-start"><i data-lucide="calendar-days" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i><span><span class="th">Krubb Club: คลับวันธรรมดาสำหรับคนที่อยากทำคอนเทนต์</span><span class="en">Krubb Club: a weekday club for people who want to make content</span><span class="cn">Krubb Club：为想做内容的人开设的工作日俱乐部</span><span class="es">Krubb Club: un club entre semana para quienes quieren crear contenido</span><span class="ru">Krubb Club: клуб по будням для тех, кто хочет создавать контент</span><span class="ko">Krubb Club: 콘텐츠를 만들고 싶은 사람을 위한 평일 클럽</span><span class="ja">Krubb Club：コンテンツをつくりたい人のための平日クラブ</span></span></li>
+                            <li class="flex items-start"><i data-lucide="clapperboard" class="w-5 h-5 mr-3 text-vr-primary mt-0.5 flex-shrink-0"></i><span><span class="th">คอนเทนต์ใหม่ทุกสัปดาห์ ทั้งคนจริงและ Hybrid AI</span><span class="en">New content every week, from real people and Hybrid AI</span><span class="cn">每周都有新内容，真人与 Hybrid AI 都有</span><span class="es">Contenido nuevo cada semana, de personas reales y de Hybrid AI</span><span class="ru">Новый контент каждую неделю — от реальных людей и Hybrid AI</span><span class="ko">실제 사람과 Hybrid AI가 만드는 매주 새로운 콘텐츠</span><span class="ja">リアルな人とHybrid AIによる、毎週の新しいコンテンツ</span></span></li>
                         </ul>
                         <div class="flex flex-wrap gap-3 mt-6">
-                            <a href="krubb/?src=o2o" target="_blank" class="px-4 py-2 rounded-full text-sm font-bold bg-vr-primary text-white hover:bg-orange-500 transition"><span class="th">ดูโปรเจกต์ Krubb →</span><span class="en">See the Krubb project →</span><span class="cn">查看 Krubb 项目 →</span><span class="es">Ver el proyecto Krubb →</span></a>
+                            <a href="krubb/?src=o2o" target="_blank" class="px-4 py-2 rounded-full text-sm font-bold bg-vr-primary text-white hover:bg-orange-500 transition"><span class="th">ดูโปรเจกต์ Krubb →</span><span class="en">See the Krubb project →</span><span class="cn">查看 Krubb 项目 →</span><span class="es">Ver el proyecto Krubb →</span><span class="ru">Смотреть проект Krubb →</span><span class="ko">Krubb 프로젝트 보기 →</span><span class="ja">Krubbプロジェクトを見る →</span></a>
                             <a href="krubb/club?src=o2o" target="_blank" class="px-4 py-2 rounded-full text-sm font-bold border border-slate-600 text-slate-200 hover:border-vr-primary hover:text-white transition">Krubb Club →</a>
                         </div>
                     </div>
@@ -433,17 +476,17 @@
                     </a>
                     <div class="p-6 md:p-7 flex flex-col flex-1">
                         <span class="text-vr-gold font-bold text-xs tracking-widest uppercase">
-                            <span class="th">ขั้นที่ 3 วันนี้ · บ้านของ persona</span><span class="en">Step 3 today · Persona home</span><span class="cn">今天的第 3 步 · persona 之家</span><span class="es">Paso 3 hoy · Hogar de las personas</span>
+                            <span class="th">ขั้นที่ 3 วันนี้ · บ้านของ persona</span><span class="en">Step 3 today · Persona home</span><span class="cn">今天的第 3 步 · persona 之家</span><span class="es">Paso 3 hoy · Hogar de las personas</span><span class="ru">Шаг 3 сегодня · Дом persona</span><span class="ko">오늘의 3단계 · persona의 집</span><span class="ja">今日のステップ3 · personaの拠点</span>
                         </span>
                         <h3 class="text-2xl font-bold text-white mt-2">Hybrid AI Persona Network</h3>
                         <ul class="space-y-3 text-slate-300 text-sm md:text-base mt-5 flex-1">
-                            <li class="flex items-start"><i data-lucide="users" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i><span><span class="th">คนจริง 1 คน มีได้หลายหน้า และทุกหน้าทำงานแทนคุณได้</span><span class="en">One real person can have many faces, and every face can work for you</span><span class="cn">一个真实的人可以拥有多张面孔，每张面孔都能替你工作</span><span class="es">Una persona real puede tener muchas caras, y cada cara puede trabajar por ti</span></span></li>
-                            <li class="flex items-start"><i data-lucide="sparkles" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i><span><span class="th">Three, B. และ Hour คือ persona ชุดแรก</span><span class="en">Three, B. and Hour are the first personas</span><span class="cn">Three、B. 和 Hour 是第一批 persona</span><span class="es">Three, B. y Hour son las primeras personas</span></span></li>
-                            <li class="flex items-start"><i data-lucide="eye-off" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i><span><span class="th">ครีเอเตอร์ทุกแบบ จะเปิดหน้าหรือไม่เปิดหน้าก็ได้</span><span class="en">Creators of every kind, with or without showing their face</span><span class="cn">各类创作者都欢迎，露脸与否都可以</span><span class="es">Creadores de todo tipo, mostrando su cara o no</span></span></li>
-                            <li class="flex items-start"><i data-lucide="flask-conical" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i><span><span class="th">Persona Lab: สร้าง persona ของคุณเอง</span><span class="en">Persona Lab: build your own persona</span><span class="cn">Persona Lab：打造你自己的 persona</span><span class="es">Persona Lab: crea tu propia persona</span></span></li>
+                            <li class="flex items-start"><i data-lucide="users" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i><span><span class="th">คนจริง 1 คน มีได้หลายหน้า และทุกหน้าทำงานแทนคุณได้</span><span class="en">One real person can have many faces, and every face can work for you</span><span class="cn">一个真实的人可以拥有多张面孔，每张面孔都能替你工作</span><span class="es">Una persona real puede tener muchas caras, y cada cara puede trabajar por ti</span><span class="ru">У одного реального человека может быть много лиц, и каждое лицо может работать за вас</span><span class="ko">한 명의 실제 사람이 여러 얼굴을 가질 수 있고, 모든 얼굴이 당신을 대신해 일할 수 있습니다</span><span class="ja">ひとりの本人がいくつもの顔を持てて、どの顔もあなたの代わりに働けます</span></span></li>
+                            <li class="flex items-start"><i data-lucide="sparkles" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i><span><span class="th">Three, B. และ Hour คือ persona ชุดแรก</span><span class="en">Three, B. and Hour are the first personas</span><span class="cn">Three、B. 和 Hour 是第一批 persona</span><span class="es">Three, B. y Hour son las primeras personas</span><span class="ru">Three, B. и Hour — первые persona</span><span class="ko">Three, B., Hour가 첫 persona입니다</span><span class="ja">Three、B.、Hourが最初のpersonaです</span></span></li>
+                            <li class="flex items-start"><i data-lucide="eye-off" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i><span><span class="th">ครีเอเตอร์ทุกแบบ จะเปิดหน้าหรือไม่เปิดหน้าก็ได้</span><span class="en">Creators of every kind, with or without showing their face</span><span class="cn">各类创作者都欢迎，露脸与否都可以</span><span class="es">Creadores de todo tipo, mostrando su cara o no</span><span class="ru">Криэйторы любого типа — с лицом или без</span><span class="ko">모든 크리에이터, 얼굴 공개 여부는 자유</span><span class="ja">あらゆるクリエイターに。顔を出しても、出さなくても</span></span></li>
+                            <li class="flex items-start"><i data-lucide="flask-conical" class="w-5 h-5 mr-3 text-vr-gold mt-0.5 flex-shrink-0"></i><span><span class="th">Persona Lab: สร้าง persona ของคุณเอง</span><span class="en">Persona Lab: build your own persona</span><span class="cn">Persona Lab：打造你自己的 persona</span><span class="es">Persona Lab: crea tu propia persona</span><span class="ru">Persona Lab: создайте свою persona</span><span class="ko">Persona Lab: 나만의 persona 만들기</span><span class="ja">Persona Lab：自分だけのpersonaをつくる</span></span></li>
                         </ul>
                         <div class="flex flex-wrap gap-3 mt-6">
-                            <a href="HybridAIPersonaNetwork.html?src=o2o" target="_blank" class="px-4 py-2 rounded-full text-sm font-bold bg-vr-gold text-black hover:bg-amber-400 transition"><span class="th">ดู Persona Network →</span><span class="en">See the Persona Network →</span><span class="cn">查看 Persona Network →</span><span class="es">Ver la Persona Network →</span></a>
+                            <a href="HybridAIPersonaNetwork.html?src=o2o" target="_blank" class="px-4 py-2 rounded-full text-sm font-bold bg-vr-gold text-black hover:bg-amber-400 transition"><span class="th">ดู Persona Network →</span><span class="en">See the Persona Network →</span><span class="cn">查看 Persona Network →</span><span class="es">Ver la Persona Network →</span><span class="ru">Смотреть Persona Network →</span><span class="ko">Persona Network 보기 →</span><span class="ja">Persona Networkを見る →</span></a>
                         </div>
                     </div>
                 </div>
@@ -456,15 +499,15 @@
                     </div>
                     <div class="p-6 md:p-7 flex flex-col flex-1">
                         <span class="text-blue-400 font-bold text-xs tracking-widest uppercase">
-                            <span class="th">ปลายทาง · VR</span><span class="en">Destination · VR</span><span class="cn">终点 · VR</span><span class="es">Destino · VR</span>
+                            <span class="th">ปลายทาง · VR</span><span class="en">Destination · VR</span><span class="cn">终点 · VR</span><span class="es">Destino · VR</span><span class="ru">Цель · VR</span><span class="ko">목적지 · VR</span><span class="ja">目的地 · VR</span>
                         </span>
                         <h3 class="text-2xl font-bold text-white mt-2">GymMateX VR</h3>
                         <ul class="space-y-3 text-slate-300 text-sm md:text-base mt-5 flex-1">
-                            <li class="flex items-start"><i data-lucide="bot" class="w-5 h-5 mr-3 text-blue-400 mt-0.5 flex-shrink-0"></i><span><span class="th">persona และ Digital Twin ที่สร้างที่ Krubb และ Persona Network ก้าวเข้าสู่ VR</span><span class="en">Personas and digital twins built at Krubb and the Persona Network step into VR</span><span class="cn">在 Krubb 和 Persona Network 打造的 persona 与数字孪生走进 VR</span><span class="es">Las personas y gemelos digitales creados en Krubb y la Persona Network entran en la VR</span></span></li>
-                            <li class="flex items-start"><i data-lucide="map-pin" class="w-5 h-5 mr-3 text-blue-400 mt-0.5 flex-shrink-0"></i><span><span class="th">Casting และอีเวนต์ O2O ในโลกจริง เริ่มจากฐานในกรุงเทพฯ แล้วขยายไปยัง venue ในเครือข่าย</span><span class="en">Real-world casting and O2O events start from the Bangkok base, then spread to venues across the network</span><span class="cn">线下选角与 O2O 活动从曼谷基地开始，再扩展到网络中的各个场所</span><span class="es">El casting y los eventos O2O en el mundo real empiezan en la base de Bangkok y luego se extienden a los locales de la red</span></span></li>
+                            <li class="flex items-start"><i data-lucide="bot" class="w-5 h-5 mr-3 text-blue-400 mt-0.5 flex-shrink-0"></i><span><span class="th">persona และ Digital Twin ที่สร้างที่ Krubb และ Persona Network ก้าวเข้าสู่ VR</span><span class="en">Personas and digital twins built at Krubb and the Persona Network step into VR</span><span class="cn">在 Krubb 和 Persona Network 打造的 persona 与数字孪生走进 VR</span><span class="es">Las personas y gemelos digitales creados en Krubb y la Persona Network entran en la VR</span><span class="ru">Persona и цифровые двойники, созданные в Krubb и Persona Network, переходят в VR</span><span class="ko">Krubb와 Persona Network에서 만든 persona와 디지털 트윈이 VR로 들어갑니다</span><span class="ja">KrubbとPersona Networkで生まれたpersonaとデジタルツインがVRへ</span></span></li>
+                            <li class="flex items-start"><i data-lucide="map-pin" class="w-5 h-5 mr-3 text-blue-400 mt-0.5 flex-shrink-0"></i><span><span class="th">Casting และอีเวนต์ O2O ในโลกจริง เริ่มจากฐานในกรุงเทพฯ แล้วขยายไปยัง venue ในเครือข่าย</span><span class="en">Real-world casting and O2O events start from the Bangkok base, then spread to venues across the network</span><span class="cn">线下选角与 O2O 活动从曼谷基地开始，再扩展到网络中的各个场所</span><span class="es">El casting y los eventos O2O en el mundo real empiezan en la base de Bangkok y luego se extienden a los locales de la red</span><span class="ru">Кастинги и O2O-мероприятия в реальном мире начинаются с базы в Бангкоке, а затем распространяются на площадки сети</span><span class="ko">오프라인 캐스팅과 O2O 이벤트는 방콕 거점에서 시작해 네트워크의 다른 장소로 확장됩니다</span><span class="ja">リアルなキャスティングとO2Oイベントはバンコクの拠点から始まり、ネットワーク内の各会場へ広がります</span></span></li>
                         </ul>
                         <div class="flex flex-wrap gap-3 mt-6">
-                            <a href="#roadmap" class="px-4 py-2 rounded-full text-sm font-bold border border-blue-500/60 text-blue-200 hover:bg-blue-500/20 hover:text-white transition"><span class="th">ดู Roadmap →</span><span class="en">See the roadmap →</span><span class="cn">查看路线图 →</span><span class="es">Ver la hoja de ruta →</span></a>
+                            <a href="#roadmap" class="px-4 py-2 rounded-full text-sm font-bold border border-blue-500/60 text-blue-200 hover:bg-blue-500/20 hover:text-white transition"><span class="th">ดู Roadmap →</span><span class="en">See the roadmap →</span><span class="cn">查看路线图 →</span><span class="es">Ver la hoja de ruta →</span><span class="ru">Смотреть дорожную карту →</span><span class="ko">로드맵 보기 →</span><span class="ja">ロードマップを見る →</span></a>
                         </div>
                     </div>
                 </div>
@@ -480,12 +523,18 @@
                     <span class="en">3 Levels of Digital Intimacy</span>
                     <span class="cn">3 个数字亲密关系层级</span>
                     <span class="es">3 Niveles de Intimidad Digital</span>
+                    <span class="ru">3 уровня цифровой близости</span>
+                    <span class="ko">디지털 친밀감의 3단계</span>
+                    <span class="ja">デジタルな親密さの3レベル</span>
                 </h2>
                 <p class="text-slate-400 mt-4 max-w-2xl mx-auto">
                     <span class="th">ออกแบบมาเพื่อตอบโจทย์ตั้งแต่ต้องการเพื่อนคุย ไปจนถึงความสัมพันธ์ที่ลึกซึ้งที่สุด พร้อมรับชมวิดีโอตัวอย่างของทุกระดับได้ในเพลย์ลิสต์ด้านล่าง</span>
                     <span class="en">Designed for everything from a simple chat to the deepest interactive connection. Watch the showcase playlist below.</span>
                     <span class="cn">专为从简单的聊天到最深层次的互动连接而设计。请观看下方的展示播放列表。</span>
                     <span class="es">Diseñado para todo, desde una simple charla hasta la conexión interactiva más profunda. Mira la lista de reproducción a continuación.</span>
+                    <span class="ru">Создано для всего — от простого чата до самой глубокой интерактивной связи. Смотрите плейлист с примерами ниже.</span>
+                    <span class="ko">가벼운 대화부터 가장 깊은 인터랙티브 교감까지 모두를 위해 설계했습니다. 아래 쇼케이스 재생목록을 확인하세요.</span>
+                    <span class="ja">気軽なチャットから最も深いインタラクティブなつながりまで、すべてに対応。下のショーケース再生リストをご覧ください。</span>
                 </p>
             </div>
 
@@ -514,8 +563,8 @@
                     </div>
                     <div class="flex-grow relative z-10">
                         <ul class="text-sm space-y-4 text-slate-300 mb-8">
-                            <li class="flex items-start"><i data-lucide="message-square" class="w-5 h-5 text-vr-secondary mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">เพื่อนคุย ปรึกษาปัญหาชีวิต (AI ตอบโต้เหมือนคนจริง)</span><span class="en">Life counseling & Chat (Human-like AI conversationalist)</span><span class="cn">生活咨询与聊天（像真人一样的AI对话）</span><span class="es">Consejería de vida y chat (IA conversacional humana)</span></li>
-                            <li class="flex items-start"><i data-lucide="activity" class="w-5 h-5 text-vr-secondary mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">เทรนเนอร์ฟิตเนสส่วนตัวในโลก VR</span><span class="en">Private VR Fitness Trainer</span><span class="cn">VR私人健身教练</span><span class="es">Entrenador Personal de Fitness en VR</span></li>
+                            <li class="flex items-start"><i data-lucide="message-square" class="w-5 h-5 text-vr-secondary mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">เพื่อนคุย ปรึกษาปัญหาชีวิต (AI ตอบโต้เหมือนคนจริง)</span><span class="en">Life counseling & Chat (Human-like AI conversationalist)</span><span class="cn">生活咨询与聊天（像真人一样的AI对话）</span><span class="es">Consejería de vida y chat (IA conversacional humana)</span><span class="ru">Жизненные советы и общение (AI-собеседник, похожий на человека)</span><span class="ko">인생 상담과 대화 (사람 같은 AI 대화 상대)</span><span class="ja">人生相談とチャット（人間のようなAI話し相手）</span></li>
+                            <li class="flex items-start"><i data-lucide="activity" class="w-5 h-5 text-vr-secondary mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">เทรนเนอร์ฟิตเนสส่วนตัวในโลก VR</span><span class="en">Private VR Fitness Trainer</span><span class="cn">VR私人健身教练</span><span class="es">Entrenador Personal de Fitness en VR</span><span class="ru">Личный VR-фитнес-тренер</span><span class="ko">프라이빗 VR 피트니스 트레이너</span><span class="ja">プライベートVRフィットネストレーナー</span></li>
                         </ul>
                     </div>
                     <div class="pt-6 border-t border-slate-800 mt-auto relative z-10">
@@ -525,6 +574,9 @@
                             <span class="en">Focus on natural, highly responsive Language AI</span>
                             <span class="cn">专注于自然、高响应的语言AI</span>
                             <span class="es">Enfoque en IA de lenguaje natural y altamente receptiva</span>
+                            <span class="ru">Упор на естественный и быстро реагирующий языковой AI</span>
+                            <span class="ko">자연스럽고 반응이 빠른 언어 AI에 집중</span>
+                            <span class="ja">自然で反応の速い言語AIに注力</span>
                         </p>
                     </div>
                 </div>
@@ -554,8 +606,8 @@
                     </div>
                     <div class="flex-grow relative z-10">
                         <ul class="text-sm space-y-4 text-slate-300 mb-8">
-                            <li class="flex items-start"><i data-lucide="moon" class="w-5 h-5 text-vr-accent mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">จำลองการเดท และดินเนอร์ส่วนตัวสุดลึกลับ</span><span class="en">Virtual Dating & Mysterious Private Dinners</span><span class="cn">虚拟约会和神秘私人晚餐</span><span class="es">Citas Virtuales y Cenas Privadas Misteriosas</span></li>
-                            <li class="flex items-start"><i data-lucide="eye" class="w-5 h-5 text-vr-accent mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">การเคลื่อนไหวที่นุ่มนวลสมจริง จากท่าทางคนจริง</span><span class="en">Smooth, realistic movements captured from real people</span><span class="cn">捕捉真人动作的流畅逼真动作</span><span class="es">Movimientos suaves y realistas capturados de personas reales</span></li>
+                            <li class="flex items-start"><i data-lucide="moon" class="w-5 h-5 text-vr-accent mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">จำลองการเดท และดินเนอร์ส่วนตัวสุดลึกลับ</span><span class="en">Virtual Dating & Mysterious Private Dinners</span><span class="cn">虚拟约会和神秘私人晚餐</span><span class="es">Citas Virtuales y Cenas Privadas Misteriosas</span><span class="ru">Виртуальные свидания и загадочные приватные ужины</span><span class="ko">가상 데이트와 미스터리한 프라이빗 디너</span><span class="ja">バーチャルデートとミステリアスなプライベートディナー</span></li>
+                            <li class="flex items-start"><i data-lucide="eye" class="w-5 h-5 text-vr-accent mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">การเคลื่อนไหวที่นุ่มนวลสมจริง จากท่าทางคนจริง</span><span class="en">Smooth, realistic movements captured from real people</span><span class="cn">捕捉真人动作的流畅逼真动作</span><span class="es">Movimientos suaves y realistas capturados de personas reales</span><span class="ru">Плавные, реалистичные движения, записанные с реальных людей</span><span class="ko">실제 사람에게서 캡처한 부드럽고 사실적인 움직임</span><span class="ja">実在の人物から取り込んだ、なめらかでリアルな動き</span></li>
                         </ul>
                     </div>
                     <div class="pt-6 border-t border-slate-800 mt-auto relative z-10">
@@ -565,6 +617,9 @@
                             <span class="en">Focus on attractive animations and Motion Capture</span>
                             <span class="cn">专注于吸引人的动画和动作捕捉</span>
                             <span class="es">Enfoque en animaciones atractivas y captura de movimiento</span>
+                            <span class="ru">Упор на привлекательную анимацию и захват движения</span>
+                            <span class="ko">매력적인 애니메이션과 모션 캡처에 집중</span>
+                            <span class="ja">魅力的なアニメーションとモーションキャプチャーに注力</span>
                         </p>
                     </div>
                 </div>
@@ -595,8 +650,8 @@
                     </div>
                     <div class="flex-grow relative z-10">
                         <ul class="text-sm space-y-4 text-slate-300 mb-8">
-                            <li class="flex items-start"><i data-lucide="zap" class="w-5 h-5 text-vr-primary mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">ประสบการณ์ 20+ ที่สมจริง เร้าใจ เหมือนสัมผัสได้จริง</span><span class="en">Hyper-realistic, passionate 20+ experiences.</span><span class="cn">超逼真、充满激情的20+体验。</span><span class="es">Experiencias +20 hiperrealistas y apasionadas.</span></li>
-                            <li class="flex items-start"><i data-lucide="radio" class="w-5 h-5 text-vr-primary mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">โต้ตอบได้และเชื่อมต่อกับ "อุปกรณ์เสริม" Haptic</span><span class="en">Interactive content synced with Haptic smart toys.</span><span class="cn">与触觉智能玩具同步的互动内容。</span><span class="es">Contenido interactivo sincronizado con juguetes inteligentes hápticos.</span></li>
+                            <li class="flex items-start"><i data-lucide="zap" class="w-5 h-5 text-vr-primary mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">ประสบการณ์ 20+ ที่สมจริง เร้าใจ เหมือนสัมผัสได้จริง</span><span class="en">Hyper-realistic, passionate 20+ experiences.</span><span class="cn">超逼真、充满激情的20+体验。</span><span class="es">Experiencias +20 hiperrealistas y apasionadas.</span><span class="ru">Сверхреалистичные, страстные впечатления 20+.</span><span class="ko">극사실적이고 열정적인 20+ 경험.</span><span class="ja">超リアルで情熱的な20+の体験。</span></li>
+                            <li class="flex items-start"><i data-lucide="radio" class="w-5 h-5 text-vr-primary mr-3 flex-shrink-0 mt-0.5"></i> <span class="th">โต้ตอบได้และเชื่อมต่อกับ "อุปกรณ์เสริม" Haptic</span><span class="en">Interactive content synced with Haptic smart toys.</span><span class="cn">与触觉智能玩具同步的互动内容。</span><span class="es">Contenido interactivo sincronizado con juguetes inteligentes hápticos.</span><span class="ru">Интерактивный контент, синхронизированный с умными тактильными устройствами.</span><span class="ko">햅틱 스마트 기기와 연동되는 인터랙티브 콘텐츠.</span><span class="ja">ハプティック対応スマートデバイスと連動するインタラクティブコンテンツ。</span></li>
                         </ul>
                     </div>
                     <div class="pt-6 border-t border-vr-primary/20 mt-auto relative z-10">
@@ -606,6 +661,9 @@
                             <span class="en">Full-body tracking & Haptic feedback integration</span>
                             <span class="cn">全身追踪和触觉反馈集成</span>
                             <span class="es">Seguimiento de cuerpo completo e integración de retroalimentación háptica</span>
+                            <span class="ru">Отслеживание всего тела и тактильная обратная связь</span>
+                            <span class="ko">전신 트래킹과 햅틱 피드백 통합</span>
+                            <span class="ja">全身トラッキングとハプティックフィードバックの統合</span>
                         </p>
                     </div>
                 </div>
@@ -628,12 +686,18 @@
                             <span class="en">All Levels Video Showcase</span>
                             <span class="cn">全层级视频展示</span>
                             <span class="es">Muestra de Video de Todos los Niveles</span>
+                            <span class="ru">Видео-витрина всех уровней</span>
+                            <span class="ko">전체 레벨 영상 쇼케이스</span>
+                            <span class="ja">全レベルの動画ショーケース</span>
                         </h3>
                         <p class="text-base text-slate-400 mb-8 max-w-lg mx-auto lg:mx-0 leading-relaxed">
                             <span class="th">รับชมตัวอย่างจำลองจากฝั่งแว่น VR (POV) ในรูปแบบวิดีโอแนวตั้ง เพื่อให้เห็นภาพระดับ Companionship, Romantic และ Full Intimacy อย่างชัดเจน</span>
                             <span class="en">Watch POV simulations directly from the VR headset in vertical format, showcasing Companionship, Romantic, and Full Intimacy.</span>
                             <span class="cn">直接从 VR 头显观看垂直格式的 POV 模拟，展示陪伴、浪漫和完全亲密体验。</span>
                             <span class="es">Mira simulaciones POV directamente desde el visor de realidad virtual en formato vertical, mostrando Compañerismo, Romántico y Plena Intimidad.</span>
+                            <span class="ru">Смотрите POV-симуляции прямо из VR-шлема в вертикальном формате: дружеское общение, романтика и полная близость.</span>
+                            <span class="ko">VR 헤드셋 시점(POV) 시뮬레이션을 세로 화면으로 감상하세요. 컴패니언십, 로맨틱, 풀 인티머시를 보여줍니다.</span>
+                            <span class="ja">VRヘッドセットから見たPOVシミュレーションを縦型で。コンパニオンシップ、ロマンティック、フル・インティマシーを紹介します。</span>
                         </p>
                         <div>
                             <a href="https://youtube.com/playlist?list=PLLS5V99ZfVi-FKQv0txA63aTHqNIZVLPl&si=gjqNibqVZbrAr8ca" target="_blank" class="inline-flex text-sm font-bold text-white bg-gradient-to-r from-vr-primary to-orange-600 hover:to-orange-500 px-8 py-3.5 rounded-full transition-all items-center justify-center shadow-[0_10px_30px_rgba(249,115,22,0.3)] transform hover:-translate-y-1 border border-vr-primary/50">
@@ -641,6 +705,9 @@
                                 <span class="en">Open Playlist on YouTube</span>
                                 <span class="cn">在 YouTube 上打开播放列表</span>
                                 <span class="es">Abrir lista de reproducción en YouTube</span>
+                                <span class="ru">Открыть плейлист на YouTube</span>
+                                <span class="ko">YouTube에서 재생목록 열기</span>
+                                <span class="ja">YouTubeで再生リストを開く</span>
                                 <i data-lucide="external-link" class="w-4 h-4 ml-2"></i>
                             </a>
                         </div>
@@ -676,12 +743,18 @@
                     <span class="en">The Technology Behind the Magic</span>
                     <span class="cn">魔法背后的未来技术</span>
                     <span class="es">La Tecnología Detrás de la Magia</span>
+                    <span class="ru">Технологии, стоящие за магией</span>
+                    <span class="ko">마법 뒤의 기술</span>
+                    <span class="ja">魔法を支えるテクノロジー</span>
                 </h2>
                 <p class="text-slate-400 mt-4 max-w-3xl mx-auto">
                     <span class="th">เราใช้เทคโนโลยีล้ำสมัยเพื่อหลอกสมองของคุณให้รู้สึกว่า โลกเสมือนตรงหน้าคือความจริง</span>
                     <span class="en">We use cutting-edge technology to trick your brain into feeling that the virtual world in front of you is reality.</span>
                     <span class="cn">我们利用尖端技术欺骗您的大脑，让您感觉眼前的虚拟世界就是现实。</span>
                     <span class="es">Utilizamos tecnología de punta para engañar a tu cerebro y que sienta que el mundo virtual frente a ti es la realidad.</span>
+                    <span class="ru">Мы используем передовые технологии, чтобы мозг поверил, что виртуальный мир перед вами — реальность.</span>
+                    <span class="ko">최첨단 기술로 눈앞의 가상 세계가 현실이라고 뇌가 느끼게 합니다.</span>
+                    <span class="ja">最先端のテクノロジーで、目の前のバーチャル世界を現実だと脳に感じさせます。</span>
                 </p>
             </div>
 
@@ -695,6 +768,9 @@
                             <span class="en">Ultra-Clear 8K VR</span>
                             <span class="cn">超清晰 8K VR</span>
                             <span class="es">8K VR Ultra Claro</span>
+                            <span class="ru">Сверхчёткий 8K VR</span>
+                            <span class="ko">초고화질 8K VR</span>
+                            <span class="ja">超高精細8K VR</span>
                         </h3>
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed mb-4">
@@ -702,6 +778,9 @@
                         <span class="en">Lifelike, flawless visuals that make you feel like you are physically standing right there.</span>
                         <span class="cn">逼真无瑕的视觉效果，让您感觉仿佛身临其境。</span>
                         <span class="es">Imágenes realistas e impecables que te hacen sentir como si estuvieras parado allí mismo.</span>
+                        <span class="ru">Живое, безупречное изображение — будто вы действительно стоите там.</span>
+                        <span class="ko">실제로 그 자리에 서 있는 듯한 생생하고 완벽한 영상.</span>
+                        <span class="ja">本当にその場に立っているような、生き生きとした完璧な映像。</span>
                     </p>
                 </div>
 
@@ -714,6 +793,9 @@
                             <span class="en">Smart AI Touch</span>
                             <span class="cn">智能 AI 触觉</span>
                             <span class="es">Toque Inteligente de IA</span>
+                            <span class="ru">Умное AI-касание</span>
+                            <span class="ko">스마트 AI 터치</span>
+                            <span class="ja">スマートAIタッチ</span>
                         </h3>
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed mb-4">
@@ -721,6 +803,9 @@
                         <span class="en">AI analyzes the video and perfectly syncs the smart device vibrations with every bodily movement.</span>
                         <span class="cn">AI 分析视频，使智能设备的震动与屏幕上的每一个身体动作完美同步。</span>
                         <span class="es">La IA analiza el video y sincroniza perfectamente las vibraciones del dispositivo inteligente con cada movimiento corporal.</span>
+                        <span class="ru">AI анализирует видео и точно синхронизирует вибрацию умного устройства с каждым движением тела.</span>
+                        <span class="ko">AI가 영상을 분석해 스마트 기기의 진동을 모든 몸의 움직임에 정확히 맞춥니다.</span>
+                        <span class="ja">AIが映像を解析し、スマートデバイスの振動をすべての体の動きに正確に同期させます。</span>
                     </p>
                 </div>
 
@@ -733,6 +818,9 @@
                             <span class="en">Zero Lag Connection (EEC Focus)</span>
                             <span class="cn">零延迟连接 (EEC Focus)</span>
                             <span class="es">Conexión Sin Demora (EEC Focus)</span>
+                            <span class="ru">Соединение без задержек (фокус на EEC)</span>
+                            <span class="ko">지연 없는 연결 (EEC 중심)</span>
+                            <span class="ja">遅延ゼロの接続（EEC重視）</span>
                         </h3>
                     </div>
                     <p class="text-sm text-slate-300 leading-relaxed mb-4">
@@ -740,6 +828,9 @@
                         <span class="en">Preparing for <b>6G tech</b> and utilizing <b>Global AI Data Centers in Thailand's EEC</b> to ensure visuals, sound, and touch happen instantly with Zero Latency.</span>
                         <span class="cn">为未来的 <b>6G 技术</b> 做准备，并利用 <b>泰国 EEC 的全球 AI 数据中心</b> 确保视觉、声音和触觉瞬间同步，实现零延迟。</span>
                         <span class="es">Preparándose para la <b>tecnología 6G</b> y utilizando los <b>Centros de Datos Globales de IA en el EEC de Tailandia</b> para garantizar que las imágenes, el sonido y el tacto ocurran instantáneamente con Cero Latencia.</span>
+                        <span class="ru">Готовимся к <b>технологии 6G</b> и используем <b>глобальные AI-дата-центры в EEC Таиланда</b>, чтобы изображение, звук и касание передавались мгновенно, без задержек.</span>
+                        <span class="ko"><b>6G 기술</b>에 대비하고 <b>태국 EEC의 글로벌 AI 데이터 센터</b>를 활용해 영상, 소리, 촉감이 지연 없이 즉시 전달되도록 합니다.</span>
+                        <span class="ja"><b>6G技術</b>に備え、<b>タイEECのグローバルAIデータセンター</b>を活用して、映像・音・触感を遅延ゼロで瞬時に届けます。</span>
                     </p>
                 </div>
 
@@ -752,6 +843,9 @@
                             <span class="en">Future: Brain-Computer Link</span>
                             <span class="cn">未来：脑机连接</span>
                             <span class="es">Futuro: Enlace Cerebro-Computadora</span>
+                            <span class="ru">Будущее: связь мозг–компьютер</span>
+                            <span class="ko">미래: 뇌-컴퓨터 연결</span>
+                            <span class="ja">未来：脳とコンピューターの接続</span>
                         </h3>
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed mb-4">
@@ -759,6 +853,9 @@
                         <span class="en">We are ready for a future where you might feel "virtual touch" directly through brain interfaces.</span>
                         <span class="cn">我们为未来做好了准备，您可能会通过大脑接口直接感受到“虚拟触摸”。</span>
                         <span class="es">Estamos listos para un futuro en el que podrías sentir un "toque virtual" directamente a través de interfaces cerebrales.</span>
+                        <span class="ru">Мы готовы к будущему, где «виртуальное прикосновение» можно будет почувствовать напрямую через нейроинтерфейс.</span>
+                        <span class="ko">뇌 인터페이스로 '가상의 촉감'을 직접 느낄 수 있는 미래를 준비하고 있습니다.</span>
+                        <span class="ja">脳インターフェースで「バーチャルな触感」を直接感じられる未来に備えています。</span>
                     </p>
                 </div>
             </div>
@@ -781,12 +878,18 @@
                             <span class="en">Infinite Fantasy Scenes</span>
                             <span class="cn">无限奇幻场景</span>
                             <span class="es">Escenas de Fantasía Infinitas</span>
+                            <span class="ru">Бесконечные фэнтези-сцены</span>
+                            <span class="ko">무한한 판타지 장면</span>
+                            <span class="ja">無限のファンタジーシーン</span>
                         </h3>
                         <p class="text-slate-300 mb-8 text-base leading-relaxed">
                             <span class="th">เราใช้เทคโนโลยี AI เพื่อสร้าง "ฉากจำลอง 3 มิติ" ให้คุณได้เลือกบรรยากาศตามใจชอบ อ้างอิงจากคอนเซปต์ <a href="https://creators.thbho.com/FitFantasy.html" target="_blank" class="text-vr-accent hover:text-vr-primary underline underline-offset-4 font-semibold transition">Fitness & Fantasy</a> เพื่อสร้างโลกส่วนตัวของคุณเอง</span>
                             <span class="en">We use AI to generate stunning "3D environments" allowing you to choose any mood or setting. Inspired by <a href="https://creators.thbho.com/FitFantasy.html" target="_blank" class="text-vr-accent hover:text-vr-primary underline underline-offset-4 font-semibold transition">Fitness & Fantasy</a> to build your private world.</span>
                             <span class="cn">我们利用AI生成令人惊叹的“3D环境”，让您可以选择任何心情或场景。灵感来自 <a href="https://creators.thbho.com/FitFantasy.html" target="_blank" class="text-vr-accent hover:text-vr-primary underline underline-offset-4 font-semibold transition">Fitness & Fantasy</a>，打造您的私人世界。</span>
                             <span class="es">Usamos IA para generar impresionantes "entornos 3D" que te permiten elegir cualquier ambiente o escenario. Inspirado en <a href="https://creators.thbho.com/FitFantasy.html" target="_blank" class="text-vr-accent hover:text-vr-primary underline underline-offset-4 font-semibold transition">Fitness & Fantasy</a> para construir tu mundo privado.</span>
+                            <span class="ru">С помощью AI мы создаём потрясающие «3D-миры», где можно выбрать любое настроение и обстановку. Вдохновлено <a href="https://creators.thbho.com/FitFantasy.html" target="_blank" class="text-vr-accent hover:text-vr-primary underline underline-offset-4 font-semibold transition">Fitness & Fantasy</a>, чтобы построить ваш личный мир.</span>
+                            <span class="ko">AI로 멋진 '3D 환경'을 만들어 원하는 분위기와 배경을 고를 수 있습니다. <a href="https://creators.thbho.com/FitFantasy.html" target="_blank" class="text-vr-accent hover:text-vr-primary underline underline-offset-4 font-semibold transition">Fitness & Fantasy</a>에서 영감을 받아 나만의 세계를 만듭니다.</span>
+                            <span class="ja">AIで息をのむような「3D空間」を生成し、好きなムードや舞台を選べます。<a href="https://creators.thbho.com/FitFantasy.html" target="_blank" class="text-vr-accent hover:text-vr-primary underline underline-offset-4 font-semibold transition">Fitness & Fantasy</a>に着想を得て、あなただけの世界をつくります。</span>
                         </p>
                         
                         <div class="grid grid-cols-2 gap-4">
@@ -798,6 +901,9 @@
                                     <span class="en">Time travel to past or futuristic worlds</span>
                                     <span class="cn">穿越到过去或未来世界</span>
                                     <span class="es">Viaja en el tiempo al pasado o a mundos futuristas</span>
+                                    <span class="ru">Путешествия во времени — в прошлое или будущее</span>
+                                    <span class="ko">과거나 미래 세계로의 시간 여행</span>
+                                    <span class="ja">過去や未来の世界へタイムトラベル</span>
                                 </p>
                             </div>
                             <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800/50">
@@ -808,6 +914,9 @@
                                     <span class="en">Simulate crowds or go private 1-on-1</span>
                                     <span class="cn">模拟人群或选择1对1私密环境</span>
                                     <span class="es">Simula multitudes o elige algo privado 1 a 1</span>
+                                    <span class="ru">Толпа вокруг или приватно один на один</span>
+                                    <span class="ko">군중 속 장면도, 1대1 프라이빗도 가능</span>
+                                    <span class="ja">大勢の中でも、1対1のプライベートでも</span>
                                 </p>
                             </div>
                         </div>
@@ -840,12 +949,18 @@
                     <span class="en">AI VDO Generation Gallery</span>
                     <span class="cn">AI 视频生成画廊</span>
                     <span class="es">Galería de Generación de Video AI</span>
+                    <span class="ru">Галерея AI-видео</span>
+                    <span class="ko">AI 영상 생성 갤러리</span>
+                    <span class="ja">AI動画生成ギャラリー</span>
                 </h2>
                 <p class="text-slate-400 mt-4 max-w-2xl mx-auto">
                     <span class="th">ตัวอย่างผลงานการสร้างวิดีโอด้วยเทคโนโลยี Generative AI ระดับสูง เพื่อจำลองบรรยากาศและผู้คน</span>
                     <span class="en">Examples of high-end video generation using Generative AI technology to simulate environments and people.</span>
                     <span class="cn">使用高端生成式 AI 技术生成视频以模拟环境和人物的示例。</span>
                     <span class="es">Ejemplos de generación de video de alta gama utilizando tecnología de IA Generativa para simular entornos y personas.</span>
+                    <span class="ru">Примеры высококлассной генерации видео с помощью генеративного AI, имитирующего окружение и людей.</span>
+                    <span class="ko">생성형 AI로 환경과 사람을 구현한 고품질 영상 생성 예시입니다.</span>
+                    <span class="ja">生成AIで環境や人物を再現した、ハイエンドな動画生成の例。</span>
                 </p>
             </div>
 
@@ -956,6 +1071,9 @@
                         <span class="en">Privacy as the Ultimate Luxury</span>
                         <span class="cn">隐私是终极奢华</span>
                         <span class="es">La Privacidad como el Máximo Lujo</span>
+                        <span class="ru">Приватность — высшая роскошь</span>
+                        <span class="ko">프라이버시, 최고의 럭셔리</span>
+                        <span class="ja">プライバシーこそ究極のラグジュアリー</span>
                     </span>
                 </h3>
                 
@@ -970,12 +1088,18 @@
                                 <span class="en">Advanced Verification</span>
                                 <span class="cn">高级身份验证</span>
                                 <span class="es">Verificación Avanzada</span>
+                                <span class="ru">Продвинутая верификация</span>
+                                <span class="ko">고급 인증</span>
+                                <span class="ja">高度な認証</span>
                             </h4>
                             <p class="text-sm text-slate-400 leading-relaxed">
                                 <span class="th">เรามีระบบตรวจสอบอายุและความยินยอมอย่างเข้มงวด เพื่อให้มั่นใจว่าเป็นพื้นที่สำหรับผู้ใหญ่เท่านั้น ปลอดภัยจากปัญหาทางกฎหมาย</span>
                                 <span class="en">We use strict age and consent verification systems to ensure an adults-only space, keeping everyone legally safe.</span>
                                 <span class="cn">我们使用严格的年龄和同意验证系统以确保仅限成人的空间，确保每个人的法律安全。</span>
                                 <span class="es">Usamos estrictos sistemas de verificación de edad y consentimiento para garantizar un espacio solo para adultos, manteniendo a todos legalmente seguros.</span>
+                                <span class="ru">Строгая проверка возраста и согласия гарантирует пространство только для взрослых и юридическую безопасность для всех.</span>
+                                <span class="ko">엄격한 연령 및 동의 확인 시스템으로 성인 전용 공간을 보장하고 모두를 법적으로 안전하게 지킵니다.</span>
+                                <span class="ja">厳格な年齢・同意確認システムで成人専用の空間を守り、すべての人を法的に安全に保ちます。</span>
                             </p>
                         </div>
                     </div>
@@ -990,12 +1114,18 @@
                                 <span class="en">Confidential Safe Space</span>
                                 <span class="cn">机密的安全空间</span>
                                 <span class="es">Espacio Seguro y Confidencial</span>
+                                <span class="ru">Конфиденциальное безопасное пространство</span>
+                                <span class="ko">비밀이 보장되는 안전한 공간</span>
+                                <span class="ja">秘密が守られる安全な空間</span>
                             </h4>
                             <p class="text-sm text-slate-400 leading-relaxed">
                                 <span class="th">ปกป้องข้อมูลความลับของคุณ 100% ตั้งแต่การจัดงานจริง (ห้ามใช้มือถือ) ไปจนถึงการเข้ารหัสแอปพลิเคชันอย่างแน่นหนา</span>
                                 <span class="en">100% protection of your secrets, from phone-free offline events to fully encrypted application data.</span>
                                 <span class="cn">100% 保护您的秘密，从禁止使用手机的线下活动到完全加密的应用程序数据。</span>
                                 <span class="es">Protección 100% de tus secretos, desde eventos fuera de línea sin teléfonos hasta datos de la aplicación totalmente encriptados.</span>
+                                <span class="ru">100% защита ваших секретов — от офлайн-мероприятий без телефонов до полностью зашифрованных данных приложения.</span>
+                                <span class="ko">휴대폰 없는 오프라인 이벤트부터 완전히 암호화된 앱 데이터까지, 당신의 비밀을 100% 지킵니다.</span>
+                                <span class="ja">スマホ持ち込み禁止のオフラインイベントから完全暗号化されたアプリデータまで、あなたの秘密を100%守ります。</span>
                             </p>
                         </div>
                     </div>
@@ -1010,12 +1140,18 @@
                                 <span class="en">AI Health Monitor</span>
                                 <span class="cn">AI 健康监控</span>
                                 <span class="es">Monitor de Salud de IA</span>
+                                <span class="ru">AI-монитор здоровья</span>
+                                <span class="ko">AI 헬스 모니터</span>
+                                <span class="ja">AIヘルスモニター</span>
                             </h4>
                             <p class="text-sm text-slate-400 leading-relaxed">
                                 <span class="th">มีระบบแจ้งเตือนให้พักสายตาทุกๆ 40 นาที เพื่อป้องกันการติด VR มากเกินไป ให้คุณสนุกได้อย่างปลอดภัยและมีสุขภาพดี</span>
                                 <span class="en">System reminds you to take a break every 40 minutes to prevent VR addiction, keeping you safe and healthy.</span>
                                 <span class="cn">系统会提醒您每 40 分钟休息一次，防止沉迷VR，让您安全健康地享受。</span>
                                 <span class="es">El sistema te recuerda que tomes un descanso cada 40 minutos para prevenir la adicción a la realidad virtual, manteniéndote seguro y saludable.</span>
+                                <span class="ru">Система напоминает делать перерыв каждые 40 минут, чтобы предотвратить зависимость от VR и сохранить ваше здоровье.</span>
+                                <span class="ko">VR 중독을 막기 위해 40분마다 휴식을 알려 안전하고 건강하게 지켜줍니다.</span>
+                                <span class="ja">VR依存を防ぐため40分ごとに休憩を促し、安全と健康を守ります。</span>
                             </p>
                         </div>
                     </div>
@@ -1035,16 +1171,16 @@
                     <div>
                         <h4 class="font-bold text-vr-accent mb-2 border-l-2 border-vr-accent pl-3 text-lg">B2C (Consumer)</h4>
                         <ul class="text-sm text-slate-300 space-y-2 ml-3">
-                            <li>• <b>Subscriptions:</b> <span class="th">เก็บรายเดือนเพื่อเข้าใช้งานแอปพลิเคชัน</span><span class="en">Monthly access to the app</span><span class="cn">应用包月访问</span><span class="es">Acceso mensual a la aplicación</span></li>
-                            <li>• <b>Pay-Per-Experience:</b> <span class="th">ซื้อประสบการณ์ทริปเสมือนจริงแบบ Exclusive (Level X)</span><span class="en">Buy exclusive virtual trips (Level X)</span><span class="cn">购买独家虚拟旅行（级别X）</span><span class="es">Compra viajes virtuales exclusivos (Nivel X)</span></li>
-                            <li>• <b>Event Fees:</b> <span class="th">ขายตั๋วเข้าร่วมงานแคสติ้งในโลกจริง</span><span class="en">Tickets for real-world Casting Events</span><span class="cn">现实世界试镜门票</span><span class="es">Entradas para eventos de casting del mundo real</span></li>
+                            <li>• <b>Subscriptions:</b> <span class="th">เก็บรายเดือนเพื่อเข้าใช้งานแอปพลิเคชัน</span><span class="en">Monthly access to the app</span><span class="cn">应用包月访问</span><span class="es">Acceso mensual a la aplicación</span><span class="ru">Ежемесячный доступ к приложению</span><span class="ko">앱 월간 이용권</span><span class="ja">アプリの月額利用</span></li>
+                            <li>• <b>Pay-Per-Experience:</b> <span class="th">ซื้อประสบการณ์ทริปเสมือนจริงแบบ Exclusive (Level X)</span><span class="en">Buy exclusive virtual trips (Level X)</span><span class="cn">购买独家虚拟旅行（级别X）</span><span class="es">Compra viajes virtuales exclusivos (Nivel X)</span><span class="ru">Покупка эксклюзивных виртуальных поездок (Level X)</span><span class="ko">프라이빗 가상 여행 구매 (Level X)</span><span class="ja">限定バーチャルトリップの購入（Level X）</span></li>
+                            <li>• <b>Event Fees:</b> <span class="th">ขายตั๋วเข้าร่วมงานแคสติ้งในโลกจริง</span><span class="en">Tickets for real-world Casting Events</span><span class="cn">现实世界试镜门票</span><span class="es">Entradas para eventos de casting del mundo real</span><span class="ru">Билеты на кастинги в реальном мире</span><span class="ko">오프라인 캐스팅 이벤트 티켓</span><span class="ja">リアルなキャスティングイベントのチケット</span></li>
                         </ul>
                     </div>
                     <div class="pt-4 border-t border-slate-800">
                         <h4 class="font-bold text-vr-primary mb-2 border-l-2 border-vr-primary pl-3 text-lg">B2B (Creator Economy)</h4>
                         <ul class="text-sm text-slate-300 space-y-2 ml-3">
-                            <li>• <b>Agency Model:</b> <span class="th">รับสร้าง AI ให้ครีเอเตอร์/นายแบบคนอื่นๆ แล้วแบ่งรายได้</span><span class="en">Create AI models for others and share revenue.</span><span class="cn">为其他创作者创建AI模型并分享收益。</span><span class="es">Crea modelos de IA para otros y comparte los ingresos.</span></li>
-                            <li>• <b>Sponsorships:</b> <span class="th">รับสปอนเซอร์จากแบรนด์สินค้าหรู และฟิตเนส</span><span class="en">Sponsorships from luxury and fitness brands.</span><span class="cn">来自奢侈品和健身品牌的赞助。</span><span class="es">Patrocinios de marcas de lujo y fitness.</span></li>
+                            <li>• <b>Agency Model:</b> <span class="th">รับสร้าง AI ให้ครีเอเตอร์/นายแบบคนอื่นๆ แล้วแบ่งรายได้</span><span class="en">Create AI models for others and share revenue.</span><span class="cn">为其他创作者创建AI模型并分享收益。</span><span class="es">Crea modelos de IA para otros y comparte los ingresos.</span><span class="ru">Создавайте AI-моделей для других и делите доход.</span><span class="ko">다른 사람을 위한 AI 모델을 만들고 수익을 나눕니다.</span><span class="ja">他の人のためにAIモデルをつくり、収益を分け合います。</span></li>
+                            <li>• <b>Sponsorships:</b> <span class="th">รับสปอนเซอร์จากแบรนด์สินค้าหรู และฟิตเนส</span><span class="en">Sponsorships from luxury and fitness brands.</span><span class="cn">来自奢侈品和健身品牌的赞助。</span><span class="es">Patrocinios de marcas de lujo y fitness.</span><span class="ru">Спонсорство люксовых и фитнес-брендов.</span><span class="ko">럭셔리 및 피트니스 브랜드의 스폰서십.</span><span class="ja">ラグジュアリー＆フィットネスブランドのスポンサーシップ。</span></li>
                         </ul>
                     </div>
                 </div>
@@ -1066,6 +1202,9 @@
                     <span class="en">Why Will This Business Grow <span class="gradient-text">Exponentially?</span></span>
                     <span class="cn">为什么这项业务会 <span class="gradient-text">呈指数级增长？</span></span>
                     <span class="es">¿Por Qué Este Negocio Crecerá <span class="gradient-text">Exponencialmente?</span></span>
+                    <span class="ru">Почему этот бизнес будет расти <span class="gradient-text">экспоненциально?</span></span>
+                    <span class="ko">이 비즈니스는 왜 <span class="gradient-text">기하급수적으로</span> 성장할까?</span>
+                    <span class="ja">このビジネスはなぜ<span class="gradient-text">爆発的に</span>成長するのか？</span>
                 </h2>
                 
                 <p class="text-slate-300 text-lg md:text-xl max-w-4xl mx-auto leading-relaxed mb-16 italic border-l-4 border-vr-primary pl-6 text-left md:text-center md:border-l-0 md:pl-0">
@@ -1073,6 +1212,9 @@
                     <span class="en">"When 6G speeds meet world-class data centers, and humans crave ultimate private safe zones... a crisis-proof business is born."</span>
                     <span class="cn">“当6G速度遇上世界级数据中心，人们渴望终极私人安全区时……一个不受危机影响的业务就诞生了。”</span>
                     <span class="es">"Cuando las velocidades 6G se combinan con centros de datos de clase mundial, y los humanos anhelan las mejores zonas seguras privadas... nace un negocio a prueba de crisis."</span>
+                    <span class="ru">«Когда скорость 6G встречается с дата-центрами мирового класса, а люди жаждут предельно приватных безопасных зон… рождается бизнес, устойчивый к кризисам.»</span>
+                    <span class="ko">"6G 속도가 세계적 수준의 데이터 센터를 만나고, 사람들이 궁극의 프라이빗 안전지대를 갈망할 때… 위기에 강한 비즈니스가 탄생합니다."</span>
+                    <span class="ja">「6Gの速度が世界水準のデータセンターと出会い、人々が究極のプライベートな安全地帯を求めるとき……危機に強いビジネスが生まれる。」</span>
                 </p>
 
                 <div class="grid md:grid-cols-3 gap-8 md:gap-12 text-left">
@@ -1086,12 +1228,18 @@
                                 <span class="en">Technological Leap</span>
                                 <span class="cn">技术飞跃</span>
                                 <span class="es">Salto Tecnológico</span>
+                                <span class="ru">Технологический скачок</span>
+                                <span class="ko">기술의 도약</span>
+                                <span class="ja">テクノロジーの飛躍</span>
                             </h3>
                             <p class="text-sm text-slate-400 leading-relaxed">
                                 <span class="th">ภายใน 3-5 ปี การมาถึงของเครือข่าย <b>6G</b> และ <b>"AI Data Center ระดับโลก"</b> ในพื้นที่ EEC ของไทย จะปลดล็อกการประมวลผล แว่น VR และอุปกรณ์สัมผัสจะมีราคาถูกลง เข้าถึงง่ายขึ้น และสมจริงขั้นสุด</span>
                                 <span class="en">Within 3-5 years, <b>6G networks</b> and <b>global AI Data Centers</b> in Thailand's EEC will unlock zero-latency processing. VR and haptic gear will become affordable and highly accessible.</span>
                                 <span class="cn">在3-5年内，泰国EEC地区的 <b>6G网络</b> 和 <b>全球AI数据中心</b> 将解锁零延迟处理。VR和触觉设备将变得更便宜、更容易普及。</span>
                                 <span class="es">En 3-5 años, las redes <b>6G</b> y los <b>centros de datos globales de IA</b> en el EEC de Tailandia desbloquearán el procesamiento sin demora. La realidad virtual y el equipo háptico serán asequibles y altamente accesibles.</span>
+                                <span class="ru">В течение 3–5 лет <b>сети 6G</b> и <b>глобальные AI-дата-центры</b> в EEC Таиланда обеспечат обработку без задержек. VR и тактильные устройства станут доступными по цене и для всех.</span>
+                                <span class="ko">3~5년 안에 태국 EEC의 <b>6G 네트워크</b>와 <b>글로벌 AI 데이터 센터</b>가 지연 없는 처리를 가능하게 합니다. VR과 햅틱 장비는 저렴해지고 누구나 쉽게 쓸 수 있게 됩니다.</span>
+                                <span class="ja">3〜5年以内に、タイEECの<b>6Gネットワーク</b>と<b>グローバルAIデータセンター</b>が遅延ゼロの処理を実現します。VRやハプティック機器は手頃になり、誰でも使えるようになります。</span>
                             </p>
                         </div>
                     </div>
@@ -1106,12 +1254,18 @@
                                 <span class="en">Hyper-Individualism</span>
                                 <span class="cn">超个人主义</span>
                                 <span class="es">Hiperindividualismo</span>
+                                <span class="ru">Гипериндивидуализм</span>
+                                <span class="ko">초개인주의</span>
+                                <span class="ja">ハイパー個人主義</span>
                             </h3>
                             <p class="text-sm text-slate-400 leading-relaxed">
                                 <span class="th">มนุษย์ยุคใหม่โหยหา <b>"ความเป็นส่วนตัวขั้นสุด"</b> ผู้คนเลือกที่จะมีความสุขในพื้นที่ปลอดภัย (Safe Zone) การมี AI คู่หูที่พร้อมตอบสนอง จะกลายเป็นปัจจัยพื้นฐานใหม่ในการใช้ชีวิต</span>
                                 <span class="en">Modern society craves <b>"Hyper-Individualism."</b> People find happiness within their personal Safe Zones. Having an AI companion will become a new fundamental lifestyle need.</span>
                                 <span class="cn">现代社会渴望 <b>“超个人主义”</b>。人们在个人的安全区内寻找快乐。拥有一个AI伴侣将成为一种新的基本生活方式需求。</span>
                                 <span class="es">La sociedad moderna anhela el <b>"hiperindividualismo"</b>. Las personas encuentran la felicidad dentro de sus Zonas Seguras personales. Tener un compañero de IA se convertirá en una nueva necesidad de estilo de vida fundamental.</span>
+                                <span class="ru">Современное общество стремится к <b>«гипериндивидуализму»</b>. Люди находят счастье в своих личных безопасных зонах. AI-компаньон станет новой базовой потребностью образа жизни.</span>
+                                <span class="ko">현대 사회는 <b>'초개인주의'</b>를 원합니다. 사람들은 자신만의 안전지대에서 행복을 찾고, AI 동반자는 새로운 기본 라이프스타일이 될 것입니다.</span>
+                                <span class="ja">現代社会は<b>「ハイパー個人主義」</b>を求めています。人は自分だけのセーフゾーンで幸せを見つけ、AIのパートナーを持つことが新しい基本的なライフスタイルになります。</span>
                             </p>
                         </div>
                     </div>
@@ -1126,12 +1280,18 @@
                                 <span class="en">Crisis-Proof Economy</span>
                                 <span class="cn">抗危机经济</span>
                                 <span class="es">Economía a Prueba de Crisis</span>
+                                <span class="ru">Экономика, устойчивая к кризисам</span>
+                                <span class="ko">위기에 강한 경제</span>
+                                <span class="ja">危機に強い経済</span>
                             </h3>
                             <p class="text-sm text-slate-400 leading-relaxed">
                                 <span class="th">เพราะขับเคลื่อนด้วยความต้องการส่วนลึกสุดของมนุษย์ ผสานกับแพลตฟอร์มดิจิทัลไร้พรมแดน ธุรกิจนี้จึงมีภูมิคุ้มกันต่อความผันผวนทางเศรษฐกิจ พร้อมทำกำไรต่อเนื่องในทุกสภาวะโลก</span>
                                 <span class="en">Driven by deepest human needs and a borderless digital platform, this business is highly immune to economic downturns, ready to generate continuous profit.</span>
                                 <span class="cn">受人类最深层需求和无边界数字平台的驱动，该业务对经济衰退具有高度免疫力，随时准备持续盈利。</span>
                                 <span class="es">Impulsado por las necesidades humanas más profundas y una plataforma digital sin fronteras, este negocio es altamente inmune a las recesiones económicas, listo para generar ganancias continuas.</span>
+                                <span class="ru">Опираясь на глубинные человеческие потребности и цифровую платформу без границ, этот бизнес почти не зависит от экономических спадов и готов приносить стабильную прибыль.</span>
+                                <span class="ko">인간의 가장 깊은 욕구와 국경 없는 디지털 플랫폼에 기반해 경기 침체에 강하며, 꾸준한 수익을 낼 준비가 되어 있습니다.</span>
+                                <span class="ja">人間の根源的な欲求と国境のないデジタルプラットフォームに支えられ、景気後退に強く、継続的な利益を生み出せます。</span>
                             </p>
                         </div>
                     </div>
@@ -1145,14 +1305,20 @@
                 <h2 class="text-3xl font-bold inline-block border-b-2 border-vr-secondary pb-2 text-white">
                     <span class="th">Roadmap to Launch (2026-2029)</span>
                     <span class="en">Roadmap to Launch (2026-2029)</span>
-                    <span class="cn">Roadmap to Launch (2026-2029)</span>
+                    <span class="cn">上线路线图（2026-2029）</span>
                     <span class="es">Hoja de Ruta de Lanzamiento (2026-2029)</span>
+                    <span class="ru">Дорожная карта запуска (2026–2029)</span>
+                    <span class="ko">출시 로드맵 (2026-2029)</span>
+                    <span class="ja">ローンチまでのロードマップ（2026-2029）</span>
                 </h2>
                 <p class="text-slate-400 mt-4 max-w-2xl">
                     <span class="th">แผนงาน 3 ปีของเรา เพื่อรอให้เทคโนโลยีแว่น VR ถูกลงและคนทั่วไปเข้าถึงได้ง่ายขึ้น (Mass Adoption)</span>
                     <span class="en">Our 3-year plan to wait for VR headset technology to become more affordable and accessible to everyone.</span>
                     <span class="cn">我们的3年计划：等待VR头显技术变得更便宜，让每个人都能轻松访问。</span>
                     <span class="es">Nuestro plan de 3 años para esperar a que la tecnología de los visores de realidad virtual sea más asequible y accesible para todos.</span>
+                    <span class="ru">Наш трёхлетний план — дождаться, пока VR-шлемы станут дешевле и доступнее для всех.</span>
+                    <span class="ko">VR 헤드셋이 더 저렴해지고 누구나 쓸 수 있게 될 때까지의 3년 계획입니다.</span>
+                    <span class="ja">VRヘッドセットがより手頃になり、誰でも使えるようになるまでの3年計画。</span>
                 </p>
             </div>
 
@@ -1165,34 +1331,49 @@
                         <h3 class="text-2xl font-bold mb-4 text-white">
                             <span class="th">ช่วงเริ่มต้นสร้างต้นแบบ</span>
                             <span class="en">Pre-Launch & Prototyping</span>
-                            <span class="cn">Pre-Launch & Prototyping</span>
+                            <span class="cn">上线前准备与原型开发</span>
                             <span class="es">Pre-Lanzamiento y Prototipado</span>
+                            <span class="ru">Подготовка к запуску и прототипирование</span>
+                            <span class="ko">출시 준비와 프로토타입 제작</span>
+                            <span class="ja">ローンチ準備とプロトタイプ制作</span>
                         </h3>
                         <ul class="list-disc list-inside space-y-2 text-slate-300 text-sm md:text-base">
                             <li>
                                 <span class="th">สร้าง <a href="https://thbho.com/EngInstructors.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">"ThB.Ho"</a> เป็น AI Prototype ตัวแรกเพื่อทดสอบระบบ</span>
                                 <span class="en">Create <a href="https://thbho.com/EngInstructors.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">"ThB.Ho"</a> as the first AI Prototype for system testing.</span>
-                                <span class="cn">Create <a href="https://thbho.com/EngInstructors.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">"ThB.Ho"</a> as the first AI Prototype for system testing.</span>
+                                <span class="cn">打造 <a href="https://thbho.com/EngInstructors.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">"ThB.Ho"</a> 作为第一个 AI 原型，用于系统测试。</span>
                                 <span class="es">Crear <a href="https://thbho.com/EngInstructors.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">"ThB.Ho"</a> como el primer prototipo de IA para pruebas del sistema.</span>
+                                <span class="ru">Создать <a href="https://thbho.com/EngInstructors.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">"ThB.Ho"</a> как первый AI-прототип для тестирования системы.</span>
+                                <span class="ko">시스템 테스트를 위한 첫 AI 프로토타입으로 <a href="https://thbho.com/EngInstructors.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">"ThB.Ho"</a>를 만듭니다.</span>
+                                <span class="ja">システムテストのための最初のAIプロトタイプとして<a href="https://thbho.com/EngInstructors.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">"ThB.Ho"</a>をつくる。</span>
                                 <span class="text-xs text-slate-500 ml-1">(Th : Three, B. : B., Ho : Hour)</span>
                             </li>
                             <li>
                                 <span class="th">เตรียมความพร้อมด้านกฎหมายและความเป็นส่วนตัว</span>
                                 <span class="en">Prepare legal frameworks and privacy protocols.</span>
-                                <span class="cn">Prepare legal frameworks and privacy protocols.</span>
+                                <span class="cn">完善法律框架与隐私规范。</span>
                                 <span class="es">Preparar marcos legales y protocolos de privacidad.</span>
+                                <span class="ru">Подготовить правовую базу и протоколы конфиденциальности.</span>
+                                <span class="ko">법적 체계와 개인정보 보호 규정을 준비합니다.</span>
+                                <span class="ja">法的枠組みとプライバシー規定を整える。</span>
                             </li>
                             <li>
                                 <span class="th">โปรโมตและให้ความรู้เรื่อง AI ผ่านเพจ <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI by ThB.Ho</a></span>
                                 <span class="en">Promote and educate about AI via the <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI by ThB.Ho</a> page.</span>
-                                <span class="cn">Promote and educate about AI via the <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI by ThB.Ho</a> page.</span>
+                                <span class="cn">通过 <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI by ThB.Ho</a> 页面推广和普及 AI 知识。</span>
                                 <span class="es">Promover y educar sobre la IA a través de la página de <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI by ThB.Ho</a>.</span>
+                                <span class="ru">Продвигать AI и рассказывать о нём через страницу <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI by ThB.Ho</a>.</span>
+                                <span class="ko"><a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI by ThB.Ho</a> 페이지를 통해 AI를 알리고 교육합니다.</span>
+                                <span class="ja"><a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI by ThB.Ho</a>のページでAIを広め、学びを届ける。</span>
                             </li>
                             <li>
                                 <span class="th">วางฐานแรกที่ <a href="krubb/?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Krubb</a> กรุงเทพฯ และเปิด <a href="HybridAIPersonaNetwork.html?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI Persona Network</a> <span class="whitespace-nowrap">(persona + ครีเอเตอร์ตัวจริง)</span></span>
                                 <span class="en">Lay the first base at <a href="krubb/?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Krubb</a> Bangkok and open the <a href="HybridAIPersonaNetwork.html?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI Persona Network</a> (personas + real creators).</span>
                                 <span class="cn">在曼谷 <a href="krubb/?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Krubb</a> 建立第一个基地，并开放 <a href="HybridAIPersonaNetwork.html?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI Persona Network</a>（persona + 真人创作者）。</span>
                                 <span class="es">Establecer la primera base en <a href="krubb/?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Krubb</a> Bangkok y abrir la <a href="HybridAIPersonaNetwork.html?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI Persona Network</a> (personas + creadores reales).</span>
+                                <span class="ru">Заложить первую базу в <a href="krubb/?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Krubb</a> Бангкок и открыть <a href="HybridAIPersonaNetwork.html?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI Persona Network</a> (persona + реальные криэйторы).</span>
+                                <span class="ko">방콕 <a href="krubb/?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Krubb</a>에 첫 거점을 마련하고 <a href="HybridAIPersonaNetwork.html?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI Persona Network</a>(persona + 실제 크리에이터)를 엽니다.</span>
+                                <span class="ja">バンコクの<a href="krubb/?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Krubb</a>に最初の拠点を築き、<a href="HybridAIPersonaNetwork.html?src=o2o" target="_blank" class="text-vr-primary hover:text-vr-accent transition font-semibold underline underline-offset-4">Hybrid AI Persona Network</a>（persona＋リアルなクリエイター）を開く。</span>
                             </li>
                         </ul>
                         
@@ -1205,6 +1386,9 @@
                                     <span class="en"><b>Agile R&D Phase:</b> Highly flexible. Ready to pivot models and features alongside rapid tech trends.</span>
                                     <span class="cn"><b>敏捷研发阶段：</b> 高度灵活，随时随市场与技术趋势调整模型与功能。</span>
                                     <span class="es"><b>Fase de I+D Ágil:</b> Altamente flexible, listo para adaptar modelos según las tendencias tecnológicas.</span>
+                                    <span class="ru"><b>Гибкая фаза R&D:</b> максимальная гибкость. Готовы менять модели и функции вслед за быстрыми технологическими трендами.</span>
+                                    <span class="ko"><b>애자일 R&D 단계:</b> 매우 유연하게, 빠른 기술 트렌드에 맞춰 모델과 기능을 바꿀 준비가 되어 있습니다.</span>
+                                    <span class="ja"><b>アジャイルR&Dフェーズ：</b>柔軟性を重視し、急速な技術トレンドに合わせてモデルや機能を切り替えます。</span>
                                 </span>
                             </p>
                         </div>
@@ -1219,27 +1403,39 @@
                         <h3 class="text-2xl font-bold mb-4 text-white">
                             <span class="th">จัดอีเวนต์และทดสอบระบบจำกัดกลุ่ม</span>
                             <span class="en">Event Launch & Closed Beta</span>
-                            <span class="cn">Event Launch & Closed Beta</span>
+                            <span class="cn">活动启动与封闭测试</span>
                             <span class="es">Lanzamiento de Eventos y Beta Cerrada</span>
+                            <span class="ru">Запуск мероприятий и закрытая бета</span>
+                            <span class="ko">이벤트 론칭과 클로즈드 베타</span>
+                            <span class="ja">イベント開始とクローズドベータ</span>
                         </h3>
                         <ul class="list-disc list-inside space-y-2 text-slate-300 text-sm md:text-base">
                             <li>
                                 <span class="th">เริ่มจัดงานคัดเลือกนายแบบในโลกจริง (Casting Event) เพื่อสร้างกระแส</span>
                                 <span class="en">Host real-world model Casting Events to build hype.</span>
-                                <span class="cn">Host real-world model Casting Events to build hype.</span>
+                                <span class="cn">举办线下模特选角活动，制造话题。</span>
                                 <span class="es">Organizar eventos de casting de modelos del mundo real para generar expectación.</span>
+                                <span class="ru">Проводить кастинги моделей в реальном мире, чтобы создать ажиотаж.</span>
+                                <span class="ko">실제 모델 캐스팅 이벤트를 열어 화제를 만듭니다.</span>
+                                <span class="ja">リアルなモデルキャスティングイベントを開き、話題をつくる。</span>
                             </li>
                             <li>
                                 <span class="th">ทดสอบเชื่อมต่อวิดีโอกับอุปกรณ์สั่นสะเทือนอัจฉริยะ ให้ภาพและการสัมผัสตรงกัน</span>
                                 <span class="en">Test syncing videos with smart vibration devices for realistic touch.</span>
-                                <span class="cn">Test syncing videos with smart vibration devices for realistic touch.</span>
+                                <span class="cn">测试视频与智能振动设备的同步，让画面与触感一致。</span>
                                 <span class="es">Probar la sincronización de videos con dispositivos de vibración inteligente para un toque realista.</span>
+                                <span class="ru">Тестировать синхронизацию видео с умными вибро-устройствами для реалистичного касания.</span>
+                                <span class="ko">영상과 스마트 진동 기기의 연동을 테스트해 화면과 촉감을 맞춥니다.</span>
+                                <span class="ja">映像とスマート振動デバイスの同期をテストし、映像と触感を一致させる。</span>
                             </li>
                             <li>
                                 <span class="th">เปิดแอปพลิเคชันให้แฟนคลับกลุ่มแรกเข้ามาทดลองเล่นเพื่อเก็บคำติชม</span>
                                 <span class="en">Open the app for early fans to test and gather feedback.</span>
-                                <span class="cn">Open the app for early fans to test and gather feedback.</span>
+                                <span class="cn">向首批粉丝开放应用，收集反馈。</span>
                                 <span class="es">Abrir la aplicación para que los primeros fans prueben y recopilen comentarios.</span>
+                                <span class="ru">Открыть приложение для первых фанатов, чтобы протестировать и собрать отзывы.</span>
+                                <span class="ko">초기 팬에게 앱을 열어 테스트하고 피드백을 모읍니다.</span>
+                                <span class="ja">初期のファンにアプリを公開し、試してもらってフィードバックを集める。</span>
                             </li>
                         </ul>
                         
@@ -1252,6 +1448,9 @@
                                     <span class="en"><b>Agile R&D Phase:</b> Highly flexible. Ready to pivot models and features alongside rapid tech trends.</span>
                                     <span class="cn"><b>敏捷研发阶段：</b> 高度灵活，随时随市场与技术趋势调整模型与功能。</span>
                                     <span class="es"><b>Fase de I+D Ágil:</b> Altamente flexible, listo para adaptar modelos según las tendencias tecnológicas.</span>
+                                    <span class="ru"><b>Гибкая фаза R&D:</b> максимальная гибкость. Готовы менять модели и функции вслед за быстрыми технологическими трендами.</span>
+                                    <span class="ko"><b>애자일 R&D 단계:</b> 매우 유연하게, 빠른 기술 트렌드에 맞춰 모델과 기능을 바꿀 준비가 되어 있습니다.</span>
+                                    <span class="ja"><b>アジャイルR&Dフェーズ：</b>柔軟性を重視し、急速な技術トレンドに合わせてモデルや機能を切り替えます。</span>
                                 </span>
                             </p>
                         </div>
@@ -1266,27 +1465,39 @@
                         <h3 class="text-2xl font-bold mb-4 text-white">
                             <span class="th">เปิดตัวธุรกิจและขยายตลาด</span>
                             <span class="en">Commercial Scaling ($3M Target)</span>
-                            <span class="cn">Commercial Scaling ($3M Target)</span>
+                            <span class="cn">商业化扩张（目标 300 万美元）</span>
                             <span class="es">Escalado Comercial (Meta de $3M)</span>
+                            <span class="ru">Коммерческое масштабирование (цель — $3 млн)</span>
+                            <span class="ko">상업적 확장 (목표 300만 달러)</span>
+                            <span class="ja">商用スケール（目標300万ドル）</span>
                         </h3>
                         <ul class="list-disc list-inside space-y-2 text-slate-300 text-sm md:text-base">
                             <li>
                                 <span class="th">**Official Launch** เปิดให้สมัครสมาชิกเข้าใช้งานทั่วโลก</span>
                                 <span class="en">**Official Launch** Open for global subscriptions.</span>
-                                <span class="cn">**Official Launch** Open for global subscriptions.</span>
+                                <span class="cn">**正式上线** 面向全球开放订阅。</span>
                                 <span class="es">**Lanzamiento Oficial** Abierto para suscripciones globales.</span>
+                                <span class="ru">**Официальный запуск** Открыта подписка по всему миру.</span>
+                                <span class="ko">**정식 출시** 전 세계 구독 오픈.</span>
+                                <span class="ja">**正式ローンチ** 世界中でサブスクリプション開始。</span>
                             </li>
                             <li>
                                 <span class="th">เปิดรับนายแบบและครีเอเตอร์ดังๆ เข้ามาสร้างตัวตนดิจิทัลในแอปของเรา</span>
                                 <span class="en">Onboard famous models and creators to build their digital selves in our app.</span>
-                                <span class="cn">Onboard famous models and creators to build their digital selves in our app.</span>
+                                <span class="cn">邀请知名模特和创作者在我们的应用中打造数字分身。</span>
                                 <span class="es">Incorporar modelos y creadores famosos para construir su yo digital en nuestra aplicación.</span>
+                                <span class="ru">Привлекать известных моделей и криэйторов, чтобы они создавали свои цифровые копии в нашем приложении.</span>
+                                <span class="ko">유명 모델과 크리에이터를 영입해 앱 안에 디지털 자아를 만듭니다.</span>
+                                <span class="ja">有名モデルやクリエイターを迎え、アプリの中にデジタルな分身をつくる。</span>
                             </li>
                             <li>
                                 <span class="th">ขยายฐานลูกค้าไปทั่วโลก รองรับอินเทอร์เน็ตความเร็วสูง 6G ในอนาคต</span>
                                 <span class="en">Expand the customer base globally, ready to support high-speed 6G internet.</span>
-                                <span class="cn">Expand the customer base globally, ready to support high-speed 6G internet.</span>
+                                <span class="cn">将客户群扩展到全球，为高速 6G 网络做好准备。</span>
                                 <span class="es">Expandir la base de clientes a nivel mundial, listos para admitir Internet 6G de alta velocidad.</span>
+                                <span class="ru">Расширять клиентскую базу по всему миру с поддержкой высокоскоростного 6G.</span>
+                                <span class="ko">전 세계로 고객층을 넓히고 초고속 6G 인터넷을 지원합니다.</span>
+                                <span class="ja">顧客基盤を世界に広げ、高速6Gインターネットに対応する。</span>
                             </li>
                         </ul>
                     </div>
@@ -1300,14 +1511,20 @@
                 <h2 class="text-3xl font-bold text-white mb-2">
                     <span class="th">Current Prototypes & References</span>
                     <span class="en">Current Prototypes & References</span>
-                    <span class="cn">Current Prototypes & References</span>
+                    <span class="cn">现有原型与参考</span>
                     <span class="es">Prototipos Actuales y Referencias</span>
+                    <span class="ru">Текущие прототипы и ориентиры</span>
+                    <span class="ko">현재 프로토타입 및 참고 자료</span>
+                    <span class="ja">現在のプロトタイプと参考資料</span>
                 </h2>
                 <p class="text-slate-500">
                     <span class="th">ผลงานที่เปิดใช้งานจริงและแนวคิดอ้างอิงสำหรับการพัฒนาในอนาคต</span>
                     <span class="en">Live prototypes and reference concepts for future development.</span>
                     <span class="cn">实时运行的原型和未来发展的参考概念。</span>
                     <span class="es">Prototipos funcionales y conceptos de referencia para el desarrollo futuro.</span>
+                    <span class="ru">Работающие прототипы и концепции для будущей разработки.</span>
+                    <span class="ko">실제로 운영 중인 프로토타입과 향후 개발을 위한 참고 콘셉트입니다.</span>
+                    <span class="ja">稼働中のプロトタイプと、今後の開発のための参考コンセプト。</span>
                 </p>
             </div>
             
@@ -1321,8 +1538,8 @@
                     </div>
                     <h4 class="font-bold text-lg mb-2 text-white group-hover:text-vr-primary transition-colors">Hybrid AI by ThB.Ho</h4>
                     <ul class="text-sm text-slate-400 space-y-1">
-                        <li><span class="th">• ทดลองคุยกับ AI ต้นแบบ</span><span class="en">• Chat with current AI</span><span class="cn">• Chat with current AI</span><span class="es">• Chatea con la IA actual</span></li>
-                        <li><span class="th">• เรียนรู้การสร้าง AI เบื้องต้น</span><span class="en">• Learn AI creation</span><span class="cn">• Learn AI creation</span><span class="es">• Aprende la creación de IA</span></li>
+                        <li><span class="th">• ทดลองคุยกับ AI ต้นแบบ</span><span class="en">• Chat with current AI</span><span class="cn">• 与现有 AI 聊天</span><span class="es">• Chatea con la IA actual</span><span class="ru">• Пообщаться с текущим AI</span><span class="ko">• 현재 AI와 대화하기</span><span class="ja">• 今のAIとチャット</span></li>
+                        <li><span class="th">• เรียนรู้การสร้าง AI เบื้องต้น</span><span class="en">• Learn AI creation</span><span class="cn">• 学习 AI 创作入门</span><span class="es">• Aprende la creación de IA</span><span class="ru">• Научиться создавать AI</span><span class="ko">• AI 제작 배우기</span><span class="ja">• AIのつくり方を学ぶ</span></li>
                     </ul>
                 </a>
 
@@ -1335,8 +1552,8 @@
                     </div>
                     <h4 class="font-bold text-lg mb-2 text-white group-hover:text-vr-accent transition-colors">The Future of AI</h4>
                     <ul class="text-sm text-slate-400 space-y-1">
-                        <li><span class="th">• พิมพ์เขียวแห่งอนาคต</span><span class="en">• Blueprint of the future</span><span class="cn">• Blueprint of the future</span><span class="es">• Plano del futuro</span></li>
-                        <li><span class="th">• ศักยภาพของ AI Persona</span><span class="en">• Potential of AI Personas</span><span class="cn">• Potential of AI Personas</span><span class="es">• Potencial de las AI Personas</span></li>
+                        <li><span class="th">• พิมพ์เขียวแห่งอนาคต</span><span class="en">• Blueprint of the future</span><span class="cn">• 未来蓝图</span><span class="es">• Plano del futuro</span><span class="ru">• План будущего</span><span class="ko">• 미래의 청사진</span><span class="ja">• 未来の青写真</span></li>
+                        <li><span class="th">• ศักยภาพของ AI Persona</span><span class="en">• Potential of AI Personas</span><span class="cn">• AI Persona 的潜力</span><span class="es">• Potencial de las AI Personas</span><span class="ru">• Потенциал AI Persona</span><span class="ko">• AI Persona의 잠재력</span><span class="ja">• AI Personaの可能性</span></li>
                     </ul>
                 </a>
 
@@ -1349,8 +1566,8 @@
                     </div>
                     <h4 class="font-bold text-lg mb-2 text-white group-hover:text-vr-secondary transition-colors">Dual-Avatar Strategy</h4>
                     <ul class="text-sm text-slate-400 space-y-1">
-                        <li><span class="th">• การสร้างตัวตนออนไลน์คู่ขนาน</span><span class="en">• Parallel identity strategy</span><span class="cn">• Parallel identity strategy</span><span class="es">• Estrategia de identidad paralela</span></li>
-                        <li><span class="th">• เชื่อมโลกจริงและเสมือน</span><span class="en">• Bridging real and virtual</span><span class="cn">• Bridging real and virtual</span><span class="es">• Uniendo lo real y lo virtual</span></li>
+                        <li><span class="th">• การสร้างตัวตนออนไลน์คู่ขนาน</span><span class="en">• Parallel identity strategy</span><span class="cn">• 平行身份策略</span><span class="es">• Estrategia de identidad paralela</span><span class="ru">• Стратегия параллельной идентичности</span><span class="ko">• 평행 정체성 전략</span><span class="ja">• パラレルなアイデンティティ戦略</span></li>
+                        <li><span class="th">• เชื่อมโลกจริงและเสมือน</span><span class="en">• Bridging real and virtual</span><span class="cn">• 连接真实与虚拟</span><span class="es">• Uniendo lo real y lo virtual</span><span class="ru">• Мост между реальным и виртуальным</span><span class="ko">• 현실과 가상을 잇다</span><span class="ja">• リアルとバーチャルをつなぐ</span></li>
                     </ul>
                 </a>
 
@@ -1363,8 +1580,8 @@
                     </div>
                     <h4 class="font-bold text-lg mb-2 text-white group-hover:text-vr-gold transition-colors">Creator Profile (Thor)</h4>
                     <ul class="text-sm text-slate-400 space-y-1">
-                        <li><span class="th">• ทำความรู้จักผู้ก่อตั้ง</span><span class="en">• Meet the founder</span><span class="cn">• Meet the founder</span><span class="es">• Conoce al fundador</span></li>
-                        <li><span class="th">• จุดเริ่มต้น GymMateX</span><span class="en">• Origins of GymMateX</span><span class="cn">• Origins of GymMateX</span><span class="es">• Orígenes de GymMateX</span></li>
+                        <li><span class="th">• ทำความรู้จักผู้ก่อตั้ง</span><span class="en">• Meet the founder</span><span class="cn">• 认识创始人</span><span class="es">• Conoce al fundador</span><span class="ru">• Знакомство с основателем</span><span class="ko">• 창립자 소개</span><span class="ja">• 創業者を知る</span></li>
+                        <li><span class="th">• จุดเริ่มต้น GymMateX</span><span class="en">• Origins of GymMateX</span><span class="cn">• GymMateX 的起源</span><span class="es">• Orígenes de GymMateX</span><span class="ru">• Истоки GymMateX</span><span class="ko">• GymMateX의 시작</span><span class="ja">• GymMateXの原点</span></li>
                     </ul>
                 </a>
 
@@ -1377,8 +1594,8 @@
                     </div>
                     <h4 class="font-bold text-lg mb-2 text-white group-hover:text-vr-primary transition-colors">KRUBB Bangkok × ThB.Ho</h4>
                     <ul class="text-sm text-slate-400 space-y-1">
-                        <li><span class="th">• ฐานแรกในโลกจริง</span><span class="en">• The first offline base</span><span class="cn">• 第一个线下基地</span><span class="es">• La primera base offline</span></li>
-                        <li><span class="th">• Academy · Krubb Club</span><span class="en">• Academy · Krubb Club</span><span class="cn">• Academy · Krubb Club</span><span class="es">• Academy · Krubb Club</span></li>
+                        <li><span class="th">• ฐานแรกในโลกจริง</span><span class="en">• The first offline base</span><span class="cn">• 第一个线下基地</span><span class="es">• La primera base offline</span><span class="ru">• Первая офлайн-база</span><span class="ko">• 첫 오프라인 거점</span><span class="ja">• 最初のオフライン拠点</span></li>
+                        <li><span class="th">• Academy · Krubb Club</span><span class="en">• Academy · Krubb Club</span><span class="cn">• Academy · Krubb Club</span><span class="es">• Academy · Krubb Club</span><span class="ru">• Academy · Krubb Club</span><span class="ko">• Academy · Krubb Club</span><span class="ja">• Academy · Krubb Club</span></li>
                     </ul>
                 </a>
 
@@ -1391,8 +1608,8 @@
                     </div>
                     <h4 class="font-bold text-lg mb-2 text-white group-hover:text-vr-gold transition-colors">Hybrid AI Persona Network</h4>
                     <ul class="text-sm text-slate-400 space-y-1">
-                        <li><span class="th">• บ้านของ Three, B., Hour <span class="whitespace-nowrap">และครีเอเตอร์</span></span><span class="en">• Home of Three, B., Hour and creators</span><span class="cn">• Three、B.、Hour 与创作者之家</span><span class="es">• Hogar de Three, B., Hour y creadores</span></li>
-                        <li><span class="th">• Persona Lab</span><span class="en">• Persona Lab</span><span class="cn">• Persona Lab</span><span class="es">• Persona Lab</span></li>
+                        <li><span class="th">• บ้านของ Three, B., Hour <span class="whitespace-nowrap">และครีเอเตอร์</span></span><span class="en">• Home of Three, B., Hour and creators</span><span class="cn">• Three、B.、Hour 与创作者之家</span><span class="es">• Hogar de Three, B., Hour y creadores</span><span class="ru">• Дом Three, B., Hour и криэйторов</span><span class="ko">• Three, B., Hour와 크리에이터의 집</span><span class="ja">• Three、B.、Hourとクリエイターの拠点</span></li>
+                        <li><span class="th">• Persona Lab</span><span class="en">• Persona Lab</span><span class="cn">• Persona Lab</span><span class="es">• Persona Lab</span><span class="ru">• Persona Lab</span><span class="ko">• Persona Lab</span><span class="ja">• Persona Lab</span></li>
                     </ul>
                 </a>
             </div>
@@ -1407,6 +1624,9 @@
                     <span class="en">Business Ecosystem Overview</span>
                     <span class="cn">商业生态系统概览</span>
                     <span class="es">Descripción General del Ecosistema</span>
+                    <span class="ru">Обзор бизнес-экосистемы</span>
+                    <span class="ko">비즈니스 에코시스템 개요</span>
+                    <span class="ja">ビジネス・エコシステムの全体像</span>
                 </h2>
             </div>
             <div class="relative rounded-[2rem] p-1.5 bg-slate-900/80 border border-slate-800 backdrop-blur-md shadow-[0_20px_50px_rgba(0,0,0,0.8)] w-full">
@@ -1439,6 +1659,9 @@
                 <span class="en">A premium entertainment platform seamlessly bridging the real world (Casting & Wellness) with the virtual world (Digital Twin & VR).</span>
                 <span class="cn">一个优质娱乐平台，将现实世界（试镜和健康）与虚拟世界（数字孪生和VR）完美融合。</span>
                 <span class="es">Una plataforma de entretenimiento premium que une a la perfección el mundo real (Casting y Bienestar) con el mundo virtual (Gemelo Digital y VR).</span>
+                <span class="ru">Премиальная развлекательная платформа, которая бесшовно соединяет реальный мир (кастинг и велнес) с виртуальным (цифровой двойник и VR).</span>
+                <span class="ko">현실 세계(캐스팅 & 웰니스)와 가상 세계(디지털 트윈 & VR)를 자연스럽게 잇는 프리미엄 엔터테인먼트 플랫폼입니다.</span>
+                <span class="ja">リアルな世界（キャスティング＆ウェルネス）とバーチャルな世界（デジタルツイン＆VR）をシームレスにつなぐプレミアム・エンターテインメント・プラットフォーム。</span>
             </p>
             <p class="text-slate-600 text-xs">
                 <a href="https://thbho.com/AIGymmateXFactory.html" target="_blank" class="hover:text-slate-400 transition font-semibold">Hybrid AI by ThB.Ho</a> &copy; 2026-2029 | The Future of Hybrid AI
@@ -1503,30 +1726,26 @@
             }, 300);
         }
 
-        // Language Toggle Script
+        // Language Toggle Script (7 languages; "cn" is the page's class for Chinese, saved as "zh" like the other pages)
+        const O2O_LANGS = ['th', 'en', 'cn', 'ru', 'ko', 'ja', 'es'];
         function setLang(lang) {
+            if (lang === 'zh') lang = 'cn';
+            if (O2O_LANGS.indexOf(lang) < 0) lang = 'th';
             const body = document.body;
-            const btnTh = document.getElementById('btn-th');
-            const btnEn = document.getElementById('btn-en');
-            const btnCn = document.getElementById('btn-cn');
-            const btnEs = document.getElementById('btn-es');
-            const btns = { th: btnTh, en: btnEn, cn: btnCn, es: btnEs };
-
-            // Reset classes
-            body.classList.remove('lang-th', 'lang-en', 'lang-cn', 'lang-es');
+            O2O_LANGS.forEach(l => body.classList.remove('lang-' + l));
             body.classList.add('lang-' + lang);
-
-            // Update button styles
-            Object.keys(btns).forEach(key => {
-                if (key === lang) {
-                    btns[key].classList.add('bg-vr-primary', 'text-white', 'shadow-[0_0_10px_rgba(249,115,22,0.5)]');
-                    btns[key].classList.remove('text-slate-400', 'bg-transparent');
-                } else {
-                    btns[key].classList.remove('bg-vr-primary', 'text-white', 'shadow-[0_0_10px_rgba(249,115,22,0.5)]');
-                    btns[key].classList.add('text-slate-400', 'bg-transparent');
-                }
-            });
+            const sel = document.getElementById('lang');
+            if (sel) sel.value = lang;
+            const code = lang === 'cn' ? 'zh' : lang;
+            document.documentElement.lang = code;
+            try { localStorage.setItem('thbho-lang', code); } catch (e) {}
         }
+        (function () {
+            let l = null;
+            try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+            if (!l) { try { l = localStorage.getItem('thbho-lang'); } catch (e) {} }
+            setLang(l || 'th');
+        })();
 
         // Ecosystem Steps Logic (Interactive)
         function showStep(stepIndex) {

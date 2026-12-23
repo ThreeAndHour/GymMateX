@@ -1,6 +1,5 @@
 THBHO_I18N_ADD('ru', {
  "New song": "Новая песня",
- "A love song to someone who might be AI, with feelings that are completely real.": "Песня о любви к тому, кто, возможно, создан ИИ, но чувства в ней совершенно настоящие.",
  "More songs on SoundCloud": "Другие песни на SoundCloud",
   "You can apply without showing your face: start with a persona.": "Подать заявку можно, не показывая лицо: начните с persona.",
   "<b>Note:</b> some parts of this idea may not be possible in today's world yet, but everything is changing fast over the next 3–5 years.": "<b>Примечание:</b> некоторые части этой идеи, возможно, пока невозможны в сегодняшнем мире, но в ближайшие 3–5 лет всё меняется очень быстро.",

@@ -1,6 +1,5 @@
 THBHO_I18N_ADD('es', {
  "New song": "Nueva canción",
- "A love song to someone who might be AI, with feelings that are completely real.": "Una canción de amor para alguien que quizá sea IA, con sentimientos totalmente reales.",
  "More songs on SoundCloud": "Más canciones en SoundCloud",
   "You can apply without showing your face: start with a persona.": "Puedes postularte sin mostrar tu cara: empieza con una persona.",
   "<b>Note:</b> some parts of this idea may not be possible in today's world yet, but everything is changing fast over the next 3–5 years.": "<b>Nota:</b> algunas partes de esta idea quizá todavía no sean posibles en el mundo de hoy, pero todo está cambiando muy rápido en los próximos 3–5 años.",

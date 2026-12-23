@@ -1,6 +1,5 @@
 THBHO_I18N_ADD('ko', {
  "New song": "신곡",
- "A love song to someone who might be AI, with feelings that are completely real.": "어쩌면 AI일지도 모르는 누군가에게 보내는 사랑 노래. 하지만 그 감정만은 진짜입니다.",
  "More songs on SoundCloud": "SoundCloud에서 더 듣기",
   "You can apply without showing your face: start with a persona.": "얼굴을 공개하지 않아도 지원할 수 있어요. persona로 시작하세요.",
   "<b>Note:</b> some parts of this idea may not be possible in today's world yet, but everything is changing fast over the next 3–5 years.": "<b>참고:</b> 이 구상의 일부는 오늘날의 세상에서는 아직 불가능할 수 있지만, 앞으로 3–5년 사이에 모든 것이 빠르게 바뀌고 있습니다.",

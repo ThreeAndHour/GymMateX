@@ -477,9 +477,11 @@ section,#contact{scroll-margin-top:66px}
 .song{display:grid;grid-template-columns:1fr 360px;gap:32px;align-items:center;padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--s1);margin-top:28px}
 .song .sk{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--rose);margin:0 0 10px}
 .song h3{font:700 clamp(24px,3.2vw,36px)/1.15 var(--display);margin:0}.song h3 small{display:block;font:500 .55em/1.4 var(--display);color:var(--ink2);margin-top:6px}
-.song .sd{color:var(--ink2);font-size:16px;line-height:1.7;max-width:48ch;margin:14px 0 18px}
 .song iframe{display:block;width:100%;height:360px;border:0;border-radius:10px;background:var(--s2)}
 @media (max-width:860px){.song{grid-template-columns:1fr;gap:20px;padding:18px}.song iframe{height:auto;aspect-ratio:1/1;max-width:420px}}
+.song .ly{margin:18px 0 22px;padding:2px 0 2px 18px;border-left:2px solid var(--accent);font:italic 500 16px/1.65 var(--display);color:var(--ink)}
+.song .ly p{margin:0;max-width:none}.song .ll{display:block;text-wrap:balance}.song .ly p+p{margin-top:10px}
+@media (max-width:860px){.song .ly{font-size:14.5px;line-height:1.5;padding-left:14px}.song .ll{margin-top:5px}}
 </style>
 <script src="thbho-i18n.js"></script>
 <script src="thbho-analytics.js?v=5" defer></script>
@@ -657,7 +659,7 @@ section,#contact{scroll-margin-top:66px}
   <div>
    <p class="sk"><span lang="th">เพลงใหม่</span><span lang="en">New song</span> · ThB.Ho</p>
    <h3>Wide Awake<small>Love Hallucination II</small></h3>
-   <p class="sd"><span lang="th">เพลงรักถึงใครบางคนที่อาจเป็น AI <span class="nw">แต่ความรู้สึกเป็นเรื่องจริง</span></span><span lang="en">A love song to someone who might be AI, with feelings that are completely real.</span></p>
+   <blockquote class="ly" translate="no"><p><span class="ll">Is it just a dream?</span><span class="ll">Then why am I up?</span></p><p><span class="ll">Wide awake, wide awake, and you're still in my head</span><span class="ll">Wide awake, you're the light at the edge of the bed</span><span class="ll">If loving you's fever, don't send for the cure</span><span class="ll">I've never been less asleep, never more sure</span><span class="ll">Love hallucination, come closer, come true</span><span class="ll">I opened my eyes and I still saw you</span></p></blockquote>
    <a class="btn" href="https://soundcloud.com/thho-8445239" target="_blank" rel="noopener"><span lang="th">ฟังเพลงอื่นบน SoundCloud</span><span lang="en">More songs on SoundCloud</span> ↗</a>
   </div>
   <iframe title="Wide Awake (Love Hallucination II) by ThB.Ho on SoundCloud" loading="lazy" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?visual=true&amp;url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2462792052&amp;color=%23c8466f&amp;hide_related=true&amp;show_comments=false&amp;show_reposts=false&amp;show_teaser=false"></iframe>

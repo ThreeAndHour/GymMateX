@@ -1,4 +1,7 @@
 THBHO_I18N_ADD('ja', {
+ "New song": "新曲",
+ "A love song to someone who might be AI, with feelings that are completely real.": "AIかもしれない誰かに贈るラブソング。でも、その気持ちは本物です。",
+ "More songs on SoundCloud": "SoundCloudでほかの曲を聴く",
   "You can apply without showing your face: start with a persona.": "顔を出さなくても応募できます。persona から始めましょう。",
   "<b>Note:</b> some parts of this idea may not be possible in today's world yet, but everything is changing fast over the next 3–5 years.": "<b>注記：</b>この考え方の一部は、今日の世界ではまだ実現できないかもしれません。しかし、これからの3〜5年ですべてが急速に変わりつつあります。",
   "For every kind of creator, including art-minded introverts who want to create without showing their face.": "あらゆるクリエイターのために。顔を出さずに作品をつくりたい、アート好きな内向型の人も。",

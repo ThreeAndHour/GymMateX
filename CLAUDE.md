@@ -71,7 +71,7 @@ FitFantasy and O2OEventsVR keep their own orange theme.
 ## Shared files (edit with care: every page uses them)
 - `thbho-i18n.js` + `i18n/{zh,ru,ko,ja,es}.js`: 7 languages. In HTML, Thai and English are written inline as
   `<span lang="th">…</span><span lang="en">…</span>`. The other 5 come from the i18n files, keyed by the exact English text:
-  add a new key right after the opening `{` of each file. After changing i18n files bump `?v=N` in `thbho-i18n.js` (currently 82).
+  add a new key right after the opening `{` of each file. After changing i18n files bump `?v=N` in `thbho-i18n.js` (currently 83).
 - `x-media.js`: `window.THBHO_X = {id: {mp4 (~720p), poster, w, h, hd (1080p)}}` for X videos.
 - `thbho-player.js`: poster + play button → `<video referrerpolicy="no-referrer">`, swaps to `hd` in full screen.
 - `thbho-ytlist.js`: YouTube playlist player that skips videos YouTube refuses to embed.
@@ -80,6 +80,7 @@ FitFantasy and O2OEventsVR keep their own orange theme.
 - `thbho-analytics.js`: Google Analytics 4 (G-9Y2YDL6KT9) with a 7-language cookie consent bar. Not run in `?embed=1`.
   Events: video_play, persona_open, apply_click, language. Also loaded by thbho.com/AIGymmateXFactory.html by absolute URL.
 - When you change a shared .js file, bump its `?v=` in every page that loads it (`grep -l "file.js?v=" *.html`).
+- Song block `.song#song` (since 23 Dec 2026): SoundCloud player (visual, 360px square, lazy, track 2462792052 "Wide Awake (Love Hallucination II)") + title, one line and a link to https://soundcloud.com/thho-8445239. Same markup inline on Portfolio (under the featured playlist), Creators (`#portfolio`) and Persona Network (`#gallery`): change all three when a new song comes out. Get the track id from `https://soundcloud.com/oembed?format=json&url=<track url>`. Songs that share a title are separate songs (Thor, 23 Dec 2026). Never paste lyrics on the pages unless Thor asks.
 - Images: `creator-img/`, videos: `creator-vid/`. Share images: `creator-img/og-*.jpg`.
 
 ## House rules for content (from Thor)

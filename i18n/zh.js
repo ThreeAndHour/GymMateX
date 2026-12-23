@@ -1,4 +1,7 @@
 THBHO_I18N_ADD('zh', {
+ "New song": "新歌",
+ "A love song to someone who might be AI, with feelings that are completely real.": "一首情歌，写给一个也许是 AI 的人，而那份感情却完全真实。",
+ "More songs on SoundCloud": "在 SoundCloud 收听更多歌曲",
   "You can apply without showing your face: start with a persona.": "不露脸也可以申请：从一个 persona 开始就好。",
   "<b>Note:</b> some parts of this idea may not be possible in today's world yet, but everything is changing fast over the next 3–5 years.": "<b>注：</b>这个理念中的某些部分在今天的世界里也许还无法实现，但在未来 3–5 年里，一切都在飞速改变。",
   "For every kind of creator, including art-minded introverts who want to create without showing their face.": "写给每一种创作者，也包括想创作却不想露脸的内向艺术型的人。",

@@ -1018,7 +1018,7 @@ function lvInit(P){
   new IntersectionObserver(function(es){
    var on=es[es.length-1].isIntersecting; if(on===seen)return; seen=on;
    if(on){if(!f.getAttribute('src'))load();else if(want)cmd('playVideo')}
-   else if(ready){want=st===1||st===3;cmd('pauseVideo')}
+   else if(ready){if(st===2)want=false;else if(st===1||st===3)want=true;cmd('pauseVideo')}
   }).observe(f);
  })();
 

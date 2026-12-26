@@ -1896,7 +1896,8 @@ const MONTH_ACCENT = [
   ["2027-08-08", "#B8913F"], // 戊申 gold
   ["2027-09-08", "#B8913F"], // 己酉 gold
   ["2027-10-08", "#A4472C"], // 庚戌 terracotta
-  ["2027-11-08", "#7A2232"]  // 辛亥 burgundy: Pig month clashes both Snake years
+  ["2027-11-08", "#7A2232"], // 辛亥 burgundy: Pig month clashes both Snake years
+  ["2027-12-07", "#8E2A2A"]  // 壬子 deep red: Water month, add fire (team check 26 Dec 2026)
 ];
 (() => { let today; try { today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Bangkok" }); } catch (e) { today = new Date().toISOString().slice(0, 10); }
   let c = null; for (const [from, col] of MONTH_ACCENT) if (from <= today) c = col;

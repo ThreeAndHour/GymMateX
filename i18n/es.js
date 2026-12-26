@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('es', {
+  "a real music video by Hybrid AI personas": "un videoclip real de personas Hybrid AI",
  "New song": "Nueva canción",
  "More songs on SoundCloud": "Más canciones en SoundCloud",
   "You can apply without showing your face: start with a persona.": "Puedes postularte sin mostrar tu cara: empieza con una persona.",

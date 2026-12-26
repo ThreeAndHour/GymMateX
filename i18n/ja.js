@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ja', {
+  "a real music video by Hybrid AI personas": "Hybrid AI ペルソナによる実際の MV",
  "New song": "新曲",
  "More songs on SoundCloud": "SoundCloudでほかの曲を聴く",
   "You can apply without showing your face: start with a persona.": "顔を出さなくても応募できます。persona から始めましょう。",

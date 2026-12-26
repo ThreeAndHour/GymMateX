@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ru', {
+  "a real music video by Hybrid AI personas": "настоящий клип Hybrid AI персон",
  "New song": "Новая песня",
  "More songs on SoundCloud": "Другие песни на SoundCloud",
   "You can apply without showing your face: start with a persona.": "Подать заявку можно, не показывая лицо: начните с persona.",

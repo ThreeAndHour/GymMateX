@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('ko', {
+  "a real music video by Hybrid AI personas": "Hybrid AI 페르소나의 실제 MV",
  "New song": "신곡",
  "More songs on SoundCloud": "SoundCloud에서 더 듣기",
   "You can apply without showing your face: start with a persona.": "얼굴을 공개하지 않아도 지원할 수 있어요. persona로 시작하세요.",

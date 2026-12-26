@@ -1,4 +1,5 @@
 THBHO_I18N_ADD('zh', {
+  "a real music video by Hybrid AI personas": "Hybrid AI 角色的真实 MV",
  "New song": "新歌",
  "More songs on SoundCloud": "在 SoundCloud 收听更多歌曲",
   "You can apply without showing your face: start with a persona.": "不露脸也可以申请：从一个 persona 开始就好。",

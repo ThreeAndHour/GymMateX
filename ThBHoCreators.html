@@ -66,13 +66,8 @@ nav a:hover{color:var(--ink)}
 .hero{padding:56px 0 40px}
 .eyebrow{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent2);margin:0 0 14px}
 .hvid{position:relative;margin:34px 0 0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#000}
-.hvid video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.hvid figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 10px;background:linear-gradient(transparent,rgba(10,13,22,.85));font-size:13px;color:var(--ink2)}
-.hvid-snd{position:absolute;top:12px;right:12px;display:flex;gap:6px;align-items:center;font:500 12px var(--mono);color:#fff;background:rgba(10,13,22,.65);border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:5px 11px;cursor:pointer}
-.hvid-snd:hover{background:rgba(10,13,22,.85)}
-.hvid-snd .l0,.hvid-snd[aria-pressed="true"] .l1{display:none}.hvid-snd[aria-pressed="true"] .l0{display:inline}
-@media (max-width:600px){.hvid figcaption{position:static;background:var(--s1);padding:9px 12px;border-top:1px solid var(--line)}}
-@media (prefers-reduced-motion:reduce){.hvid video{display:none}.hvid{background:url(creator-vid/thbho-faces-003.jpg) center/cover;aspect-ratio:16/9}}
+.hvid .yt{position:relative;aspect-ratio:16/9;background:#000 url(creator-img/yt-wR0padKrrUY.jpg) center/cover}.hvid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.hvid figcaption{padding:9px 14px;background:var(--s1);border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
 .hero h1{font-size:clamp(38px,6.4vw,66px);font-weight:700;line-height:1.04;letter-spacing:-.01em}
 .hero .role{font:500 clamp(17px,2.2vw,21px)/1.4 var(--display);color:var(--ink2);margin:10px 0 22px}
 .thesis{font:600 clamp(22px,3vw,30px)/1.35 var(--display);max-width:26ch;margin:0 0 16px}
@@ -533,9 +528,8 @@ section,#contact{scroll-margin-top:66px}
   <a class="btn" href="#match"><span lang="th">เช็กว่าเข้ากับ persona ไหน</span><span lang="en">Find your persona match</span></a>
  </div>
  <figure class="hvid">
-  <video id="hvid" data-src="creator-vid/thbho-faces-003.mp4" poster="creator-vid/thbho-faces-003.jpg" muted loop playsinline preload="metadata" width="1280" height="720" aria-label="One face shifting through Three, B. and Hour"></video>
-  <button type="button" class="hvid-snd" id="hvidSnd" aria-pressed="false"><span class="on" aria-hidden="true">🔇</span><span class="l1"><span lang="th">เปิดเสียง</span><span lang="en">Sound on</span></span><span class="l0"><span lang="th">ปิดเสียง</span><span lang="en">Sound off</span></span></button>
-  <figcaption><span lang="th">หนึ่งต้นแบบ สาม persona: Three · B. · Hour — สีหน้าและแววตาที่ต่างกันตาม MBTI ของแต่ละคน</span><span lang="en">One original, three personas: Three · B. · Hour — each expression and gaze shaped by his MBTI</span></figcaption>
+  <div class="yt"><iframe id="hvid" data-src="https://www.youtube-nocookie.com/embed/wR0padKrrUY?mute=1&amp;loop=1&amp;playlist=wR0padKrrUY&amp;playsinline=1&amp;rel=0&amp;enablejsapi=1" title="Wide Awake (Love Hallucination II) · ThB.Ho" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  <figcaption>"Wide Awake (Love Hallucination II)" · <span lang="th">MV จริงจาก Hybrid AI persona</span><span lang="en">a real music video by Hybrid AI personas</span> · <a href="https://youtu.be/wR0padKrrUY" target="_blank" rel="noopener">YouTube ↗</a></figcaption>
  </figure>
 </div>
 
@@ -1002,14 +996,30 @@ function lvInit(P){
   new MutationObserver(later).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  })();
 
- // ---- hero video: sound toggle, pause when off screen ----
+ // ---- hero video (YouTube): loads on screen, plays muted, pauses off screen and resumes only if it was playing ----
  (function(){
-  var v=document.getElementById('hvid'),b=document.getElementById('hvidSnd'); if(!v||!b)return;
+  var f=document.getElementById('hvid'); if(!f)return;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function load(){if(!v.getAttribute('src')&&v.dataset.src){v.src=v.dataset.src}}
-  if(!('IntersectionObserver' in window)&&!still){load();v.play&&v.play().catch(function(){})}
-  b.addEventListener('click',function(){load();v.muted=!v.muted;b.setAttribute('aria-pressed',!v.muted);b.querySelector('.on').textContent=v.muted?'🔇':'🔊';if(!v.muted)v.play&&v.play().catch(function(){})});
-  if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(still&&v.muted)return;load();v.play&&v.play().catch(function(){})}else v.pause()})}).observe(v);
+  var st=-1,want=!still,seen=false,ready=false,n=0;
+  function send(o){try{f.contentWindow.postMessage(JSON.stringify(o),'*')}catch(e){}}
+  function cmd(fn){if(ready)send({event:'command',func:fn,args:[]})}
+  function load(){
+   f.src=f.dataset.src+(still?'':'&autoplay=1');
+   // say hello until the player answers: commands sent before that are lost
+   var t=setInterval(function(){if(ready||++n>60)clearInterval(t);else send({event:'listening',id:'hvid'})},300);
+  }
+  window.addEventListener('message',function(e){
+   if(e.source!==f.contentWindow||typeof e.data!=='string')return;
+   try{var d=JSON.parse(e.data)}catch(x){return}
+   if(d.info&&typeof d.info.playerState==='number')st=d.info.playerState;
+   if(!ready&&(d.event==='onReady'||d.event==='initialDelivery')){ready=true;if(!seen)cmd('pauseVideo');else if(want)cmd('playVideo')}
+  });
+  if(!('IntersectionObserver' in window)){seen=true;load();return}
+  new IntersectionObserver(function(es){
+   var on=es[es.length-1].isIntersecting; if(on===seen)return; seen=on;
+   if(on){if(!f.getAttribute('src'))load();else if(want)cmd('playVideo')}
+   else if(ready){want=st===1||st===3;cmd('pauseVideo')}
+  }).observe(f);
  })();
 
  // ---- strength cards: background clips play only while on screen ----
